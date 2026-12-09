@@ -1,17 +1,24 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** C1–C6 hoàn tất (C5 được review lần 2 ở phiên 21). Không còn bản nháp nào. Nhánh tiếp theo: C7.
-**Updated:** 2026-12-01 (phiên 21)
+**State:** C1–C6 đã viết xong nhưng người dùng đánh giá quá khó đọc (2026-12-09): đang viết lại 3 leaf mẫu theo phong cách mới, sau đó viết lại toàn bộ C1–C6. C7 hoãn.
+**Updated:** 2026-12-09 (phiên 22)
 **Last session:** claude-code (Opus 5.5), 2026-12-01 (phiên 21): sửa và hoàn tất C6.15, viết xong C6.16, review toàn bộ C5 (sửa 11 leaf), xóa mọi bản nháp, rút gọn file này, push lên GitHub theo yêu cầu của người dùng. Kết thúc sạch.
 
 ## NEXT ACTION
 
-**Bắt đầu C7 · Sensing, Signals & Physical Interface bằng C7.1 (Định lý lấy mẫu, aliasing, Nyquist):**
-1. Đọc mục C7 trong `E2E-SYSTEM/roadmap.md`, rồi các phần đã viết trùng chủ đề (C6.4 ADC và ENOB, C6.5 DMA, C3.12 số học) để dẫn lại thay vì viết lại.
-2. Dựng lại bộ công cụ theo mục "Bộ công cụ" bên dưới trong `C7-Sensing&Signals/.draft-tools/`.
-3. Viết leaf theo quy ước bên dưới; ghi dự đoán trước mỗi lần chạy.
+**Viết lại 3 leaf mẫu theo phong cách mới (xem "Quyết định 2026-12-09" ngay dưới), lần lượt: C2.1 → C4.6 → C6.2.** Mỗi leaf: đọc bản cũ (giữ đủ kiến thức sâu và mọi sub-leaf của roadmap), viết lại cho người chưa biết lập trình, chạy thật mọi ví dụ được giữ lại, commit. Xong cả ba thì **dừng, đưa người dùng đọc và góp ý**, chốt phong cách rồi mới viết lại 83 leaf còn lại (C1–C6) và mới bắt đầu C7.
+Tiến độ mẫu: C2.1 ✅ (2026-12-09, 173 KB; nháp + ví dụ + output ở `C2-DataStructures&Algorithms/.draft-C2.1/`, công cụ ghép/kiểm ở scratchpad, sẽ chép vào `.draft-tools/` của nhánh khi xong 3 mẫu) · C4.6 ☐ · C6.2 ☐
 
-Nếu người dùng muốn nhánh khác hoặc đã nối phần cứng thật, hãy theo họ. **Hỏi trước khi push** (lần push ở phiên 21 là theo yêu cầu riêng của phiên đó).
+## Quyết định 2026-12-09 (người dùng)
+
+Người dùng đọc C1–C6 và nhận xét: mọi file **quá khó đọc**, đi từ cơ bản lên rất nhanh rồi gần như chỉ còn kiến thức chuyên sâu; code và các lần chạy thử không giúp áp dụng, đọc không hiểu ("chỉ AI đọc hiểu"). Kiến thức sâu vẫn là mục đích, nhưng **không được bỏ qua khái niệm nền**; đoạn code hay lần chạy nào không làm người đọc hiểu thêm (chỉ để AI tự kiểm) thì **không ghi**. Độ dài không giới hạn. Áp dụng cho **mọi leaf đã viết (cả C1) và mọi leaf sau này**.
+
+- Người đọc mục tiêu: **chưa biết lập trình** (chỉ biết dùng máy tính). Mọi khái niệm giải thích từ số 0.
+- Code: thân bài chỉ giữ ví dụ **người đọc tự chạy lại được**, càng ít code càng tốt (ưu tiên lời và hình vẽ); thí nghiệm sâu dời xuống cuối, và chỉ giữ những cái giúp hiểu bản chất.
+- Làm **3 leaf mẫu khác loại** trước (C2.1 lập trình, C4.6 hệ điều hành, C6.2 nhúng), người dùng duyệt rồi mới làm hàng loạt.
+- Bỏ: dự đoán và chấm điểm, khảo sát môi trường, đối chứng âm, lần chạy hỏng, bảng công cụ nội bộ, dẫn chiếu kiểu "C4.1 §8.6" thay cho lời giải thích. Giữ: output nào hiện ra phải là output thật; khẳng định phải có nguồn.
+- Thuật ngữ: giữ tên tiếng Anh, lần đầu xuất hiện thì giải thích bằng tiếng Việt.
+- Quy tắc cũ "C1 là của người dùng, không đụng" **bị bỏ cho việc viết lại này** (người dùng xác nhận gồm cả C1). `90-PROJECTS/`, `99-TAI-LIEU-CHUNG/` vẫn không đụng.
 <!-- /NEXT -->
 
 ## Completed
