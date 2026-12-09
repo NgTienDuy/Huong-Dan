@@ -1,13 +1,13 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** C1–C6 đã viết xong nhưng người dùng đánh giá quá khó đọc (2026-12-09): đang viết lại 3 leaf mẫu theo phong cách mới, sau đó viết lại toàn bộ C1–C6. C7 hoãn.
+**State:** C1–C6 đã viết xong nhưng người dùng đánh giá quá khó đọc (2026-12-09): 3 leaf mẫu đã viết lại theo phong cách mới (C2.1, C4.6, C6.2), **chờ người dùng duyệt**; sau đó viết lại toàn bộ C1–C6. C7 hoãn.
 **Updated:** 2026-12-09 (phiên 22)
-**Last session:** claude-code (Opus 5.5), 2026-12-01 (phiên 21): sửa và hoàn tất C6.15, viết xong C6.16, review toàn bộ C5 (sửa 11 leaf), xóa mọi bản nháp, rút gọn file này, push lên GitHub theo yêu cầu của người dùng. Kết thúc sạch.
+**Last session:** claude-code (Opus 5.5), 2026-12-09 (phiên 22): viết lại 3 leaf mẫu cho người chưa biết lập trình: C2.1 (a8afea8), C4.6 (2f0e4b5), C6.2 (5a67a4c). Nháp giữ ở `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/` và `E2E-SYSTEM/.draft-tools/` (chưa commit, chưa push). Dừng chờ người dùng duyệt.
 
 ## NEXT ACTION
 
-**Viết lại 3 leaf mẫu theo phong cách mới (xem "Quyết định 2026-12-09" ngay dưới), lần lượt: C2.1 → C4.6 → C6.2.** Mỗi leaf: đọc bản cũ (giữ đủ kiến thức sâu và mọi sub-leaf của roadmap), viết lại cho người chưa biết lập trình, chạy thật mọi ví dụ được giữ lại, commit. Xong cả ba thì **dừng, đưa người dùng đọc và góp ý**, chốt phong cách rồi mới viết lại 83 leaf còn lại (C1–C6) và mới bắt đầu C7.
-Tiến độ mẫu: C2.1 ✅ (2026-12-09, 173 KB; nháp + ví dụ + output ở `C2-DataStructures&Algorithms/.draft-C2.1/`, công cụ ghép/kiểm ở scratchpad, sẽ chép vào `.draft-tools/` của nhánh khi xong 3 mẫu) · C4.6 ☐ · C6.2 ☐
+**Chờ người dùng đọc 3 leaf mẫu (C2.1, C4.6, C6.2) và góp ý.** Sau khi duyệt: sửa 3 mẫu theo góp ý; ghi phong cách đã chốt vào mục "Quy ước viết leaf" bên dưới (mục đó **vẫn mô tả phong cách cũ**: khối ✅, dự đoán, Phụ lục A–D); rồi viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit; C7 sau cùng.
+Tiến độ mẫu: C2.1 ✅ (2026-12-09, 173 KB; nháp + ví dụ + output ở `C2-DataStructures&Algorithms/.draft-C2.1/`, công cụ ghép/kiểm ở scratchpad, sẽ chép vào `.draft-tools/` của nhánh khi xong 3 mẫu) · C4.6 ✅ (2026-12-09, 200 KB, commit 2f0e4b5; nháp ở `C4-OperatingSystems&Concurrency/.draft-C4.6/`; công cụ ghép/kiểm đã chép vào `E2E-SYSTEM/.draft-tools/`) · C6.2 ✅ (2026-12-09, 219 KB, commit 5a67a4c; nháp ở `C6-EmbeddedSystems&Firmware/.draft-C6.2/`: `chay.sh` (~1 phút) dịch mọi sketch bằng avr-gcc 7.3.0 + lõi Arduino 1.8.6 và chạy lại mọi mô phỏng simavr 1.6; công cụ AVR giải nén từ `tools/debs/`; ví dụ thân bài chạy được trên Uno thật; bảng 9 chỗ simavr khác chip ở §13.0)
 
 ## Quyết định 2026-12-09 (người dùng)
 
