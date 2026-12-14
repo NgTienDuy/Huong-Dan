@@ -1,13 +1,20 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** C1–C6 đã viết xong nhưng người dùng đánh giá quá khó đọc (2026-12-09): 3 leaf mẫu đã viết lại theo phong cách mới (C2.1, C4.6, C6.2), **chờ người dùng duyệt**; sau đó viết lại toàn bộ C1–C6. C7 hoãn.
-**Updated:** 2026-12-09 (phiên 22)
-**Last session:** claude-code (Opus 5.5), 2026-12-09 (phiên 22): viết lại 3 leaf mẫu cho người chưa biết lập trình: C2.1 (a8afea8), C4.6 (2f0e4b5), C6.2 (5a67a4c). Nháp giữ ở `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/` và `E2E-SYSTEM/.draft-tools/` (chưa commit, chưa push). Dừng chờ người dùng duyệt.
+**State:** Người dùng đã duyệt phong cách mới (2026-12-14). C6.2 đã sửa theo góp ý (6aaa292: thêm độ sâu tới từng thanh ghi). Còn: audit C2.1, C4.6 so với bản cũ; rồi viết lại 83 leaf còn lại (C1–C6). C7 hoãn.
+**Updated:** 2026-12-14 (phiên 23)
+**Last session:** claude-code (Opus 5.5), 2026-12-14 (phiên 23): C6.2 thêm độ sâu thanh ghi (6aaa292): §0.7 số nhị phân và phép toán bit; §1.5 cổng từng bit; §1.7 dòng lái, sườn, đường truyền (mô hình lattice `duong_truyen.py` thay ngspice); §4.6–4.10 Timer1/0/2, bộ chia, CLKPR; §5.6 PWM thanh ghi + so sánh 3 chip; §6.7 input capture; §8.7–8.8 thanh ghi ngắt, bảng vector; Bài 9–14 (lời giải chạy thử); Phụ lục F bản đồ thanh ghi. simavr: thêm 3 chỗ khác chip (TCNT1 ghi khi dừng bị bỏ, SBI ghi cả byte, CLKPR không mô phỏng). Nháp vẫn ở `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/` (chưa commit, chưa push).
 
 ## NEXT ACTION
 
-**Chờ người dùng đọc 3 leaf mẫu (C2.1, C4.6, C6.2) và góp ý.** Sau khi duyệt: sửa 3 mẫu theo góp ý; ghi phong cách đã chốt vào mục "Quy ước viết leaf" bên dưới (mục đó **vẫn mô tả phong cách cũ**: khối ✅, dự đoán, Phụ lục A–D); rồi viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit; C7 sau cùng.
-Tiến độ mẫu: C2.1 ✅ (2026-12-09, 173 KB; nháp + ví dụ + output ở `C2-DataStructures&Algorithms/.draft-C2.1/`, công cụ ghép/kiểm ở scratchpad, sẽ chép vào `.draft-tools/` của nhánh khi xong 3 mẫu) · C4.6 ✅ (2026-12-09, 200 KB, commit 2f0e4b5; nháp ở `C4-OperatingSystems&Concurrency/.draft-C4.6/`; công cụ ghép/kiểm đã chép vào `E2E-SYSTEM/.draft-tools/`) · C6.2 ✅ (2026-12-09, 219 KB, commit 5a67a4c; nháp ở `C6-EmbeddedSystems&Firmware/.draft-C6.2/`: `chay.sh` (~1 phút) dịch mọi sketch bằng avr-gcc 7.3.0 + lõi Arduino 1.8.6 và chạy lại mọi mô phỏng simavr 1.6; công cụ AVR giải nén từ `tools/debs/`; ví dụ thân bài chạy được trên Uno thật; bảng 9 chỗ simavr khác chip ở §13.0)
+1. **Audit C2.1** (rồi **C4.6**) so với bản cũ: `git show aa20a83:"E2E-SYSTEM/C2-DataStructures&Algorithms/<file>"` so với bản hiện tại; liệt kê kiến thức quan trọng bị mất; bổ sung lại bằng lời dễ hiểu, đủ sâu (mức "từng thanh ghi" tương ứng: từng bước của thuật toán, từng trường của cấu trúc, số liệu cụ thể), chạy lại runner trong nháp, ghép, `check.py`, commit mỗi leaf.
+2. Rồi viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit, theo "Quy ước viết leaf" mới bên dưới. C6.3, C6.4 dùng slide PHY3625 05–09 làm mức sàn độ sâu.
+
+## Góp ý của người dùng 2026-12-14
+
+- Phong cách dễ hiểu của 3 leaf mẫu là đúng hướng, **áp dụng cho mọi file khác**.
+- C2.1, C4.6: tạm chưa có ý kiến về nội dung.
+- C6.2: viết tốt nhưng **chưa đủ độ chuyên môn**. Mọi file phải kỹ **ít nhất** bằng slide PHY3625 (`/mnt/d/Projects/EEI-HUS/PHY3625`, nói kỹ tới từng thanh ghi), có thể hơn. (Đã làm cho C6.2 ở phiên 23.)
+- Người dùng không đọc được bản cũ nên không biết bản mới có làm mất kiến thức quan trọng không: nếu mất thì bổ sung lại, giảng giải dễ hiểu hơn.
 
 ## Quyết định 2026-12-09 (người dùng)
 
@@ -34,12 +41,15 @@ Người dùng đọc C1–C6 và nhận xét: mọi file **quá khó đọc**, 
 
 **Phần phải có phần cứng thật vẫn BLOCKED** (ghi ở B.4 và Checkpoint của từng leaf): C5.16 (thiết bị công nghiệp thật), C6.9 (đo dòng), C6.10 (cắt điện trên bo), C6.11 (probe thật), C6.13 (khóa debug, fuse), C6.14 (dữ liệu thiết bị thật, năng lượng), C6.15 (tranh chấp bus DMA, thời gian trên chip), C6.16 (PLC thật).
 
-## Quy ước viết leaf (mọi nhánh)
+## Quy ước viết leaf (mọi nhánh) — phong cách đã duyệt 2026-12-14
 
-- Ghi đè hoàn toàn file khung (bỏ front-matter YAML); không sửa `Cx.0-INDEX.md`. Mở đầu `# Cx.y · <tên> — \`Lv\``, khối `> Mục tiêu của tài liệu` (kèm tiên quyết và điều kiện hoàn thành), `## Mục lục`, §0 (nguyên tắc, công cụ, môi trường, ký hiệu ✅ 🔬 ⚠️, giới hạn và sai sót của dụng cụ), mỗi sub-leaf của roadmap một mục, Checkpoint có lời giải + Tự chấm + Mở rộng, Phụ lục A–D, "Tổng kết: mười điều phải mang theo", chân trang `*Môi trường đo: …*`.
-- Mọi khối ✅ là output thật, chép bằng công cụ ghép (`…` = dòng lược). **Mọi khẳng định về chuẩn, chip hay phần mềm phải có nguồn gốc** (chuẩn, datasheet, mã nguồn); phần không đo được phải ghi rõ là **mô hình**, **giả định** hoặc **BLOCKED**.
-- Dự đoán ghi vào `out/predictions.txt` (giờ từ `date -u`) **trước** khi chạy; chấm nghiêm ở B.3 (đúng cơ chế nhưng sai con số là ½). Giữ lần chạy hỏng trong `out/superseded/` kèm README.
-- Mỗi phép kiểm phải bắt được một lỗi cài sẵn, kiểm cả **lý do**, và đủ mạnh (2 triệu lần Monte Carlo từng bỏ sót lỗi 24,5 %: C6.16 §9.3).
+Mẫu chuẩn: C2.1 (a8afea8), C4.6 (2f0e4b5), C6.2 (6aaa292).
+
+- Mở đầu `# Cx.y · <tên> — \`Lv\``, khối trích dẫn: "Tài liệu này trả lời một câu hỏi", "Bạn cần biết trước" (thường: không cần biết lập trình), "Đọc xong, bạn sẽ" (gạch đầu dòng), "Cách đọc"; `## Mục lục`; §0 chuẩn bị (ký hiệu, công cụ, cách đọc code, từ dùng suốt tài liệu); thân bài đi từ khái niệm nền lên; `## N. Thí nghiệm đi sâu` ở cuối; bài tập có lời giải trong `<details>`; Checkpoint; Phụ lục (bảng tra, triệu chứng → nguyên nhân, danh sách kiểm, từ điển Anh – Việt, đọc thêm, …); "Tóm tắt"; chân trang môi trường.
+- Mục có thể chạy lại ghi "(tự chạy)", mục sâu hơn ghi "(đi sâu)". Mỗi khái niệm giải thích từ số 0; thuật ngữ tiếng Anh giải thích bằng tiếng Việt lần đầu.
+- **Độ sâu tối thiểu**: bằng slide PHY3625 (từng thanh ghi, từng bit, bảng chế độ, quy trình từng bước, công thức kèm ví dụ số). Với nhánh không phải nhúng: mức tương đương (từng bước của thuật toán, từng trường của cấu trúc dữ liệu, từng system call, từng trường của gói tin), kèm ví dụ số cụ thể.
+- Khi viết lại một leaf: so với bản cũ (`git show aa20a83:<file>`), không làm mất kiến thức quan trọng; viết lại bằng lời dễ hiểu.
+- Output hiện ra phải là output thật (ghép bằng `assemble.py` từ `out/`); khẳng định về chuẩn, chip hay phần mềm phải có nguồn (đoạn trích datasheet hay mã nguồn); số suy ra phải tính lại; mô phỏng khác chip ở đâu phải ghi rõ chip làm gì.
 - Tiếng Việt, code và identifier tiếng Anh; leaf dùng CRLF. Nháp ở `<nhánh>/.draft-Cx.y/`, không commit; chỉ xóa khi người dùng cho phép.
 - Repo public: che MAC, hostname, SSID, tên VPN; không đăng lời giải `.hdl` của nand2tetris; không bao giờ commit hay in khóa.
 
