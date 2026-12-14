@@ -1,13 +1,13 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Người dùng đã duyệt phong cách mới (2026-12-14). C6.2 đã sửa theo góp ý (6aaa292: thêm độ sâu tới từng thanh ghi). Còn: audit C2.1, C4.6 so với bản cũ; rồi viết lại 83 leaf còn lại (C1–C6). C7 hoãn.
+**State:** Người dùng đã duyệt phong cách mới (2026-12-14). C6.2 sâu tới thanh ghi (6aaa292); C2.1 đã bù kiến thức mất (55de277); C4.6 đã bù kiến thức mất (commit "docs(C4): restore measured knowledge lost in the C4.6 rewrite"). Tiếp: viết lại 83 leaf còn lại.
 **Updated:** 2026-12-14 (phiên 23)
 **Last session:** claude-code (Opus 5.5), 2026-12-14 (phiên 23): C6.2 thêm độ sâu thanh ghi (6aaa292): §0.7 số nhị phân và phép toán bit; §1.5 cổng từng bit; §1.7 dòng lái, sườn, đường truyền (mô hình lattice `duong_truyen.py` thay ngspice); §4.6–4.10 Timer1/0/2, bộ chia, CLKPR; §5.6 PWM thanh ghi + so sánh 3 chip; §6.7 input capture; §8.7–8.8 thanh ghi ngắt, bảng vector; Bài 9–14 (lời giải chạy thử); Phụ lục F bản đồ thanh ghi. simavr: thêm 3 chỗ khác chip (TCNT1 ghi khi dừng bị bỏ, SBI ghi cả byte, CLKPR không mô phỏng). Nháp vẫn ở `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/` (chưa commit, chưa push).
 
 ## NEXT ACTION
 
-1. **Audit C2.1** (rồi **C4.6**) so với bản cũ: `git show aa20a83:"E2E-SYSTEM/C2-DataStructures&Algorithms/<file>"` so với bản hiện tại; liệt kê kiến thức quan trọng bị mất; bổ sung lại bằng lời dễ hiểu, đủ sâu (mức "từng thanh ghi" tương ứng: từng bước của thuật toán, từng trường của cấu trúc, số liệu cụ thể), chạy lại runner trong nháp, ghép, `check.py`, commit mỗi leaf.
-2. Rồi viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit, theo "Quy ước viết leaf" mới bên dưới. C6.3, C6.4 dùng slide PHY3625 05–09 làm mức sàn độ sâu.
+1. Viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit, theo "Quy ước viết leaf" bên dưới; mỗi leaf audit với `git show aa20a83:<file>` để không mất kiến thức (C2.1, C4.6 đã làm: runner `.draft-*/chay_bo_sung.sh`). C4.6: thí nghiệm strace (hiệu ứng người quan sát) không khôi phục được vì không có strace/gdb. Nhắc người dùng: các commit chỉ ở máy, chưa push.
+2. C6.3, C6.4 dùng slide PHY3625 05–09 làm mức sàn độ sâu. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`.
 
 ## Góp ý của người dùng 2026-12-14
 
