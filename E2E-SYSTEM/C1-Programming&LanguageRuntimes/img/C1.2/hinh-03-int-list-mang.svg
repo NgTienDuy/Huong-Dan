@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420"><title>Một số nguyên 28 byte, list so với mảng numpy</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">Số 1000003 trong CPython 3.12: 28 byte (đọc thật ở mục 2.5)</text>
+<rect x="20" y="44" width="230" height="56" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="135.0" y="60" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">đếm tham chiếu</text>
+<text x="135.0" y="84" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">03 00 00 00 00 00 00 00</text>
+<text x="135.0" y="114" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">8 byte</text>
+<rect x="250" y="44" width="230" height="56" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="365.0" y="60" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">trỏ tới kiểu int</text>
+<text x="365.0" y="84" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">20 9f a3 00 00 00 00 00</text>
+<text x="365.0" y="114" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">8 byte</text>
+<rect x="480" y="44" width="230" height="56" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="595.0" y="60" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">số chữ số, dấu</text>
+<text x="595.0" y="84" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">08 00 00 00 00 00 00 00</text>
+<text x="595.0" y="114" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">8 byte</text>
+<rect x="710" y="44" width="130" height="56" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="775.0" y="60" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">giá trị</text>
+<text x="775.0" y="84" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">43 42 0f 00</text>
+<text x="775.0" y="114" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">4 byte</text>
+<text x="20" y="156" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">list: mỗi ô là một địa chỉ, số nằm rải rác</text>
+<rect x="60" y="176" width="90" height="34" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="105.0" y="193.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">địa chỉ</text>
+<rect x="40" y="262" width="110" height="40" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="95.0" y="274.85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">int 28 byte</text>
+<text x="95.0" y="289.15000000000003" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000000</text>
+<line x1="105" y1="210" x2="95" y2="260" stroke="#111827" stroke-width="1.8"/>
+<polygon points="95,260 101.9,251.2 92.1,249.2" fill="#111827"/>
+<rect x="150" y="176" width="90" height="34" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="195.0" y="193.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">địa chỉ</text>
+<rect x="210" y="262" width="110" height="40" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="265.0" y="274.85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">int 28 byte</text>
+<text x="265.0" y="289.15000000000003" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000001</text>
+<line x1="195" y1="210" x2="265" y2="260" stroke="#111827" stroke-width="1.8"/>
+<polygon points="265,260 259.8,250.1 254.0,258.3" fill="#111827"/>
+<rect x="240" y="176" width="90" height="34" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="285.0" y="193.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">địa chỉ</text>
+<rect x="330" y="262" width="110" height="40" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="385.0" y="274.85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">int 28 byte</text>
+<text x="385.0" y="289.15000000000003" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000002</text>
+<line x1="285" y1="210" x2="385" y2="260" stroke="#111827" stroke-width="1.8"/>
+<polygon points="385,260 378.3,251.1 373.8,260.0" fill="#111827"/>
+<text x="250" y="326" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">8 + 28 byte mỗi số; muốn cộng phải đi theo địa chỉ, xem kiểu, tạo object mới</text>
+<text x="520" y="156" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">mảng numpy int64: số nằm sát nhau</text>
+<rect x="540" y="176" width="110" height="34" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="595.0" y="193.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000000</text>
+<rect x="650" y="176" width="110" height="34" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="705.0" y="193.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000001</text>
+<rect x="760" y="176" width="110" height="34" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="815.0" y="193.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">1000002</text>
+<text x="705" y="230" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">8 byte mỗi số, một kiểu duy nhất ghi ở đầu mảng</text>
+<text x="705" y="250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">vòng lặp C chạy thẳng qua, CPU nạp sẵn được cả dãy</text>
+<rect x="540" y="276" width="330" height="56" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="705.0" y="295.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Đo ở mục 11.3, tính 2x + 1 cho 1 triệu số:</text>
+<text x="705.0" y="312.45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">vòng lặp 35,0 ms   ·   numpy 0,47 ms</text>
+<text x="20" y="384" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Đó là lý do Python “chậm” với từng con số mà vẫn dùng được cho tính toán lớn: đưa cả mảng cho thư viện viết bằng C.</text></svg>

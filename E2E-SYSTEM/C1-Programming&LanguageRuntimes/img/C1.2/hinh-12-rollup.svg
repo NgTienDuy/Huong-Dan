@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330"><title>Gói rollup: dữ liệu chảy qua các khâu</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="14" y="60" width="112" height="54" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="70.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ev.jsonl</text>
+<text x="70" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ chữ</text>
+<line x1="126" y1="87" x2="149" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="149,87 139.0,82.0 139.0,92.0" fill="#111827"/>
+<rect x="150" y="60" width="112" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="206.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">read_jsonl</text>
+<text x="206" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ RawRecord</text>
+<line x1="262" y1="87" x2="285" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="285,87 275.0,82.0 275.0,92.0" fill="#111827"/>
+<rect x="286" y="60" width="112" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="342.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Parse</text>
+<text x="342" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ Event</text>
+<line x1="398" y1="87" x2="421" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="421,87 411.0,82.0 411.0,92.0" fill="#111827"/>
+<rect x="422" y="60" width="112" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="478.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">FilterBy</text>
+<text x="478" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ Event</text>
+<line x1="534" y1="87" x2="557" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="557,87 547.0,82.0 547.0,92.0" fill="#111827"/>
+<rect x="558" y="60" width="112" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="614.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Clip</text>
+<text x="614" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ Event</text>
+<line x1="670" y1="87" x2="693" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="693,87 683.0,82.0 683.0,92.0" fill="#111827"/>
+<rect x="694" y="60" width="112" height="54" rx="4" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">summarize</text>
+<text x="750" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ Summary</text>
+<line x1="806" y1="87" x2="829" y2="87" stroke="#111827" stroke-width="1.8"/>
+<polygon points="829,87 819.0,82.0 819.0,92.0" fill="#111827"/>
+<rect x="830" y="60" width="112" height="54" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="886.0" y="87.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">write_summary</text>
+<text x="886" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">→ JSON</text>
+<rect x="272" y="36" width="402" height="112" rx="4" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="473" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">Pipeline: các khâu tùy chọn theo dòng lệnh</text>
+<text x="20" y="172" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">-a buy --clip 0 100</text>
+<text x="70" y="196" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">10  buy</text>
+<text x="206" y="196" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">✓</text>
+<text x="342" y="196" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">10</text>
+<text x="478" y="196" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">10</text>
+<text x="614" y="196" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">10</text>
+<text x="70" y="218" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">5.5 sell</text>
+<text x="206" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">✓</text>
+<text x="342" y="218" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">5.5</text>
+<text x="478" y="218" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">✗</text>
+<text x="614" y="218" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="70" y="240" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thiếu user</text>
+<text x="206" y="240" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">✓</text>
+<text x="342" y="240" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">✗ log</text>
+<text x="478" y="240" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="614" y="240" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="70" y="262" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">abc</text>
+<text x="206" y="262" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">✗ log</text>
+<text x="342" y="262" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="478" y="262" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="614" y="262" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827"></text>
+<text x="70" y="284" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">200 buy</text>
+<text x="206" y="284" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">✓</text>
+<text x="342" y="284" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">200</text>
+<text x="478" y="284" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">200</text>
+<text x="614" y="284" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">100</text>
+<text x="750" y="231.55" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">count 2</text>
+<text x="750" y="248.45000000000002" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">total 110.0</text>
+<text x="888" y="240" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">mean 55.0</text></svg>

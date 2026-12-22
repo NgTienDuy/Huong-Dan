@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340"><title>Từ thư mục nguồn tới lệnh gõ được</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="40" width="220" height="200" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="130" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">mã nguồn (kho git)</text>
+<text x="36" y="68.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">nhietke/</text>
+<text x="36" y="92.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">  pyproject.toml</text>
+<text x="36" y="116.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">  src/nhietke/</text>
+<text x="36" y="140.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">    __init__.py</text>
+<text x="36" y="164.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">    cli.py</text>
+<text x="36" y="188.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">    py.typed</text>
+<text x="36" y="212.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">  tests/</text>
+<line x1="240" y1="140" x2="318" y2="140" stroke="#111827" stroke-width="1.8"/>
+<polygon points="318,140 308.0,135.0 308.0,145.0" fill="#111827"/>
+<text x="279" y="124" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">build</text>
+<rect x="320" y="60" width="240" height="160" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="440" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">file wheel (một file zip)</text>
+<text x="440" y="44" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">nhietke-0.1.0-py3-none-any.whl</text>
+<text x="336" y="101.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">nhietke/*.py, py.typed</text>
+<text x="336" y="127.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">dist-info/METADATA</text>
+<text x="336" y="153.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">dist-info/entry_points.txt</text>
+<text x="336" y="179.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">dist-info/RECORD (mã băm)</text>
+<line x1="560" y1="140" x2="638" y2="140" stroke="#111827" stroke-width="1.8"/>
+<polygon points="638,140 628.0,135.0 628.0,145.0" fill="#111827"/>
+<text x="599" y="124" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#111827">pip install</text>
+<rect x="640" y="60" width="300" height="160" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="790" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">môi trường ảo .venv</text>
+<text x="654" y="89.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">.venv/bin/python</text>
+<text x="654" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">.venv/lib/python3.12/</text>
+<text x="654" y="141.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">  site-packages/nhietke/</text>
+<text x="654" y="167.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">.venv/bin/nhietke</text>
+<text x="790" y="202" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">lệnh sinh ra từ entry_points.txt</text>
+<line x1="790" y1="220" x2="790" y2="254" stroke="#111827" stroke-width="1.8"/>
+<polygon points="790,254 795.0,244.0 785.0,244.0" fill="#111827"/>
+<rect x="640" y="256" width="300" height="40" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="790.0" y="276.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">$ nhietke 80  →  80 -&gt; 25.8 °C</text>
+<text x="36" y="268" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">tests/ không nằm trong wheel.</text>
+<text x="20" y="322" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">“py3-none-any” đọc là: chạy với mọi Python 3, không cần ABI riêng, mọi hệ điều hành. Gói có mã C thì tên dài hơn, ví dụ cp312-cp312-win_amd64.</text></svg>
