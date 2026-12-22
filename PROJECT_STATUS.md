@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C2.1, C4.6, C6.2. Tiếp theo: C1.2.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C2.1, C4.6, C6.2. Tiếp theo: C1.3-Go.
 **Updated:** 2026-12-22 (phiên 26)
-**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59). Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59) và C1.2. Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.2 (Python)** theo cùng khung với C1.1 (9204a59): người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình đối tượng) rồi cái riêng (CPython trên Linux và Windows, MicroPython nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.2/`; nháp ở `.draft-C1.2/` (doc/, vidu/, out/, hinh/, tools/). Bản cũ để audit: `git show 9fab9df:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.2-Python.md"`.
-2. Sau đó lần lượt C1.3-Go, C1.3-Rust, C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
+1. **Viết lại C1.3-Go** theo cùng khung với C1.1 và C1.2: người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình goroutine) rồi cái riêng (Linux, Windows, biên dịch chéo ARM, TinyGo nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.3-Go/`; nháp ở `.draft-C1.3-Go/` (doc/, vidu/, out/, hinh/, tools/; chép công cụ từ `.draft-C1.2/tools/`). Bản cũ để audit: `git show 0486d5b:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Go.md"`.
+2. Sau đó lần lượt C1.3-Rust, C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.2 (phiên 26): XONG
+
+- 251 KB, 18 chương (0–17) + Phụ lục A–I, 12 hình, 9 bài tập, Checkpoint `rollup` (24 test). check.py 0 lỗi. 55 dẫn chiếu ở 12 leaf khác đã đổi sang số mục mới; C1.4, C1.5, C1.8, C1.12 có vài câu sửa nội dung cho khớp.
+- Nền: CPython 3.12.3 (Linux), 3.14.6 (Windows), 3.14.6 và bản không GIL 3.14t (Linux, tải bằng `uv`), PyPy 7.3.15, MicroPython 1.22.1. `source tools/env.sh` dựng lại; chạy lại tất cả trừ phép đo: `tools/chay_het.sh` (khoảng một phút); so sánh: `python3 tools/so_out.py CŨ MỚI`.
+- Gói `rollup` dựng lại **chỉ từ chữ trong bài** (`tools/dung_tu_bai.py`) giống hệt `vidu/rollup` đã test: ruff sạch, `mypy --strict` sạch, 24 test đạt, độ phủ 97,05 %.
+- Bài học: `ru_maxrss` của tiến trình con thừa hưởng từ tiến trình cha (`/bin/true` cũng báo 11 MB), phải đọc `VmHWM` từ bên trong; `st.binary()` của Hypothesis không tìm ra lỗi SLIP trong 100 lần, phải trộn byte đặc biệt; `uv venv` không ghim `--python` thì tự chọn bản mới nhất; đo thời gian Python Windows qua WSL dao động 39–60 ns nên không đăng.
+- Còn trong `%TEMP%` của Windows: thư mục rỗng `c12py`.
 
 ## Tiến độ C1.1 (phiên 25–26): XONG, commit 9204a59
 
