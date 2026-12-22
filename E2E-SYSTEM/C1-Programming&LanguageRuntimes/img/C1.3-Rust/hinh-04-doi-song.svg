@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330"><title>Đời sống: phần chương trình mà một tham chiếu còn dùng được</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="56" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">let r;</text>
+<text x="20" y="82" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">{</text>
+<text x="20" y="108" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">    let x = String::from("a");</text>
+<text x="20" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">    r = &amp;x;</text>
+<text x="20" y="160" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">}</text>
+<text x="20" y="186" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">println!("{r}");</text>
+<rect x="310" y="98" width="26" height="72" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="323" y="86" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">x</text>
+<rect x="360" y="124" width="26" height="72" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="373" y="112" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c" font-weight="bold">r</text>
+<text x="20" y="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#b91c1c" font-weight="bold">E0597: r còn dùng khi x đã mất</text>
+<text x="20" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">Không dịch được</text>
+<text x="500" y="56" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">let mut x = String::from("a");</text>
+<text x="500" y="82" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">let r = &amp;x;</text>
+<text x="500" y="108" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">println!("{r}");</text>
+<text x="500" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">x.push('b');   // đã hết mượn</text>
+<text x="500" y="160" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827"></text>
+<text x="500" y="186" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827"></text>
+<rect x="800" y="46" width="26" height="98" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="813" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">x</text>
+<rect x="850" y="72" width="26" height="46" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="863" y="60" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">r</text>
+<text x="500" y="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#15803d" font-weight="bold">Dịch được: r hết đời ở lần dùng cuối</text>
+<text x="500" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">Dịch được</text>
+<line x1="478" y1="14" x2="478" y2="284" stroke="#6b7280" stroke-width="1"/>
+<text x="20" y="306" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Luật duy nhất: thanh của tham chiếu phải nằm trọn trong thanh của thứ nó trỏ tới. Thanh của tham chiếu dừng ở lần dùng cuối.</text></svg>

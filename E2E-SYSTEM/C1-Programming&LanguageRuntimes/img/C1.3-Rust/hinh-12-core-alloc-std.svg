@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340"><title>Ba tầng của thư viện chuẩn</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="46" width="420" height="64" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="40" y="68" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="17" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">std</text>
+<text x="40" y="92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">file, mạng, luồng, HashMap, println!</text>
+<text x="560" y="78" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">hệ điều hành</text>
+<text x="810" y="78" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Linux, Windows, macOS, ESP-IDF…</text>
+<rect x="20" y="122" width="420" height="64" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="40" y="144" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="17" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">alloc</text>
+<text x="40" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">Vec, String, Box, Rc, Arc, format!</text>
+<text x="560" y="154" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">một bộ cấp phát do bạn chọn</text>
+<text x="810" y="154" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">chip có vài chục KB RAM trở lên</text>
+<rect x="20" y="198" width="420" height="64" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="40" y="220" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="17" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">core</text>
+<text x="40" y="244" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">Option, Result, iterator, slice, &amp;str, atomic, f32…</text>
+<text x="560" y="230" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">không cần gì</text>
+<text x="810" y="230" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">mọi chip: Uno 2 KB RAM cũng được</text>
+<text x="560" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">đòi hỏi</text>
+<text x="810" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">chạy ở đâu</text>
+<text x="230" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">tầng</text>
+<text x="20" y="294" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Tầng trên gồm cả tầng dưới: Option bạn dùng từ đầu bài chính là core::option::Option.</text>
+<text x="20" y="318" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">#![no_std] nghĩa là chỉ lấy core. Thư viện viết theo cách đó chạy được cả trên máy tính lẫn trên vi điều khiển.</text></svg>

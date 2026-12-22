@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360"><title>Một gói cargo gồm một crate thư viện, các crate chương trình và crate test</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="20" width="620" height="290" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="34" y="38" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">gói tram: một Cargo.toml</text>
+<rect x="40" y="60" width="270" height="150" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="175" y="78" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">crate thư viện: src/lib.rs</text>
+<rect x="56" y="96" width="238" height="48" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="175.0" y="112.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mod dong  (src/dong.rs)</text>
+<text x="175.0" y="127.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">pub: ai cũng gọi được</text>
+<rect x="56" y="152" width="238" height="48" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="175.0" y="168.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mod tests  (#[cfg(test)])</text>
+<text x="175.0" y="183.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thấy cả phần riêng tư</text>
+<rect x="360" y="60" width="260" height="56" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="490.0" y="80.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">crate chương trình: src/main.rs</text>
+<text x="490.0" y="95.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">use tram::…</text>
+<rect x="360" y="130" width="260" height="56" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="490.0" y="150.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mỗi file tests/x.rs là một crate</text>
+<text x="490.0" y="165.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chỉ thấy phần pub</text>
+<rect x="40" y="232" width="580" height="56" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="330.0" y="260.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Cargo.lock: bản chính xác của từng thư viện, để máy khác dịch ra cùng một thứ</text>
+<line x1="358" y1="88" x2="312" y2="100" stroke="#111827" stroke-width="1.8"/>
+<polygon points="312,100 322.9,102.3 320.4,92.6" fill="#111827"/>
+<line x1="358" y1="158" x2="312" y2="140" stroke="#111827" stroke-width="1.8"/>
+<polygon points="312,140 319.5,148.3 323.1,139.0" fill="#111827"/>
+<rect x="720" y="60" width="210" height="56" rx="4" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="825.0" y="80.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">serde 1.0.230</text>
+<text x="825.0" y="95.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chỉ khi bật tính năng json</text>
+<rect x="720" y="130" width="210" height="56" rx="4" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="825.0" y="150.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">proptest</text>
+<text x="825.0" y="165.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chỉ khi chạy test</text>
+<line x1="640" y1="70" x2="718" y2="84" stroke="#6b7280" stroke-width="1.8"/>
+<polygon points="718,84 709.0,77.3 707.3,87.2" fill="#6b7280"/>
+<line x1="622" y1="160" x2="718" y2="158" stroke="#6b7280" stroke-width="1.8"/>
+<polygon points="718,158 707.9,153.2 708.1,163.2" fill="#6b7280"/>
+<text x="825" y="38" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">crates.io</text>
+<text x="20" y="338" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">crate là đơn vị mà rustc dịch một lần. module chỉ là cách chia tên bên trong một crate.</text></svg>

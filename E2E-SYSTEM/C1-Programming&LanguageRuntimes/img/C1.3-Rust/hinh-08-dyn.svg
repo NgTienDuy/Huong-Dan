@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410"><title>&amp;dyn Hinh là hai địa chỉ: dữ liệu và bảng hàm</title><rect width="100%" height="100%" fill="#ffffff"/><text x="100" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">dữ liệu</text>
+<text x="390" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ba tham chiếu &amp;dyn Hinh</text>
+<text x="760" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">bảng hàm, nằm trong file chương trình</text>
+<rect x="40" y="56" width="120" height="40" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="100.0" y="76.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Vuong 2.0</text>
+<text x="390" y="46" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">v</text>
+<rect x="310" y="56" width="80" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="350.0" y="76.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dữ liệu</text>
+<rect x="390" y="56" width="80" height="40" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="430.0" y="76.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">bảng hàm</text>
+<line x1="310" y1="76" x2="162" y2="76" stroke="#a16207" stroke-width="1.8"/>
+<polygon points="162,76 172.0,81.0 172.0,71.0" fill="#a16207"/>
+<line x1="470" y1="76" x2="618" y2="58" stroke="#6d28d9" stroke-width="1.8"/>
+<polygon points="618,58 607.5,54.2 608.7,64.2" fill="#6d28d9"/>
+<rect x="40" y="148" width="120" height="40" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="100.0" y="168.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Vuong 3.0</text>
+<text x="390" y="138" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">v2</text>
+<rect x="310" y="148" width="80" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="350.0" y="168.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dữ liệu</text>
+<rect x="390" y="148" width="80" height="40" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="430.0" y="168.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">bảng hàm</text>
+<line x1="310" y1="168" x2="162" y2="168" stroke="#a16207" stroke-width="1.8"/>
+<polygon points="162,168 172.0,173.0 172.0,163.0" fill="#a16207"/>
+<line x1="470" y1="168" x2="618" y2="74" stroke="#6d28d9" stroke-width="1.8"/>
+<polygon points="618,74 606.9,75.1 612.2,83.6" fill="#6d28d9"/>
+<rect x="40" y="240" width="120" height="40" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="100.0" y="260.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Tron 1.0</text>
+<text x="390" y="230" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">t</text>
+<rect x="310" y="240" width="80" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="350.0" y="260.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dữ liệu</text>
+<rect x="390" y="240" width="80" height="40" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="430.0" y="260.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">bảng hàm</text>
+<line x1="310" y1="260" x2="162" y2="260" stroke="#a16207" stroke-width="1.8"/>
+<polygon points="162,260 172.0,265.0 172.0,255.0" fill="#a16207"/>
+<line x1="470" y1="260" x2="618" y2="218" stroke="#6d28d9" stroke-width="1.8"/>
+<polygon points="618,218 607.0,215.9 609.7,225.5" fill="#6d28d9"/>
+<rect x="620" y="44" width="280" height="28" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="58.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">bảng của Vuong</text>
+<rect x="620" y="72" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="84.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">hàm dọn: không có</text>
+<rect x="620" y="97" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="109.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">cỡ 8, căn 8</text>
+<rect x="620" y="122" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="134.5" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Vuong::dien_tich</text>
+<rect x="620" y="147" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="159.5" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Vuong::canh</text>
+<rect x="620" y="204" width="280" height="28" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="218.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">bảng của Tron</text>
+<rect x="620" y="232" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="244.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">hàm dọn: không có</text>
+<rect x="620" y="257" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="269.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">cỡ 8, căn 8</text>
+<rect x="620" y="282" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="294.5" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Tron::dien_tich</text>
+<rect x="620" y="307" width="280" height="25" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="760.0" y="319.5" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Tron::canh</text>
+<text x="20" y="362" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">h.dien_tich(): đọc địa chỉ bảng, đọc địa chỉ hàm trong bảng, rồi nhảy tới đó. Trình biên dịch không biết trước sẽ nhảy đi đâu,</text>
+<text x="20" y="386" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">nên không chép được thân hàm vào chỗ gọi. Bản generic biết trước nên chép được, và nhanh hơn (đo ở mục 5.8).</text></svg>
