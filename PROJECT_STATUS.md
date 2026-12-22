@@ -10,7 +10,7 @@
 2. Sau đó lần lượt C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
 
-## Tiến độ C1.3-Go (phiên 26): XONG
+## Tiến độ C1.3-Go (phiên 26): XONG, commit 861faa0
 
 - 247 KB, 17 chương (0–16) + Phụ lục A–D, 12 hình, 5 bài tập có lời giải đã chạy, Checkpoint `rollupd`. check.py 0 lỗi. 4 dẫn chiếu ở C4.1 đổi sang số mục mới; liên kết hỏng `C1.3-Go-or-Rust.md` trong C1.0-INDEX đã sửa.
 - Nền: Go 1.27.5 (Linux, Windows chạy thật, ARM64 bằng qemu), TinyGo 0.45.0 (Uno bằng simavr, Cortex-M3 bằng qemu; Pico, ESP32, STM32F401 chỉ dịch). `source tools/env.sh` dựng lại công cụ.
