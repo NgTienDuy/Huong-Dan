@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Người dùng đã duyệt phong cách mới (2026-12-14). Góp ý 2026-12-15: mọi leaf phải có **cái chung** (mô hình không phụ thuộc hãng) **và cái riêng** (nhiều chip, nhiều bộ công cụ). C6.2 đã viết lại theo khung đó và commit (38b7394, 2026-12-15). Tiếp theo: các leaf còn lại, bắt đầu C6.3, C6.4.
-**Updated:** 2026-12-15 (phiên 24)
-**Last session:** claude-code (Opus 5.5), 2026-12-15 (phiên 24): C6.2 "chung + riêng" (38b7394, 691 KB): mỗi chương mô hình chung → ATmega328P (simavr) → STM32F407/F411 tới thanh ghi (CMSIS/LL/HAL, chạy trong Renode 1.17.0) → ESP32 (arduino-esp32 4.0.0 / ESP-IDF v6.1.1, dịch bằng PlatformIO 6.2.0, hành vi tính từ TRM, ghi "(dịch, chưa chạy)") → bảng so sánh; Bài 15–21 có lời giải chạy thử; bảng R1–R12 Renode khác chip (tái hiện có chủ ý); Phụ lục A–F thêm STM32F4/ESP32 (bảng API tương đương, bản đồ thanh ghi sinh từ header bằng `tools/bang_thanh_ghi.py`). check.py 0 lỗi (193 heading, 597 tham chiếu). Nháp vẫn ở `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/` (chưa commit). Commit chỉ ở máy, chưa push.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C2.1, C4.6, C6.2. Tiếp theo: C1.2.
+**Updated:** 2026-12-22 (phiên 26)
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59). Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. C6.2 "chung + riêng" XONG (38b7394). Phiên sau: viết lại C6.3 (bus: UART, I²C, SPI, CAN) theo cùng khung: mô hình chung của bus; ATmega328P (USART0, TWI, SPI; chạy simavr + harness bus mức chân của C6.3); STM32F4 (USART/I2C/SPI/bxCAN tới thanh ghi, chạy Renode; kiểm từng mô hình Renode với datasheet trước khi tin); ESP32 (UART/I2C/SPI/TWAI, dịch PlatformIO, tính từ TRM); slide PHY3625 05–09 là mức sàn độ sâu; audit với `git show aa20a83:<file>` để không mất kiến thức cũ. Công cụ dùng lại từ `.draft-C6.2/tools/` (Renode, arm-none-eabi-gcc, PlatformIO ở scratchpad: nếu scratchpad bị xóa thì cài lại theo dòng "Công cụ" bên dưới).
-2. Sau đó: viết lại 83 leaf còn lại (C1–C6), mỗi leaf một commit, theo "Quy ước viết leaf" (đã thêm quy tắc chung + riêng); mỗi leaf audit với `git show aa20a83:<file>` để không mất kiến thức. C6.3, C6.4 dùng slide PHY3625 05–09 làm mức sàn độ sâu, nhưng mỗi bus/ADC phải có cả ATmega328P, STM32F4, ESP32. Nhắc người dùng: các commit chỉ ở máy, chưa push.
+1. **Viết lại C1.2 (Python)** theo cùng khung với C1.1 (9204a59): người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình đối tượng) rồi cái riêng (CPython trên Linux và Windows, MicroPython nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.2/`; nháp ở `.draft-C1.2/` (doc/, vidu/, out/, hinh/, tools/). Bản cũ để audit: `git show 9fab9df:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.2-Python.md"`.
+2. Sau đó lần lượt C1.3-Go, C1.3-Rust, C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.1 (phiên 25–26): XONG, commit 9204a59
+
+- 547 KB, 18 chương + Phụ lục A–I, 12 hình, 9 bài tập, Checkpoint chạy trên bốn nền. check.py 0 lỗi (249 tham chiếu). 195 lệnh ví dụ chạy lại hai lần liên tiếp, không lệnh nào lỗi; khác nhau chỉ ở địa chỉ và số đo. 156 file C lấy ngược ra từ bài: 149 dịch được, 7 file còn lại cố ý sai hoặc cần header của chip/MSVC. 106 dẫn chiếu ở 16 leaf khác đã đổi sang số mục mới.
+- Bốn nền: gcc 13.3 (+ clang 18), MSVC 19.51 (`tools/msvc.sh`, `tools/msvc_lenh.sh`), STM32F405 trong `qemu-system-arm -M netduinoplus2` (`tools/cm4/`), ATmega328P trong simavr (`tools/avr_run.c`). `source tools/env.sh` dựng lại công cụ từ `tools/debs/`.
+- Chạy lại tất cả: `python3 tools/tao_viec.py > viec.txt; bash chay_het.sh` (khoảng 35 giây, 5 việc cùng lúc); so với lần trước: `tools/so_out.py CŨ MỚI`.
+- Công cụ chung mới trong `E2E-SYSTEM/.draft-tools/`: `prosenums.py` (số trong lời văn không có trong output của cùng chương), `doi_muc.py` (đổi số mục ở các leaf khác).
+- Bài học: hai việc chạy cùng lúc không được dùng chung thư mục tạm (asm4.sh từng mất một khối vì vậy); khối trích theo số dòng (`{{out:…:A-B}}`) phải soát lại mép sau mỗi lần chạy lại; một file out/ có thể bị ghi đè bởi lệnh khác tên nên phải đối chiếu lời giải thích với khối.
+- Còn trong `%TEMP%` của Windows do các công cụ này tạo: `c11env.bat`, `c11asm*`, `c11msvc`.
 
 ## Tiến độ C6.2 chung + riêng (phiên 24)
 
