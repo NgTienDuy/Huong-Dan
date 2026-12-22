@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380"><title>Từ mã nguồn tới CPU: C, Go, Python</title><rect width="100%" height="100%" fill="#ffffff"/><text x="80" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">mã nguồn</text>
+<text x="285" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">trên máy của bạn</text>
+<text x="590" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">chép sang máy chạy</text>
+<text x="875" y="22" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">khởi động</text>
+<rect x="20" y="60" width="120" height="50" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="80.0" y="85.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">chao.c</text>
+<line x1="140" y1="85" x2="218" y2="85" stroke="#111827" stroke-width="1.8"/>
+<polygon points="218,85 208.0,80.0 208.0,90.0" fill="#111827"/>
+<rect x="220" y="60" width="130" height="50" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="285.0" y="76.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">dịch bằng</text>
+<text x="285.0" y="93.45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">GCC</text>
+<line x1="350" y1="85" x2="438" y2="85" stroke="#111827" stroke-width="1.8"/>
+<polygon points="438,85 428.0,80.0 428.0,90.0" fill="#111827"/>
+<text x="875" y="85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">0,3 ms</text>
+<rect x="20" y="160" width="120" height="50" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="80.0" y="185.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">chao.go</text>
+<line x1="140" y1="185" x2="218" y2="185" stroke="#111827" stroke-width="1.8"/>
+<polygon points="218,185 208.0,180.0 208.0,190.0" fill="#111827"/>
+<rect x="220" y="160" width="130" height="50" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="285.0" y="176.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">dịch bằng</text>
+<text x="285.0" y="193.45000000000002" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">go build</text>
+<line x1="350" y1="185" x2="438" y2="185" stroke="#111827" stroke-width="1.8"/>
+<polygon points="438,185 428.0,180.0 428.0,190.0" fill="#111827"/>
+<text x="875" y="185" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">0,9 ms</text>
+<rect x="20" y="260" width="120" height="50" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="80.0" y="285.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">chao.py</text>
+<line x1="140" y1="285" x2="438" y2="285" stroke="#111827" stroke-width="1.8"/>
+<polygon points="438,285 428.0,280.0 428.0,290.0" fill="#111827"/>
+<text x="285" y="274" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">chép nguyên file</text>
+<text x="875" y="285" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">12,7 ms</text>
+<rect x="440" y="60" width="120" height="50" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="500.0" y="77.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã của bạn</text>
+<text x="500.0" y="92.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">16 KB</text>
+<text x="572" y="85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">+</text>
+<rect x="585" y="60" width="215" height="50" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="692.5" y="77.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">libc.so.6</text>
+<text x="692.5" y="92.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">phải có sẵn trên máy đó</text>
+<rect x="440" y="160" width="120" height="50" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="500.0" y="177.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã của bạn</text>
+<text x="500.0" y="192.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">+ thư viện</text>
+<rect x="560" y="160" width="240" height="50" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="680.0" y="177.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">runtime: lập lịch goroutine, dọn rác</text>
+<text x="680.0" y="192.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">tất cả một file 2,35 MB</text>
+<rect x="440" y="260" width="120" height="50" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="500.0" y="285.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chao.py</text>
+<text x="572" y="285" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">+</text>
+<rect x="585" y="260" width="215" height="50" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="692.5" y="277.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">trình thông dịch Python</text>
+<text x="692.5" y="292.8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">phải cài trên máy đó</text>
+<text x="20" y="352" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Khung nét đứt là thứ máy chạy phải có sẵn. Go không cần gì cả: đó là lý do nó hợp với việc chép một file lên nghìn máy chủ.</text></svg>

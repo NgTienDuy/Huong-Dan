@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250"><title>Chuỗi "Độ ẩm" trong bộ nhớ</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="60" y="30" width="156" height="56" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="138.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Đ</text>
+<text x="138.0" y="72" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">U+0110</text>
+<rect x="60" y="96" width="78" height="38" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="99.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">c4</text>
+<text x="99.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0</text>
+<rect x="138" y="96" width="78" height="38" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="177.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">90</text>
+<text x="177.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">1</text>
+<rect x="216" y="30" width="234" height="56" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="333.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ộ</text>
+<text x="333.0" y="72" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">U+1ED9</text>
+<rect x="216" y="96" width="78" height="38" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">e1</text>
+<text x="255.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">2</text>
+<rect x="294" y="96" width="78" height="38" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="333.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">bb</text>
+<text x="333.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">3</text>
+<rect x="372" y="96" width="78" height="38" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="411.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">99</text>
+<text x="411.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">4</text>
+<rect x="450" y="30" width="78" height="56" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="489.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">(cách)</text>
+<text x="489.0" y="72" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">U+0020</text>
+<rect x="450" y="96" width="78" height="38" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="489.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">20</text>
+<text x="489.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">5</text>
+<rect x="528" y="30" width="234" height="56" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="645.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ẩ</text>
+<text x="645.0" y="72" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">U+1EA9</text>
+<rect x="528" y="96" width="78" height="38" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="567.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">e1</text>
+<text x="567.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">6</text>
+<rect x="606" y="96" width="78" height="38" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="645.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">ba</text>
+<text x="645.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">7</text>
+<rect x="684" y="96" width="78" height="38" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="723.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">a9</text>
+<text x="723.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">8</text>
+<rect x="762" y="30" width="78" height="56" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="801.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">m</text>
+<text x="801.0" y="72" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">U+006D</text>
+<rect x="762" y="96" width="78" height="38" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="801.0" y="115.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">6d</text>
+<text x="801.0" y="148" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">9</text>
+<text x="28" y="58" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">rune</text>
+<text x="28" y="115" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">byte</text>
+<text x="28" y="148" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">vị trí</text>
+<line x1="294" y1="88" x2="294" y2="176" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="302" y="176" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">s[:3] cắt ở đây, giữa chữ ộ</text>
+<text x="60" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">len(s) = 10 byte. for i, r := range s cho i = 0, 2, 5, 6, 9: vị trí đầu của từng ký tự.</text></svg>

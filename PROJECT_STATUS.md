@@ -2,13 +2,23 @@
 
 **State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C2.1, C4.6, C6.2. Tiếp theo: C1.3-Go.
 **Updated:** 2026-12-22 (phiên 26)
-**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59) và C1.2. Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59), C1.2 (9c04015) và C1.3-Go. Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C1.3-Go/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.3-Go** theo cùng khung với C1.1 và C1.2: người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình goroutine) rồi cái riêng (Linux, Windows, biên dịch chéo ARM, TinyGo nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.3-Go/`; nháp ở `.draft-C1.3-Go/` (doc/, vidu/, out/, hinh/, tools/; chép công cụ từ `.draft-C1.2/tools/`). Bản cũ để audit: `git show 0486d5b:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Go.md"`.
-2. Sau đó lần lượt C1.3-Rust, C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
+1. **Viết lại C1.3-Rust** theo cùng khung với C1.1, C1.2 và C1.3-Go (bản cũ: `git show c16fd69:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Rust.md"`; dẫn chiếu "C1.3 §x" ở C1.4–C1.13 trỏ tới bản **Rust**, nên phải đổi số mục bằng `doi_muc.py C1.3`, còn C4.1 trỏ tới bản Go và đã sửa xong). Mô tả khung: người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình goroutine) rồi cái riêng (Linux, Windows, biên dịch chéo ARM, TinyGo nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.3-Go/`; nháp ở `.draft-C1.3-Go/` (doc/, vidu/, out/, hinh/, tools/; chép công cụ từ `.draft-C1.2/tools/`). Bản cũ để audit: `git show 0486d5b:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Go.md"`.
+2. Sau đó lần lượt C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.3-Go (phiên 26): XONG
+
+- 247 KB, 17 chương (0–16) + Phụ lục A–D, 12 hình, 5 bài tập có lời giải đã chạy, Checkpoint `rollupd`. check.py 0 lỗi. 4 dẫn chiếu ở C4.1 đổi sang số mục mới; liên kết hỏng `C1.3-Go-or-Rust.md` trong C1.0-INDEX đã sửa.
+- Nền: Go 1.27.5 (Linux, Windows chạy thật, ARM64 bằng qemu), TinyGo 0.45.0 (Uno bằng simavr, Cortex-M3 bằng qemu; Pico, ESP32, STM32F401 chỉ dịch). `source tools/env.sh` dựng lại công cụ.
+- `rollupd` dựng lại **chỉ từ chữ trong bài** (`tools/dung_tu_bai.py`) giống hệt bản đã test: `go vet` và `-race` sạch, độ phủ 93 % và 94 %.
+- Số chính (`tools/do_rollupd.sh`, chạy lần lượt): một kết nối 1000 sự kiện Go 0,600 ms, Python 0,613 ms; 64 kết nối 81 620 so với 18 015 request/giây. JSON 1.27: 345 µs, bản cũ 553 µs, `json.loads` 243 µs.
+- Chưa kiểm: `staticcheck`, `govulncheck` (lệnh tải và chạy `staticcheck@latest` bị chế độ tự động chặn, không làm lại cách khác; bài chỉ mô tả hai công cụ này); `Dockerfile` hai giai đoạn (bài ghi rõ là mẫu chưa chạy).
+- Bài học: giải nén zip lớn vào ổ C bằng Python qua WSL mất 5 phút, bằng `tar.exe` của Windows mất hơn 1 phút; `if` phụ thuộc dữ liệu làm Go chậm 3,5 lần so với C, viết thành phép tính thì ngang; hồ sơ `goroutineleak` có thể bỏ sót khi giá trị gửi là biến của closure.
+- Còn trong `%TEMP%` của Windows: thư mục rỗng `c13go`.
 
 ## Tiến độ C1.2 (phiên 26): XONG
 
