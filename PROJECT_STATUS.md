@@ -1,14 +1,24 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C2.1, C4.6, C6.2. Tiếp theo: C1.3-Go.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C2.1, C4.6, C6.2. Tiếp theo: C1.4.
 **Updated:** 2026-12-22 (phiên 26)
-**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59), C1.2 (9c04015) và C1.3-Go. Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C1.3-Go/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59), C1.2 (9c04015), C1.3-Go (861faa0) và C1.3-Rust (30daaf7). Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C1.3-Go/`, `.draft-C1.3-Rust/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.3-Rust** theo cùng khung với C1.1, C1.2 và C1.3-Go (bản cũ: `git show c16fd69:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Rust.md"`; dẫn chiếu "C1.3 §x" ở C1.4–C1.13 trỏ tới bản **Rust**, nên phải đổi số mục bằng `doi_muc.py C1.3`, còn C4.1 trỏ tới bản Go và đã sửa xong). Mô tả khung: người đọc chưa biết lập trình; cái chung (ngôn ngữ, mô hình goroutine) rồi cái riêng (Linux, Windows, biên dịch chéo ARM, TinyGo nếu chạy được); hình SVG quan trọng ở `C1-Programming&LanguageRuntimes/img/C1.3-Go/`; nháp ở `.draft-C1.3-Go/` (doc/, vidu/, out/, hinh/, tools/; chép công cụ từ `.draft-C1.2/tools/`). Bản cũ để audit: `git show 0486d5b:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.3-Go.md"`.
+1. **Viết lại C1.4** (Mô hình bộ nhớ) theo cùng khung với C1.1–C1.3 (bản cũ: `git show 30daaf7:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.4-MemoryModel.md"`). Người đọc chưa biết lập trình; cái chung (bản đồ bộ nhớ, ngăn xếp, heap, căn lề, đời sống, thanh ghi ánh xạ vào bộ nhớ) rồi cái riêng (Linux x86-64, Linux ARM64, Windows, Cortex-M trong QEMU, Uno trong simavr); hình ở `img/C1.4/`; nháp ở `.draft-C1.4/` (chép công cụ từ `.draft-C1.3-Rust/tools/`).
 2. Sau đó lần lượt C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.3-Rust (phiên 26): XONG, commit 30daaf7
+
+- 308 KB, 17 chương (0–16) + Phụ lục A–D, 13 hình, 5 bài tập có lời giải đã chạy, Checkpoint `rollupd` (cùng đề với bản Go). check.py 0 lỗi. Dẫn chiếu ở C1.4, C1.5, C1.6, C1.8, C1.9 đã đổi sang số mục mới; ba khẳng định cũ ở đó được sửa (giá của `dyn`, panic qua biên `extern "C"` giờ là abort, ảnh hưởng của GC tới đuôi).
+- Nền: Rust 1.100.1 (Linux, Windows chạy thật; ARM64 bằng qemu; Cortex-M3 bằng qemu; Uno bằng simavr). `source tools/env.sh` dựng lại công cụ.
+- Mọi file (127) dựng lại **chỉ từ chữ trong bài** bằng `tools/dung_het.py`: 0 file khác `vidu/`; 14 ví dụ cố ý sai không dịch, các file còn lại dịch được; test của `tram` (6), `rollupd` (7) và `nhung/chung` (4) đạt, fmt và clippy sạch, độ phủ 98,8 % và 100 %.
+- Số chính: 64 kết nối, 10 sự kiện: Rust 275 623, Go 136 233, Python 16 965 và 7 451 request/giây; 1000 sự kiện, một kết nối: p50 0,156, 0,552, 0,509 ms.
+- Chưa kiểm: Rust trên chip thật (chỉ mô phỏng); PyO3/maturin, criterion, perf, flamegraph, cargo-audit, cargo-deny, cargo-geiger (chỉ mô tả).
+- Bài học: chạy lại output thì phải so lại số trong văn xuôi (manh.txt lệch 55 → 58 µs, chỉ phát hiện khi đọc lại); mọi lệnh có `$SCR` phải `export` trước, vì `$SCR` rỗng biến thành đường dẫn `/`; đề bài "hãy sửa lỗi" phải được dịch thử để chắc là nó lỗi thật (bản đầu dùng `max()` rồi `push(*x)` lại dịch được).
+- Còn trong `%TEMP%` của Windows: `c13rs`, `c13rswin` (bộ Rust Windows), `c11env.bat`, `c11asm*`, `c11msvc`, `c12py` (rỗng).
 
 ## Tiến độ C1.3-Go (phiên 26): XONG, commit 861faa0
 
