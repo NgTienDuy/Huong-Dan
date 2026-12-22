@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400"><title>Lỗi bị bắt ở đâu: sáu bậc</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">Bậc</text>
+<text x="690" y="24" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">Từ lúc viết sai tới lúc biết</text>
+<rect x="20" y="44" width="460" height="44" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="32" y="58" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">1. Không viết ra được</text>
+<text x="32" y="76" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">chuyện sai không có cách diễn đạt</text>
+<line x1="480" y1="66" x2="680" y2="66" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="66" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">0</text>
+<rect x="54" y="96" width="460" height="44" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="66" y="110" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">2. Trình biên dịch từ chối</text>
+<text x="66" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">vài giây, người viết thấy ngay</text>
+<line x1="514" y1="118" x2="680" y2="118" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">vài giây</text>
+<rect x="88" y="148" width="460" height="44" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="100" y="162" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">3. Công cụ kiểm kiểu báo</text>
+<text x="100" y="180" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">vài giây, nếu nhớ chạy nó</text>
+<line x1="548" y1="170" x2="680" y2="170" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="170" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">vài giây</text>
+<rect x="122" y="200" width="460" height="44" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="134" y="214" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">4. Bài test hỏng</text>
+<text x="134" y="232" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">nếu có bài test cho đúng chỗ đó</text>
+<line x1="582" y1="222" x2="680" y2="222" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="222" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">vài phút</text>
+<rect x="156" y="252" width="460" height="44" rx="4" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="168" y="266" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">5. Chết lúc chạy, có báo</text>
+<text x="168" y="284" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">người dùng thấy, có nhật ký</text>
+<line x1="616" y1="274" x2="680" y2="274" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="274" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">vài giờ, vài ngày</text>
+<rect x="190" y="304" width="460" height="44" rx="4" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="202" y="318" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">6. Sai mà không ai báo</text>
+<text x="202" y="336" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">dữ liệu hỏng, mẻ hàng hỏng</text>
+<line x1="650" y1="326" x2="680" y2="326" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="690" y="326" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">vài tháng</text>
+<text x="20" y="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">Thiết kế kiểu là kéo một lỗi từ bậc dưới lên bậc trên.</text></svg>

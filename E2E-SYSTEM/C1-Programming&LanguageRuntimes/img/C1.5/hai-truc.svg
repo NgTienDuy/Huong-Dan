@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520"><title>Tĩnh hay động, yếu hay mạnh</title><rect width="100%" height="100%" fill="#ffffff"/><line x1="90" y1="440" x2="860" y2="440" stroke="#111827" stroke-width="1.8"/>
+<polygon points="860,440 850.0,435.0 850.0,445.0" fill="#111827"/>
+<line x1="90" y1="440" x2="90" y2="30" stroke="#111827" stroke-width="1.8"/>
+<polygon points="90,30 85.0,40.0 95.0,40.0" fill="#111827"/>
+<text x="475" y="494" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">ngôn ngữ tự đổi kiểu hộ bạn tới đâu</text>
+<text x="150" y="464" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">yếu: đổi nhiều</text>
+<text x="790" y="464" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">mạnh: gần như không</text>
+<text x="100" y="40" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">tĩnh: kiểm trước khi chạy</text>
+<text x="100" y="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">động: kiểm lúc chạy</text>
+<line x1="90" y1="235" x2="860" y2="235" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 5"/>
+<rect x="120" y="90" width="215" height="54" rx="4" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="227.5" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">C</text>
+<text x="227.5" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">5 lần mất dữ liệu, 2 cảnh báo</text>
+<rect x="370" y="80" width="215" height="54" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="477.5" y="98" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">C++</text>
+<text x="477.5" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">enum class, explicit giúp thêm</text>
+<rect x="610" y="70" width="215" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="717.5" y="88" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Go</text>
+<text x="717.5" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">không tự đổi số</text>
+<rect x="560" y="150" width="280" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="700.0" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Rust</text>
+<text x="700.0" y="188" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">không tự đổi số, 5i32 vào i64 cũng không</text>
+<rect x="300" y="165" width="215" height="54" rx="4" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="407.5" y="183" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">TypeScript</text>
+<text x="407.5" y="203" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">kiểu bị xóa trước khi chạy</text>
+<rect x="120" y="310" width="215" height="54" rx="4" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="227.5" y="328" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">JavaScript</text>
+<text x="227.5" y="348" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">"3" * "4" ra 12</text>
+<rect x="580" y="310" width="215" height="54" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="687.5" y="328" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Python</text>
+<text x="687.5" y="348" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">1 + "1" thì TypeError</text>
+<line x1="690" y1="306" x2="690" y2="252" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polygon points="690,252 685.0,262.0 695.0,262.0" fill="#15803d"/>
+<text x="700" y="280" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#15803d">+ mypy</text></svg>

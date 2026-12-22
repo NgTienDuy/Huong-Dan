@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300"><title>Trạng thái của kho trong Checkpoint</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="110" width="200" height="70" rx="20" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="120" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Kho&lt;Dong&gt;</text>
+<text x="120" y="160" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">tạo bằng tai(tep)</text>
+<rect x="330" y="110" width="200" height="70" rx="20" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="430" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Kho&lt;Mo&gt;</text>
+<text x="430" y="160" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">gọi được: doc, tinh_trang</text>
+<rect x="680" y="110" width="200" height="70" rx="20" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="780" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">GiaoDich</text>
+<text x="780" y="160" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">gọi được: dat</text>
+<line x1="220" y1="145" x2="326" y2="145" stroke="#111827" stroke-width="1.8"/>
+<polygon points="326,145 316.0,140.0 316.0,150.0" fill="#111827"/>
+<text x="273" y="130" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">mo()</text>
+<line x1="530" y1="130" x2="676" y2="130" stroke="#111827" stroke-width="1.8"/>
+<polygon points="676,130 666.0,125.0 666.0,135.0" fill="#111827"/>
+<text x="603" y="115" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">bat_dau(nguoi)</text>
+<path d="M780,184 Q605.0,246.0 430,184" fill="none" stroke="#15803d" stroke-width="1.8"/>
+<polygon points="430,184 437.8,192.1 441.1,182.6" fill="#15803d"/>
+<text x="605" y="238" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#15803d">chot()  hoặc  huy()</text>
+<text x="20" y="30" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">Mỗi mũi tên lấy mất vật ở gốc và trả về vật ở ngọn. Không bao giờ có cả hai cùng lúc.</text>
+<text x="20" y="280" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Muốn đọc kho khi giao dịch còn mở? Không có vật nào để gọi.</text></svg>
