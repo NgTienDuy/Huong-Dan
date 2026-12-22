@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560"><title>Mảng trong bộ nhớ</title><rect width="100%" height="100%" fill="#ffffff"/><text x="40" y="34" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="16" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">int a[5] = {10, 20, 30, 40, 50};</text>
+<text x="940" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#6b7280">ARM Cortex-M4 (STM32F405), mỗi int 4 byte</text>
+<rect x="110" y="150" width="130" height="42" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="175.0" y="171.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">10</text>
+<text x="175.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFC0</text>
+<rect x="240" y="150" width="130" height="42" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="305.0" y="171.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">20</text>
+<text x="305.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFC4</text>
+<rect x="370" y="150" width="130" height="42" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="435.0" y="171.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">30</text>
+<text x="435.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFC8</text>
+<rect x="500" y="150" width="130" height="42" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="565.0" y="171.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">40</text>
+<text x="565.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFCC</text>
+<rect x="630" y="150" width="130" height="42" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="695.0" y="171.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">50</text>
+<text x="695.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFD0</text>
+<text x="175.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">a[0]</text>
+<text x="305.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">a[1]</text>
+<text x="435.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">a[2]</text>
+<text x="565.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">a[3]</text>
+<text x="695.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8" font-weight="bold">a[4]</text>
+<rect x="760" y="150" width="130" height="42" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="825.0" y="171.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">?</text>
+<text x="825.0" y="204" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">0x2001FFD4</text>
+<text x="825.0" y="140" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">a + 5</text>
+<line x1="175.0" y1="72" x2="175.0" y2="124" stroke="#a16207" stroke-width="2"/>
+<polygon points="175.0,124 180.0,114.0 170.0,114.0" fill="#a16207"/>
+<text x="175.0" y="64" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#a16207" font-weight="bold">a  (= &amp;a[0])</text>
+<line x1="305.0" y1="72" x2="305.0" y2="124" stroke="#a16207" stroke-width="2"/>
+<polygon points="305.0,124 310.0,114.0 300.0,114.0" fill="#a16207"/>
+<text x="305.0" y="64" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#a16207" font-weight="bold">a + 1</text>
+<line x1="772" y1="72" x2="772" y2="124" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="772,124 777.0,114.0 767.0,114.0" fill="#b91c1c"/>
+<text x="772" y="64" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c" font-weight="bold">&amp;a + 1</text>
+<text x="240" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#a16207">+4 byte</text>
+<path d="M110,216 L110,222 L760,222 L760,216" fill="none" stroke="#1d4ed8" stroke-width="1.3"/>
+<line x1="435.0" y1="222" x2="435.0" y2="228" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="435.0" y="237.6" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8">sizeof a = 20 byte = 5 phần tử × 4 byte</text>
+<text x="825.0" y="227.7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">ngay sau phần tử cuối:</text>
+<text x="825.0" y="242.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">được tạo, được so sánh,</text>
+<text x="825.0" y="256.3" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">KHÔNG được đọc/ghi</text>
+<text x="40" y="330" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="16" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">int m[2][3] = {{1, 2, 3}, {4, 5, 6}};</text>
+<text x="144.0" y="368" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">cách ta nghĩ: 2 hàng × 3 cột</text>
+<rect x="60" y="380" width="56" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="88.0" y="400.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">1</text>
+<rect x="116" y="380" width="56" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="144.0" y="400.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">2</text>
+<rect x="172" y="380" width="56" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="200.0" y="400.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">3</text>
+<text x="50" y="405" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#1d4ed8">m[0]</text>
+<rect x="60" y="420" width="56" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="88.0" y="440.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">4</text>
+<rect x="116" y="420" width="56" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="144.0" y="440.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">5</text>
+<rect x="172" y="420" width="56" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="200.0" y="440.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">6</text>
+<text x="50" y="445" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#15803d">m[1]</text>
+<text x="628" y="368" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">cách nó nằm trong bộ nhớ: các hàng nối tiếp nhau (row-major)</text>
+<rect x="340" y="400" width="96" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="388.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">1</text>
+<text x="388.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+0</text>
+<rect x="436" y="400" width="96" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="484.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">2</text>
+<text x="484.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+4</text>
+<rect x="532" y="400" width="96" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="580.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">3</text>
+<text x="580.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+8</text>
+<rect x="628" y="400" width="96" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="676.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">4</text>
+<text x="676.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+12</text>
+<rect x="724" y="400" width="96" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="772.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">5</text>
+<text x="772.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+16</text>
+<rect x="820" y="400" width="96" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="868.0" y="420.0" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827">6</text>
+<text x="868.0" y="452" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">+20</text>
+<text x="388.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8">m[0][0]</text>
+<text x="484.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8">m[0][1]</text>
+<text x="580.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8">m[0][2]</text>
+<text x="676.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#15803d">m[1][0]</text>
+<text x="772.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#15803d">m[1][1]</text>
+<text x="868.0" y="392" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#15803d">m[1][2]</text>
+<line x1="242" y1="420" x2="326" y2="420" stroke="#6b7280" stroke-width="1.6"/>
+<polygon points="326,420 316.0,415.0 316.0,425.0" fill="#6b7280"/>
+<path d="M340,460 L340,466 L628,466 L628,460" fill="none" stroke="#1d4ed8" stroke-width="1.3"/>
+<line x1="484.0" y1="466" x2="484.0" y2="472" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="484.0" y="481.6" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#1d4ed8">m[0]: 12 byte</text>
+<path d="M628,460 L628,466 L916,466 L916,460" fill="none" stroke="#15803d" stroke-width="1.3"/>
+<line x1="772.0" y1="466" x2="772.0" y2="472" stroke="#15803d" stroke-width="1.3"/>
+<text x="772.0" y="481.6" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">m[1]: 12 byte, bắt đầu ở +12</text>
+<text x="490" y="548" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Địa chỉ của m[i][j] = đầu mảng + (i × 3 + j) × sizeof(int): vì vậy hàm nhận m phải biết số cột (3).</text></svg>

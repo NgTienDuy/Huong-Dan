@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540"><title>Ngăn xếp gọi hàm</title><rect width="100%" height="100%" fill="#ffffff"/><text x="190.0" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Khi main gọi giai_thua(3)</text>
+<text x="190.0" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">địa chỉ cao</text>
+<rect x="40" y="60" width="300" height="50" rx="2" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="50" y="76" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">main</text>
+<text x="64" y="98" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">biến cục bộ của main</text>
+<rect x="40" y="110" width="300" height="70" rx="2" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="50" y="126" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">giai_thua(3)</text>
+<text x="64" y="148" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">n = 3</text>
+<text x="64" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">địa chỉ quay về main</text>
+<rect x="40" y="180" width="300" height="70" rx="2" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="50" y="196" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">giai_thua(2)</text>
+<text x="64" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">n = 2</text>
+<text x="64" y="238" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">địa chỉ quay về giai_thua(3)</text>
+<rect x="40" y="250" width="300" height="70" rx="2" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="50" y="266" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">giai_thua(1)</text>
+<text x="64" y="288" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">n = 1</text>
+<text x="64" y="308" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">địa chỉ quay về giai_thua(2)</text>
+<rect x="40" y="320" width="300" height="110" rx="2" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="190.0" y="360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">chỗ còn trống</text>
+<text x="190.0" y="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">(khung mới sẽ nằm ở đây)</text>
+<text x="190.0" y="404" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">ngăn xếp lớn dần về phía địa chỉ thấp</text>
+<line x1="390" y1="316" x2="346" y2="316" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="346,316 356.0,321.0 356.0,311.0" fill="#b91c1c"/>
+<text x="396" y="316" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#b91c1c" font-weight="bold">SP</text>
+<text x="396" y="338.85" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">con trỏ ngăn xếp:</text>
+<text x="396" y="353.15000000000003" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">đỉnh hiện tại</text>
+<line x1="22" y1="80" x2="22" y2="410" stroke="#6b7280" stroke-width="2"/>
+<polygon points="22,410 27.0,400.0 17.0,400.0" fill="#6b7280"/>
+<text x="190.0" y="448" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">địa chỉ thấp</text>
+<text x="750.0" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ATmega328P: ngăn xếp tràn</text>
+<text x="612" y="60" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x08FF</text>
+<rect x="620" y="60" width="260" height="150" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="135.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">ngăn xếp: 16 khung = 1.110 byte</text>
+<rect x="620" y="210" width="260" height="90" rx="0" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="255.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">khung thứ 17… lan xuống</text>
+<rect x="620" y="300" width="260" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="320.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">__iob (stdin, stdout…)</text>
+<text x="612" y="340" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x0188</text>
+<rect x="620" y="340" width="260" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="360.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">bien_toan_cuc = 12345 → AB AB AB AB</text>
+<text x="612" y="380" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x0100</text>
+<rect x="620" y="380" width="260" height="80" rx="0" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="404.4" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thanh ghi I/O 0x0020–0x00FF:</text>
+<text x="750.0" y="420.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">UDR0 (0xC6) → gửi ra byte AB</text>
+<text x="750.0" y="435.59999999999997" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">SPL, SPH (0x5D–0x5E) → SP = 0xABA9</text>
+<text x="612" y="460" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x0020</text>
+<rect x="620" y="460" width="260" height="34" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="750.0" y="477.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">r0…r31</text>
+<text x="612" y="494" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x0000</text>
+<line x1="900" y1="70" x2="900" y2="330" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="900,330 905.0,320.0 895.0,320.0" fill="#b91c1c"/>
+<text x="908" y="185.7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">memset 0xAB</text>
+<text x="908" y="200.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">của từng</text>
+<text x="908" y="214.29999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">khung mới</text>
+<text x="710.0" y="525" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">Không có gì chặn: ngăn xếp ghi đè dữ liệu, rồi cả thanh ghi của chip.</text></svg>

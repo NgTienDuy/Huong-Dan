@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="330" viewBox="0 0 1040 330"><title>Bốn bước dịch một chương trình C</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="60" width="150" height="74" rx="6" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="95.0" y="80" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">xin_chao.c</text>
+<text x="95.0" y="102" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã nguồn</text>
+<text x="95.0" y="120" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">210 byte</text>
+<rect x="237" y="60" width="150" height="74" rx="6" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="312.0" y="80" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">xin_chao.i</text>
+<text x="312.0" y="102" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã nguồn đã mở rộng</text>
+<text x="312.0" y="120" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">21 403 byte</text>
+<rect x="454" y="60" width="150" height="74" rx="6" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="529.0" y="80" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">xin_chao.s</text>
+<text x="529.0" y="102" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">assembly</text>
+<text x="529.0" y="120" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">764 byte</text>
+<rect x="671" y="60" width="150" height="74" rx="6" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="746.0" y="80" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">xin_chao.o</text>
+<text x="746.0" y="102" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã máy, còn chỗ trống</text>
+<text x="746.0" y="120" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">1 408 byte</text>
+<rect x="870" y="60" width="150" height="74" rx="6" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="945.0" y="80" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">xin_chao</text>
+<text x="945.0" y="102" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chương trình chạy được</text>
+<text x="945.0" y="120" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">16 008 byte</text>
+<line x1="174" y1="97.0" x2="233" y2="97.0" stroke="#111827" stroke-width="2"/>
+<polygon points="233,97.0 223.0,92.0 223.0,102.0" fill="#111827"/>
+<text x="203.5" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">1. Tiền xử lý</text>
+<text x="203.5" y="50" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">gcc -E</text>
+<line x1="391" y1="97.0" x2="450" y2="97.0" stroke="#111827" stroke-width="2"/>
+<polygon points="450,97.0 440.0,92.0 440.0,102.0" fill="#111827"/>
+<text x="420.5" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">2. Biên dịch</text>
+<text x="420.5" y="50" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">gcc -S</text>
+<line x1="608" y1="97.0" x2="667" y2="97.0" stroke="#111827" stroke-width="2"/>
+<polygon points="667,97.0 657.0,92.0 657.0,102.0" fill="#111827"/>
+<text x="637.5" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">3. Hợp dịch</text>
+<text x="637.5" y="50" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">gcc -c</text>
+<line x1="825" y1="97.0" x2="866" y2="97.0" stroke="#111827" stroke-width="2"/>
+<polygon points="866,97.0 856.0,92.0 856.0,102.0" fill="#111827"/>
+<text x="845.5" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">4. Liên kết</text>
+<text x="845.5" y="50" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">gcc</text>
+<text x="203.5" y="168.4" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chép stdio.h vào,</text>
+<text x="203.5" y="184.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">bỏ chú thích,</text>
+<text x="203.5" y="199.60000000000002" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thay macro</text>
+<text x="420.5" y="168.4" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dịch C thành lệnh</text>
+<text x="420.5" y="184.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">của MỘT loại CPU</text>
+<text x="420.5" y="199.60000000000002" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">(x86-64, ARM, AVR…)</text>
+<text x="637.5" y="176.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">đổi chữ assembly</text>
+<text x="637.5" y="191.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thành byte mã máy</text>
+<text x="820.5" y="168.4" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">nối các file .o với</text>
+<text x="820.5" y="184.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">thư viện C (printf),</text>
+<text x="820.5" y="199.60000000000002" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">điền địa chỉ thật</text>
+<rect x="870" y="230" width="150" height="56" rx="6" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="945.0" y="249.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">thư viện C</text>
+<text x="945.0" y="266.45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">(printf, puts…)</text>
+<line x1="945" y1="230" x2="945" y2="138" stroke="#a16207" stroke-width="2"/>
+<polygon points="945,138 940.0,148.0 950.0,148.0" fill="#a16207"/>
+<text x="20" y="316" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">Trình dịch thường làm cả bốn bước trong một lệnh: gcc xin_chao.c -o xin_chao. Các tùy chọn -E, -S, -c dừng lại sau từng bước để bạn xem.</text></svg>

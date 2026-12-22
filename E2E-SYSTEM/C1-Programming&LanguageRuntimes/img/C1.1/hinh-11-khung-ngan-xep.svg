@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500"><title>Một khung ngăn xếp x86-64</title><rect width="100%" height="100%" fill="#ffffff"/><text x="40" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">ô</text>
+<text x="150" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">địa chỉ</text>
+<text x="445.0" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">nội dung (8 byte)</text>
+<text x="620" y="28" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">ai đặt vào, để làm gì</text>
+<rect x="330" y="46" width="230" height="40" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="66" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x00007fffffffd420</text>
+<text x="40" y="66" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp+16]</text>
+<text x="150" y="66" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd380</text>
+<text x="620" y="66" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">khung của main (rbp của main trỏ vào đây)</text>
+<rect x="330" y="86" width="230" height="40" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="106" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x00005555555552b2</text>
+<text x="40" y="106" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp+8]</text>
+<text x="150" y="106" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd378</text>
+<text x="620" y="106" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">địa chỉ quay về: do lệnh call cất</text>
+<rect x="330" y="126" width="230" height="40" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="146" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x00007fffffffd380</text>
+<text x="40" y="146" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp]</text>
+<text x="150" y="146" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd370</text>
+<text x="620" y="146" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">rbp của main: do push rbp cất</text>
+<line x1="608" y1="146" x2="564" y2="146" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="564,146 574.0,151.0 574.0,141.0" fill="#b91c1c"/>
+<rect x="330" y="166" width="230" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="186" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0xfffffffff7fe5ae0</text>
+<text x="40" y="186" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-8]</text>
+<text x="150" y="186" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd368</text>
+<text x="620" y="186" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">4 byte cao: i = −1; 4 byte thấp: rác cũ</text>
+<rect x="330" y="206" width="230" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="226" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x00007fffffffd370</text>
+<text x="40" y="226" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-16]</text>
+<text x="150" y="226" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd360</text>
+<text x="620" y="226" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">biến cục bộ rbp</text>
+<rect x="330" y="246" width="230" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="266" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x0000000000001111</text>
+<text x="40" y="266" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-24]</text>
+<text x="150" y="266" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd358</text>
+<text x="620" y="266" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">biến cục bộ rieng</text>
+<rect x="330" y="286" width="230" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="306" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0</text>
+<text x="40" y="306" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-32]</text>
+<text x="150" y="306" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd350</text>
+<text x="620" y="306" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">đệm</text>
+<rect x="330" y="326" width="230" height="40" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="346" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x0000000000002222</text>
+<text x="40" y="346" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-40]</text>
+<text x="150" y="346" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd348</text>
+<text x="620" y="346" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">tham số n, chép từ rdi</text>
+<rect x="330" y="366" width="230" height="40" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="445.0" y="386" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">0</text>
+<text x="40" y="386" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">[rbp-48]</text>
+<text x="150" y="386" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x7fffffffd340</text>
+<text x="620" y="386" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">đệm, để rsp chia hết cho 16</text>
+<line x1="608" y1="386" x2="564" y2="386" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="564,386 574.0,391.0 574.0,381.0" fill="#b91c1c"/>
+<text x="490" y="440" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Địa chỉ lớn ở trên. Hai mũi tên đỏ: rbp và rsp trỏ vào đâu khi con() đang chạy.</text>
+<text x="490" y="462" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Ghi tràn một mảng cục bộ là ghi ngược lên trên, về phía địa chỉ quay về.</text></svg>

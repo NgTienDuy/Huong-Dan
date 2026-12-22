@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560"><title>Bản đồ bộ nhớ STM32F405</title><rect width="100%" height="100%" fill="#ffffff"/><text x="255.0" y="26" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">Flash, 1 MiB</text>
+<text x="255.0" y="47" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">giữ nguyên khi mất điện; chương trình chỉ đọc</text>
+<rect x="120" y="64" width="270" height="110" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="119.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">(chưa dùng)</text>
+<rect x="120" y="174" width="270" height="60" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="195.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">bản gốc của .data</text>
+<text x="255.0" y="213.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">co_gia_tri = 7</text>
+<rect x="120" y="234" width="270" height="60" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="255.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.rodata: hằng số, chuỗi</text>
+<text x="255.0" y="273.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">hang</text>
+<text x="112" y="286" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x08007BE0</text>
+<rect x="120" y="294" width="270" height="120" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="345.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.text: mã máy</text>
+<text x="255.0" y="363.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">ham, main, printf…</text>
+<text x="112" y="406" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x08000040</text>
+<rect x="120" y="414" width="270" height="60" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="255.0" y="435.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">bảng vector: SP ban đầu,</text>
+<text x="255.0" y="453.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">địa chỉ Reset_Handler…</text>
+<text x="112" y="466" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x08000000</text>
+<text x="755.0" y="26" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">SRAM, 128 KiB</text>
+<text x="755.0" y="47" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">mất nội dung khi mất điện; đọc ghi được</text>
+<rect x="620" y="64" width="270" height="80" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="755.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">ngăn xếp: cuc_bo</text>
+<text x="612" y="136" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x2001FFD8</text>
+<rect x="620" y="144" width="270" height="130" rx="0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="755.0" y="209.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">(còn trống)</text>
+<rect x="620" y="274" width="270" height="70" rx="0" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="755.0" y="309.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">heap: *dong</text>
+<text x="612" y="336" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x20000E98</text>
+<rect x="620" y="344" width="270" height="65" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="755.0" y="367.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.bss: khong_gia_tri</text>
+<text x="755.0" y="385.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Reset_Handler xóa về 0</text>
+<text x="612" y="401" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x200006C8</text>
+<rect x="620" y="409" width="270" height="65" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="755.0" y="432.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.data: co_gia_tri</text>
+<text x="755.0" y="450.5" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Reset_Handler chép từ flash</text>
+<text x="612" y="466" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="end" dominant-baseline="middle" fill="#6b7280">0x20000000</text>
+<line x1="755" y1="150" x2="755" y2="186" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="755,186 760.0,176.0 750.0,176.0" fill="#b91c1c"/>
+<line x1="755" y1="268" x2="755" y2="232" stroke="#b91c1c" stroke-width="2.5"/>
+<polygon points="755,232 750.0,242.0 760.0,242.0" fill="#b91c1c"/>
+<text x="900" y="76" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="start" dominant-baseline="middle" fill="#6b7280">0x2001FFFF</text>
+<line x1="390" y1="204" x2="450" y2="204" stroke="#b91c1c" stroke-width="2.2"/>
+<line x1="450" y1="204" x2="450" y2="434" stroke="#b91c1c" stroke-width="2.2"/>
+<line x1="450" y1="434" x2="616" y2="434" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="616,434 606.0,429.0 606.0,439.0" fill="#b91c1c"/>
+<text x="462" y="321.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">chép lúc</text>
+<text x="462" y="338.45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">khởi động</text>
+<text x="490" y="546" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Địa chỉ nhỏ ở dưới. Ngăn xếp lớn dần xuống, heap lớn dần lên: hai bên gặp nhau là hỏng dữ liệu.</text></svg>
