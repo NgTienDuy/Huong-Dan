@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270"><title>Ba trạng thái của cầu dao</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="30" y="95" width="200" height="70" rx="12" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="130" y="120.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">ĐÓNG (CLOSED)</text>
+<text x="130" y="139.1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">cho qua, đếm số lần hỏng</text>
+<rect x="350" y="95" width="200" height="70" rx="12" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="450" y="120.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">NGẮT (OPEN)</text>
+<text x="450" y="139.1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">từ chối ngay</text>
+<rect x="670" y="95" width="200" height="70" rx="12" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="770" y="120.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">THỬ (HALF_OPEN)</text>
+<text x="770" y="139.1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">thả từng lời gọi thăm dò</text>
+<line x1="230" y1="130" x2="350" y2="130" stroke="#111827" stroke-width="1.8"/>
+<polygon points="350,130 340.0,125.0 340.0,135.0" fill="#111827"/>
+<text x="290" y="97.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">5 lần hỏng</text>
+<text x="290" y="112.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">liên tiếp</text>
+<line x1="550" y1="115" x2="670" y2="115" stroke="#111827" stroke-width="1.8"/>
+<polygon points="670,115 660.0,110.0 660.0,120.0" fill="#111827"/>
+<text x="610" y="100" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">nghỉ đủ 2 s</text>
+<line x1="670" y1="147" x2="550" y2="147" stroke="#111827" stroke-width="1.8"/>
+<polygon points="550,147 560.0,152.0 560.0,142.0" fill="#111827"/>
+<text x="610" y="164" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#b91c1c">hỏng</text>
+<line x1="770" y1="165" x2="770" y2="225" stroke="#111827" stroke-width="1.5"/>
+<line x1="770" y1="225" x2="130" y2="225" stroke="#111827" stroke-width="1.5"/>
+<line x1="130" y1="225" x2="130" y2="165" stroke="#111827" stroke-width="1.8"/>
+<polygon points="130,165 125.0,175.0 135.0,175.0" fill="#111827"/>
+<text x="450" y="212" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#15803d">3 lần thăm dò tốt</text></svg>

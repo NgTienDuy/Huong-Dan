@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C2.1, C4.6, C6.2. Tiếp theo: C1.6. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C2.1, C4.6, C6.2. Tiếp theo: C1.7. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-22 (phiên 26)
-**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 27): viết xong C1.4 và C1.5, commit và push từng leaf. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 27): viết xong C1.4, C1.5 và C1.6, commit và push từng leaf. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.6** (Xử lý lỗi, `C1.6-ErrorHandling.md`) theo cùng khung với C1.1–C1.5 (bản cũ còn trong file hiện tại và `git show HEAD`). Người đọc chưa biết lập trình; nháp ở `.draft-C1.6/` (chép công cụ từ `.draft-C1.5/tools/`), hình ở `img/C1.6/`.
-2. Sau đó lần lượt C1.7 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C1.7** (Build system và toolchain, `C1.7-BuildSystems&Toolchain.md`) theo cùng khung với C1.1–C1.6 (bản cũ còn trong file hiện tại và `git show HEAD`). Người đọc chưa biết lập trình; nháp ở `.draft-C1.7/` (chép công cụ từ `.draft-C1.6/tools/`), hình ở `img/C1.7/`.
+2. Sau đó lần lượt C1.8 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.6 (phiên 27): XONG
+
+- 183 KB, 12 chương (0–11) + Phụ lục A–D, 9 hình (3 ảnh từ Wikimedia Commons có ghi tác giả và giấy phép, 6 hình tự vẽ bằng `hinh/ve.py`), 6 bài tập có lời giải, Checkpoint `don_hang` (dịch vụ đặt hàng, năm phụ thuộc, bộ tiêm lỗi). check.py 0 lỗi. 48 file dựng lại **chỉ từ chữ trong bài** giống hệt `vidu/`.
+- Số chính: bão thử lại 500 khách, đỉnh 500 so với 72 yêu cầu mỗi nửa giây; cầu dao 500 xuống 9 lần chạm; cầu dao kẹt 101 so với 476 lần tốt; Checkpoint 25/25 ca, ba phép phá mã cho 5, 3 và 2 ca sai.
+- Dẫn chiếu: C1.12 (§2.6 → §2.7, §10.3 → §10.2), C1.9 (§9.5 → §9.4), số liệu trích ở C1.8 và C1.13 đã sửa theo phép đo mới.
+- Chưa kiểm: vi điều khiển chỉ mô phỏng; cỡ mã khi bật ngoại lệ C++ trên ARM chưa đo (thiếu thư viện, gói tải 463 MB), bài chỉ liệt kê hàm phải liên kết thêm; bảng `Wire`, HAL, ESP-IDF lấy từ mã nguồn của hãng, chưa chạy trên bo.
+- Bài học: 22 ca xanh vẫn sót lỗi thật (câu trả lời rác từ cổng trả tiền bị coi là "hỏng hẳn" trong khi tiền đã trừ); lộ ra khi soát danh sách ca với danh sách kiểu hỏng (chậm, chết, nói không, trả rác). Sơ đồ có sẵn trên mạng phải khớp với mã trong bài, không khớp thì tự vẽ.
 
 ## Tiến độ C1.5 (phiên 27): XONG
 
