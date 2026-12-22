@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C2.1, C4.6, C6.2. Tiếp theo: C1.4.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C2.1, C4.6, C6.2. Tiếp theo: C1.5. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-22 (phiên 26)
-**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 26): viết xong C1.1 (9204a59), C1.2 (9c04015), C1.3-Go (861faa0) và C1.3-Rust (30daaf7). Commit chỉ ở máy, chưa push. Nháp chưa commit: `.draft-C1.1/`, `.draft-C1.2/`, `.draft-C1.3-Go/`, `.draft-C1.3-Rust/`, `.draft-C2.1/`, `.draft-C4.6/`, `.draft-C6.2/`, `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-22 (phiên 27): viết xong C1.4, commit và push. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.4** (Mô hình bộ nhớ) theo cùng khung với C1.1–C1.3 (bản cũ: `git show 30daaf7:"E2E-SYSTEM/C1-Programming&LanguageRuntimes/C1.4-MemoryModel.md"`). Người đọc chưa biết lập trình; cái chung (bản đồ bộ nhớ, ngăn xếp, heap, căn lề, đời sống, thanh ghi ánh xạ vào bộ nhớ) rồi cái riêng (Linux x86-64, Linux ARM64, Windows, Cortex-M trong QEMU, Uno trong simavr); hình ở `img/C1.4/`; nháp ở `.draft-C1.4/` (chép công cụ từ `.draft-C1.3-Rust/tools/`).
-2. Sau đó lần lượt C1.4 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong), mỗi leaf một commit. Sau khi viết lại một leaf, số mục đổi: sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/). Nhắc người dùng: commit chỉ ở máy, chưa push.
+1. **Viết lại C1.5** (Hệ kiểu và thiết kế interface) theo cùng khung với C1.1–C1.4 (bản cũ còn trong file hiện tại và `git show HEAD`). Người đọc chưa biết lập trình; nháp ở `.draft-C1.5/` (chép công cụ từ `.draft-C1.4/tools/`), hình ở `img/C1.5/`.
+2. Sau đó lần lượt C1.6 … C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.4 (phiên 27): XONG
+
+- 200 KB, 11 chương (0–10) + Phụ lục A–D, 14 hình (9 hình từ Wikimedia Commons có ghi tác giả và giấy phép, 5 hình tự vẽ), 8 bài tập có lời giải đã chạy, Checkpoint hai phần. check.py 0 lỗi. Dẫn chiếu ở C1.7, C1.8, C1.9, C1.11, C2.2, C4.3, C6.6 đã đổi sang số mục mới; vài câu trích số liệu cũ đã sửa.
+- Nền: Linux x86-64 và Windows chạy thật; STM32F405 trong QEMU; ATmega328P trong simavr. 58 file dựng lại **chỉ từ chữ trong bài** giống hệt bản đã chạy (`tools/dung_het.py`).
+- Số chính: Uno, đo 142 byte ngăn xếp, cận trên 142; Cortex-M4 đo 200, cận trên 204.
+- Chưa kiểm: chip thật (chỉ mô phỏng); cache dữ liệu và DMA của vi điều khiển lớn chỉ mô tả.
+- Bài học: `open(p,'w').write(open(p).read()…)` làm rỗng file trước khi đọc (mất ba file nháp, dựng lại từ nhật ký phiên): đọc vào biến trước, rồi mới mở để ghi. Wikimedia trả 429 khi tải nhanh: tải chậm, dùng thumbnail cỡ chuẩn, không né. SVG trong suốt không đọc được ở giao diện tối: thêm nền trắng và ghi rõ trong chú thích.
 
 ## Tiến độ C1.3-Rust (phiên 26): XONG, commit 30daaf7
 

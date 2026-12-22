@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300"><title>Vùng malloc của glibc</title><rect width="100%" height="100%" fill="#ffffff"/><text x="20" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">p = malloc(24), đang dùng</text>
+<rect x="20" y="50" width="150" height="54" rx="0" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="95.0" y="69.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">cỡ 0x20</text>
+<text x="95.0" y="84.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">+ cờ P = 0x21</text>
+<rect x="170" y="50" width="450" height="54" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="395.0" y="77.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">24 byte của bạn</text>
+<rect x="620" y="50" width="150" height="54" rx="0" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="695.0" y="69.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">cỡ + cờ</text>
+<text x="695.0" y="84.80000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">của vùng sau</text>
+<rect x="770" y="50" width="170" height="54" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="855.0" y="77.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dữ liệu vùng sau</text>
+<line x1="170" y1="140" x2="170" y2="107" stroke="#b91c1c" stroke-width="1.8"/>
+<polygon points="170,107 165.0,117.0 175.0,117.0" fill="#b91c1c"/>
+<text x="178" y="134" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">p trỏ vào đây</text>
+<text x="95" y="134" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">p - 8</text>
+<text x="20" y="174" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827" font-weight="bold">sau free(p), nằm trong tcache</text>
+<rect x="20" y="190" width="150" height="54" rx="0" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="95.0" y="217.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x21</text>
+<rect x="170" y="190" width="150" height="54" rx="0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="245.0" y="209.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">địa chỉ vùng trống kế</text>
+<text x="245.0" y="224.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">(đã trộn số)</text>
+<rect x="320" y="190" width="150" height="54" rx="0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="395.0" y="209.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">số đánh dấu</text>
+<text x="395.0" y="224.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">chống trả hai lần</text>
+<rect x="470" y="190" width="150" height="54" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="545.0" y="209.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">8 byte cũ của bạn</text>
+<text x="545.0" y="224.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">còn nguyên</text>
+<rect x="620" y="190" width="150" height="54" rx="0" fill="#fef9c3" stroke="#a16207" stroke-width="1.5"/>
+<text x="695.0" y="209.2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">cỡ + cờ</text>
+<text x="695.0" y="224.79999999999998" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">của vùng sau</text>
+<rect x="770" y="190" width="170" height="54" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="855.0" y="217.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle" fill="#111827">dữ liệu vùng sau</text>
+<text x="20" y="274" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">Mỗi ô rộng 8 byte. Ghi tràn 1 byte qua 24 byte của bạn là hỏng ô vàng của vùng sau.</text></svg>
