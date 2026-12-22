@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400"><title>Trình liên kết ghép a.o và b.o</title><rect width="100%" height="100%" fill="#ffffff"/><rect x="20" y="50" width="270" height="130" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="155" y="32" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">a.o</text>
+<text x="35" y="75" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">.text  123 byte</text>
+<text x="35" y="105" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">call ????, cần: cong</text>
+<text x="35" y="135" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">đọc biến ????, cần: dem</text>
+<rect x="20" y="230" width="270" height="130" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="155" y="212" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">b.o</text>
+<text x="35" y="255" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">.text  11 byte, có: cong</text>
+<text x="35" y="285" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">dem++ ????, cần: dem</text>
+<text x="35" y="325" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle" fill="#111827">.data  4 byte, có: dem</text>
+<line x1="300" y1="115" x2="420" y2="115" stroke="#111827" stroke-width="1.8"/>
+<polygon points="420,115 410.0,110.0 410.0,120.0" fill="#111827"/>
+<line x1="300" y1="295" x2="420" y2="200" stroke="#111827" stroke-width="1.8"/>
+<polygon points="420,200 409.1,202.3 415.3,210.1" fill="#111827"/>
+<line x1="300" y1="325" x2="420" y2="300" stroke="#111827" stroke-width="1.8"/>
+<polygon points="420,300 409.2,297.1 411.2,306.9" fill="#111827"/>
+<text x="560" y="32" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">ra (chương trình)</text>
+<rect x="430" y="50" width="260" height="120" rx="4" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="560" y="100.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x400078</text>
+<text x="560" y="119.10000000000001" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">.text của a.o</text>
+<rect x="430" y="170" width="260" height="60" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="560" y="190.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x4000f3</text>
+<text x="560" y="209.1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">.text của b.o: cong</text>
+<rect x="430" y="270" width="260" height="60" rx="4" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="560" y="290.9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">0x400100</text>
+<text x="560" y="309.09999999999997" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827">.data của b.o: dem</text>
+<line x1="690" y1="90" x2="725" y2="90" stroke="#111827" stroke-width="1.5"/>
+<line x1="725" y1="90" x2="725" y2="195" stroke="#111827" stroke-width="1.5"/>
+<line x1="725" y1="195" x2="692" y2="195" stroke="#111827" stroke-width="1.8"/>
+<polygon points="692,195 702.0,200.0 702.0,190.0" fill="#111827"/>
+<text x="735" y="130" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">điền 0x36: từ chỗ này</text>
+<text x="735" y="150" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">tới cong là 54 byte</text>
+<line x1="690" y1="135" x2="710" y2="135" stroke="#111827" stroke-width="1.5"/>
+<line x1="710" y1="135" x2="710" y2="295" stroke="#111827" stroke-width="1.5"/>
+<line x1="710" y1="295" x2="692" y2="295" stroke="#111827" stroke-width="1.8"/>
+<polygon points="692,295 702.0,300.0 702.0,290.0" fill="#111827"/>
+<text x="735" y="250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">điền 0x21: từ chỗ này</text>
+<text x="735" y="270" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle" fill="#111827">tới dem là 33 byte</text>
+<text x="560" y="372" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">việc 1: gom và xếp chỗ; việc 2: tìm tên; việc 3: điền địa chỉ</text></svg>

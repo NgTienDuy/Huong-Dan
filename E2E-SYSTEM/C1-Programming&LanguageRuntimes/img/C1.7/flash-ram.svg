@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470"><title>Firmware của trạm trong flash và RAM của STM32F405</title><rect width="100%" height="100%" fill="#ffffff"/><text x="220" y="26" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">FLASH (giữ khi mất điện)</text>
+<text x="685" y="26" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" dominant-baseline="middle" fill="#111827" font-weight="bold">RAM (mất khi mất điện)</text>
+<rect x="130" y="50" width="210" height="60" rx="0" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="235" y="80.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">bảng vector, 64 byte</text>
+<text x="122" y="58" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#111827">0x08000000</text>
+<rect x="130" y="110" width="210" height="130" rx="0" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="235" y="175.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">mã và hằng số, 564 byte</text>
+<text x="122" y="118" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#111827">0x08000040</text>
+<rect x="130" y="240" width="210" height="50" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="235" y="265.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">bản gốc của .data, 4 byte</text>
+<text x="122" y="248" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#111827">0x08000274</text>
+<rect x="130" y="290" width="210" height="130" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="235" y="355.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">còn trống</text>
+<text x="122" y="298" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" dominant-baseline="middle" fill="#111827">0x08000278</text>
+<rect x="580" y="50" width="210" height="50" rx="0" fill="#fef9c3" stroke="#111827" stroke-width="1.5"/>
+<text x="685" y="75.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.data: lan_bat_dau</text>
+<text x="798" y="58" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">0x20000000</text>
+<rect x="580" y="100" width="210" height="60" rx="0" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="685" y="130.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">.bss: tong, 16 byte</text>
+<text x="798" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">0x20000004</text>
+<rect x="580" y="160" width="210" height="200" rx="0" fill="#f3f4f6" stroke="#111827" stroke-width="1.5"/>
+<text x="685" y="260.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">còn trống</text>
+<text x="798" y="168" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">0x20000014</text>
+<rect x="580" y="360" width="210" height="60" rx="0" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="685" y="390.0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">ngăn xếp</text>
+<text x="798" y="368" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827"></text>
+<text x="798" y="420" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#111827">0x20020000 = _estack</text>
+<line x1="600" y1="358" x2="600" y2="300" stroke="#b91c1c" stroke-width="1.8"/>
+<polygon points="600,300 595.0,310.0 605.0,310.0" fill="#b91c1c"/>
+<text x="610" y="325" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#b91c1c">lớn dần về phía này</text>
+<line x1="340" y1="265" x2="430" y2="265" stroke="#a16207" stroke-width="3"/>
+<line x1="430" y1="265" x2="430" y2="75" stroke="#a16207" stroke-width="3"/>
+<line x1="430" y1="75" x2="578" y2="75" stroke="#a16207" stroke-width="3"/>
+<polygon points="578,75 568.0,70.0 568.0,80.0" fill="#a16207"/>
+<text x="430" y="281.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Reset_Handler chép</text>
+<text x="430" y="298.45" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">lúc khởi động</text>
+<line x1="510" y1="130" x2="578" y2="130" stroke="#15803d" stroke-width="3"/>
+<polygon points="578,130 568.0,125.0 568.0,135.0" fill="#15803d"/>
+<text x="530" y="151.55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">Reset_Handler</text>
+<text x="530" y="168.45000000000002" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">ghi toàn số 0</text>
+<text x="220" y="450" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle" fill="#111827">file .bin nạp vào chip: 632 byte = 64 + 564 + 4</text></svg>
