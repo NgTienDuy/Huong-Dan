@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 717" width="900" height="717" font-family="DejaVu Sans, Verdana, sans-serif">
+  <rect x="0" y="0" width="900" height="717" rx="3" fill="#ffffff"/>
+  <text x="24" y="28" font-size="14" fill="#64748b" font-weight="bold">MỖI NHỊP NHIỀU LỆNH</text>
+  <text x="24" y="50" font-size="11.5" fill="#64748b" font-style="italic">Cùng sáu lệnh, trên dây chuyền một đường và dây chuyền hai đường.</text>
+  <text x="24" y="88" font-size="13" fill="#0f172a" font-weight="bold">Dây chuyền một đường</text>
+  <text x="24" y="106" font-size="11" fill="#64748b">mỗi nhịp một lệnh đi vào</text>
+  <text x="158.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">1</text>
+  <text x="210.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">2</text>
+  <text x="262.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">3</text>
+  <text x="314.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">4</text>
+  <text x="366.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">5</text>
+  <text x="418.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">6</text>
+  <text x="470.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">7</text>
+  <text x="522.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">8</text>
+  <text x="574.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">9</text>
+  <text x="626.0" y="124" font-size="11" fill="#64748b" text-anchor="middle">10</text>
+  <text x="24" y="150" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 1</text>
+  <rect x="134" y="132" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="158.0" y="150" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="186" y="132" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="210.0" y="150" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="238" y="132" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="150" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="290" y="132" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="150" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="342" y="132" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="150" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="181" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 2</text>
+  <rect x="186" y="163" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="210.0" y="181" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="238" y="163" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="181" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="290" y="163" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="181" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="342" y="163" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="181" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="394" y="163" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="181" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="212" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 3</text>
+  <rect x="238" y="194" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="212" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="290" y="194" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="212" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="342" y="194" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="212" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="394" y="194" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="212" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="446" y="194" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="470.0" y="212" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="243" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 4</text>
+  <rect x="290" y="225" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="243" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="342" y="225" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="243" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="394" y="225" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="243" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="446" y="225" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="470.0" y="243" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="498" y="225" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="522.0" y="243" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="274" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 5</text>
+  <rect x="342" y="256" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="274" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="394" y="256" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="274" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="446" y="256" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="470.0" y="274" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="498" y="256" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="522.0" y="274" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="550" y="256" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="574.0" y="274" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="305" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 6</text>
+  <rect x="394" y="287" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="305" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="446" y="287" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="470.0" y="305" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="498" y="287" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="522.0" y="305" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="550" y="287" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="574.0" y="305" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="602" y="287" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="626.0" y="305" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <line x1="132" y1="330" x2="652" y2="330" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="132" y1="325" x2="132" y2="335" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="652" y1="325" x2="652" y2="335" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="664" y="334" font-size="13" fill="#1d4ed8" font-weight="bold">10 nhịp</text>
+  <rect x="236" y="422" width="52" height="189" rx="4" fill="#fde68a"/>
+  <text x="24" y="382" font-size="13" fill="#0f172a" font-weight="bold">Dây chuyền hai đường</text>
+  <text x="24" y="400" font-size="11" fill="#64748b">mỗi nhịp hai lệnh đi vào. Ở nhịp được khoanh, ba tầng đầu đều có hai lệnh.</text>
+  <text x="158.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">1</text>
+  <text x="210.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">2</text>
+  <text x="262.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">3</text>
+  <text x="314.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">4</text>
+  <text x="366.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">5</text>
+  <text x="418.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">6</text>
+  <text x="470.0" y="418" font-size="11" fill="#64748b" text-anchor="middle">7</text>
+  <text x="24" y="444" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 1</text>
+  <rect x="134" y="426" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="158.0" y="444" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="186" y="426" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="210.0" y="444" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="238" y="426" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="444" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="290" y="426" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="444" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="342" y="426" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="444" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="475" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 2</text>
+  <rect x="134" y="457" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="158.0" y="475" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="186" y="457" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="210.0" y="475" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="238" y="457" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="262.0" y="475" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="290" y="457" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="314.0" y="475" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="342" y="457" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="366.0" y="475" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="506" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 3</text>
+  <rect x="186" y="488" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="210.0" y="506" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="238" y="488" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="506" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="290" y="488" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="506" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="342" y="488" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="506" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="394" y="488" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="506" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="537" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 4</text>
+  <rect x="186" y="519" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="210.0" y="537" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="238" y="519" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="262.0" y="537" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="290" y="519" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="314.0" y="537" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="342" y="519" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="366.0" y="537" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="394" y="519" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="418.0" y="537" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="568" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 5</text>
+  <rect x="238" y="550" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="262.0" y="568" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="290" y="550" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="314.0" y="568" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="342" y="550" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="366.0" y="568" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="394" y="550" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="418.0" y="568" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="446" y="550" width="48" height="26" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="470.0" y="568" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <text x="24" y="599" font-size="11.5" fill="#334155" font-family="DejaVu Sans Mono, Consolas, monospace">lệnh 6</text>
+  <rect x="238" y="581" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="262.0" y="599" font-size="12.5" fill="#334155" text-anchor="middle">IF</text>
+  <rect x="290" y="581" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="314.0" y="599" font-size="12.5" fill="#334155" text-anchor="middle">ID</text>
+  <rect x="342" y="581" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="366.0" y="599" font-size="12.5" fill="#334155" text-anchor="middle">EX</text>
+  <rect x="394" y="581" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="418.0" y="599" font-size="12.5" fill="#334155" text-anchor="middle">MEM</text>
+  <rect x="446" y="581" width="48" height="26" rx="3" fill="#d1fae5" stroke="#047857" stroke-width="1.2"/>
+  <text x="470.0" y="599" font-size="12.5" fill="#334155" text-anchor="middle">WB</text>
+  <rect x="236" y="422" width="52" height="189" rx="4" fill="none" stroke="#a16207" stroke-width="2"/>
+  <line x1="132" y1="624" x2="496" y2="624" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="132" y1="619" x2="132" y2="629" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="496" y1="619" x2="496" y2="629" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="508" y="628" font-size="13" fill="#1d4ed8" font-weight="bold">7 nhịp</text>
+  <text x="24" y="664" font-size="12" fill="#64748b">Hai màu là hai đường. Khi dây chuyền đã đầy, máy một đường xong mỗi nhịp một lệnh, máy hai đường</text>
+  <text x="24" y="682" font-size="12" fill="#64748b">xong hai lệnh, nên số lệnh mỗi nhịp có thể lớn hơn một. Để làm cùng một việc,</text>
+  <text x="24" y="700" font-size="12" fill="#64748b">số nhịp giảm từ mười xuống bảy.</text>
+</svg>

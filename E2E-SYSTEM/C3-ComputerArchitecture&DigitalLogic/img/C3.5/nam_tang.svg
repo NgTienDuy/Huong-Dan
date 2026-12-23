@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 417" width="900" height="417" font-family="DejaVu Sans, Verdana, sans-serif">
+  <rect x="0" y="0" width="900" height="417" rx="3" fill="#ffffff"/>
+  <defs><marker id="vy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+  <text x="24" y="28" font-size="14" fill="#64748b" font-weight="bold">ĐƯỜNG DỮ LIỆU CỦA DÂY CHUYỀN NĂM TẦNG</text>
+  <text x="24" y="50" font-size="11.5" fill="#64748b" font-style="italic">Mỗi tầng dùng phần mạch của riêng nó. Các thanh vàng là thanh ghi ngăn giữa hai tầng.</text>
+  <text x="106.0" y="86" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold">IF: đọc lệnh</text>
+  <text x="277.0" y="86" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold">ID: giải mã</text>
+  <text x="448.0" y="86" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold">EX: tính</text>
+  <text x="619.0" y="86" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold">MEM: bộ nhớ</text>
+  <text x="790.0" y="86" font-size="12.5" fill="#0f172a" text-anchor="middle" font-weight="bold">WB: ghi kết quả</text>
+  <rect x="184" y="150" width="15" height="186" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <text x="191.5" y="144" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">IF/ID</text>
+  <rect x="355" y="150" width="15" height="186" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <text x="362.5" y="144" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">ID/EX</text>
+  <rect x="526" y="150" width="15" height="186" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <text x="533.5" y="144" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">EX/MEM</text>
+  <rect x="697" y="150" width="15" height="186" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <text x="704.5" y="144" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">MEM/WB</text>
+  <rect x="36" y="212" width="38" height="60" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="55.0" y="246.0" font-size="13" fill="#334155" text-anchor="middle">PC</text>
+  <rect x="96" y="150" width="34" height="26" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="113.0" y="167.0" font-size="12" fill="#334155" text-anchor="middle">+4</text>
+  <rect x="92" y="208" width="84" height="60" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="134.0" y="234.0" font-size="11.5" fill="#334155" text-anchor="middle">bộ nhớ</text>
+  <text x="134.0" y="250.0" font-size="11.5" fill="#334155" text-anchor="middle">lệnh</text>
+  <path d="M 62 212 L 62 163 L 96 163" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <path d="M 130 163 L 142 163 L 142 138 L 46 138 L 46 212" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="74" y1="238" x2="92" y2="238" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <rect x="215" y="174" width="124" height="78" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="277.0" y="209.0" font-size="11.5" fill="#334155" text-anchor="middle">tập</text>
+  <text x="277.0" y="225.0" font-size="11.5" fill="#334155" text-anchor="middle">thanh ghi</text>
+  <rect x="215" y="282" width="124" height="44" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="277.0" y="308.0" font-size="10.5" fill="#334155" text-anchor="middle">ghép hằng số</text>
+  <line x1="176" y1="222" x2="184" y2="222" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="199" y1="222" x2="215" y2="222" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <path d="M 134 268 L 134 302 L 184 302" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="199" y1="302" x2="215" y2="302" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <rect x="400" y="178" width="96" height="94" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="448.0" y="229.0" font-size="13.5" fill="#334155" text-anchor="middle">ALU</text>
+  <line x1="339" y1="200" x2="355" y2="200" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="370" y1="200" x2="400" y2="200" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="339" y1="236" x2="355" y2="236" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="370" y1="236" x2="400" y2="236" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="339" y1="302" x2="355" y2="302" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <path d="M 370 302 L 384 302 L 384 262 L 400 262" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <rect x="559" y="216" width="120" height="72" rx="4" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="619.0" y="256.0" font-size="11.5" fill="#334155" text-anchor="middle">bộ nhớ dữ liệu</text>
+  <line x1="496" y1="252" x2="526" y2="252" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="541" y1="252" x2="559" y2="252" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <path d="M 746 186 L 772 200 L 772 252 L 746 266 z" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text x="759" y="284" font-size="10.5" fill="#334155" text-anchor="middle">bộ chọn</text>
+  <line x1="496" y1="200" x2="526" y2="200" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="541" y1="200" x2="697" y2="200" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="712" y1="200" x2="746" y2="200" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="679" y1="252" x2="697" y2="252" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <line x1="712" y1="252" x2="746" y2="252" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <path d="M 772 226 L 808 226 L 808 126 L 277 126 L 277 174" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#vy)"/>
+  <text x="448.0" y="118" font-size="11" fill="#64748b" text-anchor="middle">ghi kết quả về tập thanh ghi</text>
+  <text x="24" y="382" font-size="12" fill="#64748b">PC là địa chỉ lệnh sắp đọc. Hình đã lược bớt: khối điều khiển và các đường chuyển tắt</text>
+  <text x="24" y="400" font-size="12" fill="#64748b">không được vẽ.</text>
+</svg>

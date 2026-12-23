@@ -6,9 +6,18 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C3.5** (đường ống và dự đoán nhánh): nháp `.draft-C3.5/` theo khung của C3.4. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
-2. Sau đó lần lượt C3.6 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.6** (phân cấp bộ nhớ, cache): nháp `.draft-C3.6/` theo khung của C3.5. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
+2. Sau đó lần lượt C3.7 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.5 (phiên 29): XONG
+
+- 210 KB, 11 chương (0–10) + Phụ lục A–D, 8 hình có sẵn trên Commons (7 SVG đã dịch nhãn, 1 ảnh chụp mặt chip Raptor Lake). check.py 0 lỗi, 47 file dựng lại giống hệt. Số mục cũ giữ nguyên (§0.3–§8.9).
+- CPU `rv5` viết lại gọn hơn: 76/76 vết trùng mô hình mẫu, mô hình mẫu đối chiếu QEMU; 5 lỗi cài sẵn; định luật sắt với đường dài nhất đo bằng yosys.
+- Đo lại trên i7: đoán sai 21–30 nhịp, RAS 16 ô, ROB 512 (256 khi luồng kia thức), IPC CoreMark 2,65, SMT 0,77 lần ở 1 MB.
+- Mới: chương 9 vi điều khiển (Uno đo bằng simavr, Cortex-M4 theo bảng ARM, ESP32 `loop`, nhịp chờ flash của STM32F4, bộ đếm nhịp từng chip); quy tắc P × m > Δ.
+- Đã sửa số trích ở C3.8, C3.14, C4.1, C4.10.
+- Chưa kiểm: board thật; `perf stat` (WSL không có PMU).
 
 ## Tiến độ C3.4 (phiên 29): XONG
 
