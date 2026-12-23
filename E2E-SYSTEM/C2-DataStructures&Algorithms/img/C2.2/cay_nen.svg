@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-76 -7 115 92" font-family="Arial" font-size="8"><rect x="-76" y="-7" width="115" height="92" fill="#ffffff" stroke="none"/>
+<marker id="m" refX="1.5" refY="1.5">
+<circle cx="1.5" cy="1.5" r="1.5"/>
+</marker>
+<g fill="#fff" stroke="#000">
+<path marker-mid="url(#m)" d="M-32-5v23m0,0l-20,20l-20,20m20-20v20m0,-20l20,20m0-40l20,20l20,20l20,20m-40-40v20m20,0v20"/>
+<path stroke-width=".3" d="M-36.5,2v9h9v-9zm-10,21v9h9v-9zm20,0v9h9v-9zm-44,23v9h11v-9zm14,0v9h9v-9zm12,0v9h21v-9zm24,0v9h13v-9zm16,0v9h9v-9zm5,20v9h11v-9zm14,0v9h13v-9z"/>
+</g>
+<g text-anchor="middle">
+<text y="9" x="-32">P</text>
+<text y="30" x="-42">e<tspan x="-22">i</tspan></text>
+<text y="53">ck<tspan x="-14">per</tspan><tspan x="-34">ppers</tspan><tspan x="-52">ck</tspan><tspan x="-65">ter</tspan></text>
+<text y="64" x="-72">①<tspan x="-52">②</tspan><tspan x="-32">③</tspan><tspan x="-12">④</tspan></text>
+<text y="73" x="6">ed<tspan x="21">led</tspan></text>
+<text y="84" x="8">⑤<tspan x="28">⑥</tspan></text>
+</g>
+<text>1 Peter</text>
+<text y="8">2 Peck</text>
+<text y="16">3 Peppers</text>
+<text y="24">4 Piper</text>
+<text y="32">5 Picked</text>
+<text y="40">6 Pickled</text>
+</svg>
