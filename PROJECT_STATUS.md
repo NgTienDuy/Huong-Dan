@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C2.1, C4.6, C6.2. Tiếp theo: C1.12. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C2.1, C4.6, C6.2. Tiếp theo: C1.13. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-23 (phiên 29)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11, C1.12. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.12** (thiết kế phần mềm) theo cùng khung với C1.1–C1.11. Người đọc chưa biết lập trình; nháp ở `.draft-C1.12/` (chép công cụ từ `.draft-C1.11/tools/`), hình ở `img/C1.12/` (tìm hình có sẵn trước).
-2. Sau đó lần lượt C1.13 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C1.13** (viết mã cùng AI) theo cùng khung với C1.1–C1.12. Người đọc chưa biết lập trình; nháp ở `.draft-C1.13/` (chép công cụ từ `.draft-C1.12/tools/`), hình ở `img/C1.13/` (tìm hình có sẵn trước).
+2. Sau đó lần lượt C2.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.12 (phiên 29): XONG
+
+- 185 KB, 13 chương (0–12) + Phụ lục A–D, 4 hình có sẵn. check.py 0 lỗi, 55 file dựng lại giống hệt, dựng lại chuỗi 14 commit chỉ từ chữ của bài: 12 test xanh.
+- Ví dụ xuyên suốt: cửa hàng 7 file, thêm MoMo sửa 8 file; quên từng chỗ thì 4/7 cách qua hết mypy và test. Tái cấu trúc 12 bước, thêm ZaloPay 2 file. Giá: 116 → 192 dòng.
+- Kết quả mới so với bản cũ: so hai bản bằng 3000 yêu cầu ngẫu nhiên thấy 256 chỗ khác dù test xanh (đơn trùng mã bị ghi đè); lỗi thiếu `commit()` của sqlite; thêm trường số điện thoại đắt hơn sau khi sửa (4 file so với 3); hoàn vốn theo số dòng cần khoảng 16 lần thêm (bản cũ nói 2–3, sai).
+- Vi điều khiển: `Print` của Arduino, máy trạng thái, lõi báo nóng chạy trên PC và Uno mô phỏng; bản STM32 chỉ dịch, chưa chạy.
+- Đổi số mục mà C1.13 trích: §8.5 → §8.6, §12.6 → §12.2, §12.8 → §12.4 (đã sửa trong C1.13).
 
 ## Tiến độ C1.11 (phiên 29): XONG
 
