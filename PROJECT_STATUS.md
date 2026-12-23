@@ -1,14 +1,21 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C2.1, C4.6, C6.2. Tiếp theo: C1.13. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1, C4.6, C6.2. Tiếp theo: C2.2. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-23 (phiên 29)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11, C1.12. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11, C1.12, C1.13. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.13** (viết mã cùng AI) theo cùng khung với C1.1–C1.12. Người đọc chưa biết lập trình; nháp ở `.draft-C1.13/` (chép công cụ từ `.draft-C1.12/tools/`), hình ở `img/C1.13/` (tìm hình có sẵn trước).
-2. Sau đó lần lượt C2.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.2** theo cùng khung với C1.1–C1.13 và C2.1. Nháp ở `C2-…/.draft-C2.2/` (chép công cụ từ `.draft-C1.13/tools/`), hình ở `img/C2.2/` (tìm hình có sẵn trước).
+2. Sau đó lần lượt C2.3 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.13 (phiên 29): XONG
+
+- 97 KB, 9 chương (0–8) + Phụ lục A–D, 3 hình có sẵn (Commons). check.py 0 lỗi, 37 file dựng lại giống hệt, mọi link ngoài trả 200. Số liệu METR, Anthropic, PNAS đối chiếu lại với trang gốc; thêm nghiên cứu tên gói bịa (USENIX Security 2025).
+- Mới so với bản cũ: máy đoán chữ tí hon tự chạy (83 % tên hàm bịa), softmax tính tay, khung agent với mô hình giả, chương 4 về vi điều khiển (hàm trung bình ADC sai 512/1024 mức trên Uno, đọc xé 70 lần trong 993 613), bài checkpoint thứ mười (`millis()` quay vòng).
+- **simavr 1.6 của Ubuntu có lỗi:** `sbrc/sbrs/cpse/sbic/sbis` nhảy qua `adiw` có hằng số mà 4 bit cuối là 12–15 thì bỏ qua hai lệnh. Bản nguồn hiện nay đã sửa. Dùng `simavr_moi`, `qemu_avr` và `quet_adiw.py` trong `.draft-tools/` (hai lệnh đầu trỏ tới bản dựng trong scratchpad, mất thì dựng lại). Đã quét 24 file ELF còn trong scratchpad: không bài cũ nào dính; các ELF của C6 chưa quét.
+- Chưa kiểm: board thật; mã STM32 chỉ dịch.
 
 ## Tiến độ C1.12 (phiên 29): XONG
 
