@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.5** (đồ thị và duyệt đồ thị): đọc kỹ bản cũ, lập nháp `.draft-C2.5/` theo khuôn của `.draft-C2.4/`. Giữ số mục mà bài khác trích.
-2. Sau đó lần lượt C2.6 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.6** (đường ngắn nhất và luồng): đọc kỹ bản cũ, lập nháp `.draft-C2.6/` theo khuôn của `.draft-C2.5/`. Mạng nhà máy 14 thiết bị, 16 sợi cáp lấy đúng như `diem_hong.py` của C2.5 §2.5. Giữ số mục mà bài khác trích.
+2. Sau đó lần lượt C2.7 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.5 (phiên 29): XONG
+
+- 93 KB, 10 chương (0–9) + Phụ lục A–D, 11 hình có sẵn (13 file, Commons), không hình tự vẽ. check.py 0 lỗi, file dựng lại giống hệt. Số mục cũ mà bài khác trích (§1, 1.1, 1.2, 2, 2.4, 2.5, 3, 5.1, 5.2, 6, 6.3, 8, 8.4) giữ nguyên nghĩa.
+- Đo lại: CSR 4,4 byte và 10,1 ns mỗi cạnh so với 32,8 byte và 72,4 ns; Kruskal dành 95 % thời gian để xếp cạnh; giao đại thiếu 13 %. Đã sửa câu trích trong C2.6, C2.7, C2.11.
+- `mbuild.py` viết lại ngắn hơn; đối chiếu make (bỏ vòng, trả về 0), tsort, graphlib.
+- Mới: BFS cho robot trên Uno trong 544 byte, bảy cây cầu, sơ đồ công việc dự án, bài tập có lời giải.
+- Chưa kiểm: board thật.
 
 ## Tiến độ C2.4 (phiên 29): XONG
 
