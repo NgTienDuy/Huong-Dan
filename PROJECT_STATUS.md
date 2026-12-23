@@ -6,9 +6,16 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.9** (tham lam và tính đúng): đọc kỹ bản cũ, lập nháp `.draft-C2.9/` theo khuôn của `.draft-C2.8/`. Bảng ở §5.4 cũ dùng bản đồ xưởng của C2.8 cũ; nên đổi sang bản đồ của `di_tua.c` trong C2.8 mới. Giữ số mục mà bài khác trích.
-2. Sau đó lần lượt C2.10 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.10** (cấu trúc xác suất): đọc kỹ bản cũ, lập nháp `.draft-C2.10/` theo khuôn của `.draft-C2.9/`. Giữ số mục mà bài khác trích (C2.12 trích §6.1, §6.4).
+2. Sau đó lần lượt C2.11 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.9 (phiên 29): XONG
+
+- 83 KB, 9 chương (0–8) + Phụ lục A–D, 7 hình có sẵn trên Commons. check.py 0 lỗi, 9 file dựng lại giống hệt, link ngoài trả 200. §5.3 (C2.12 trích) giữ nguyên nghĩa; bảng 4.1 lấy số mới của C2.8.
+- Số mới: "ít đụng nhất" không bị bắt lần nào trong 3 000 bài nhỏ nhưng sai ở bài 11 yêu cầu dựng tay; tham lam sai 40 % (số việc trễ), 27 % (phân công, đã loại lỗi phá hòa), 2 % (cắt cáp); mạng dựng riêng làm "chỗ đông nhất trước" sụp tới ×4,68; robot dùng chung bản đồ với C2.8.
+- Mới so với bản cũ: Huffman làm tay, nén thông báo trong flash của Uno (841 byte còn 507, giải 24,5 µs mỗi chữ), hệ xu Anh cũ, bài tập có lời giải.
+- Chưa kiểm: board thật; mục 7.2 đọc từ tài liệu.
 
 ## Tiến độ C2.8 (phiên 29): XONG
 
