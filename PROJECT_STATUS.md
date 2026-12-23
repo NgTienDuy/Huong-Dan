@@ -2,11 +2,16 @@
 
 **State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1, C4.6, C6.2. Tiếp theo: C2.2. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-23 (phiên 29)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11, C1.12, C1.13. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10, C1.11, C1.12, C1.13; C2.2 đang dở, dừng vì hết hạn mức. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C2.2** theo cùng khung với C1.1–C1.13 và C2.1. Nháp ở `C2-…/.draft-C2.2/` (chép công cụ từ `.draft-C1.13/tools/`), hình ở `img/C2.2/` (tìm hình có sẵn trước).
+1. **Viết tiếp C2.2** (mảng, chuỗi, bảng băm), đang dở, bản xuất bản vẫn là bản cũ. Nháp ở `C2-…/.draft-C2.2/`. Việc kế tiếp: viết chương trình cho mục 4.2 (`dict` đổi cỡ), rồi 4.3, 4.4, 4.5.
+   - Đã có trong `vidu/`, đã chạy thử được (chương 1–3): `dia_chi.c giu_cho.cpp con_tro.cpp xoa_khi_duyet.py vong.c hang_cot.c bam_tay.py rai_deu.py thac.py tan_cong.py sinh_nhat.py do_tay.py do_dai_do.c cuckoo.c dict_trong.py`. Chưa có file `.lenh`, `viec.txt`, chưa có chữ nào trong `doc/`.
+   - Còn phải viết: chương 4 (đổi cỡ `dict`, chuyển bảng tăng dần, bia mộ và kéo lùi, tra lệnh trên Uno), 5 (naive, KMP, Horspool, Rabin–Karp, memmem), 6 (Aho–Corasick, ReDoS), 7 (trie, radix, định tuyến IP), 8 (UTF-8, NFC/NFD, `strlen` lặp, PEP 393, SSO), 9 (`oaht.h`, kiểm vi sai, đo, thí nghiệm tách cơ chế), phụ lục. Mã cũ không được lưu, chỉ còn phần in trong bản cũ.
+   - Giữ số mục mà bài khác trích: §1.5, 1.6, 2, 2.3, 2.4, 2.5, 3.4, 6.5, 7, 7.1–7.3, 9.6, 9.9; C2.3 và C2.11 trích số 99 ns và 81 ns (đo lại thì sửa).
+   - Hình đã tải ở `hinh/goc/` (giấy phép trong `giay_phep.json`): mảng động, bộ đệm vòng, theo hàng/cột, móc xích, dò thẳng, cuckoo, trie, radix, sinh nhật, thác.
+   - Kết quả mới khác bản cũ: cuckoo một khóa mỗi ngăn thất bại ở khoảng 50 % (bản cũ in 41 %); tìm nguyên nhân trước khi in.
 2. Sau đó lần lượt C2.3 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
 
