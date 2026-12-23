@@ -1,14 +1,21 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C2.1, C4.6, C6.2. Tiếp theo: C1.10. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C2.1, C4.6, C6.2. Tiếp theo: C1.11. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-23 (phiên 29)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8 và C1.9. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8, C1.9, C1.10. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.10** (Git) theo cùng khung với C1.1–C1.9. Người đọc chưa biết lập trình; nháp ở `.draft-C1.10/` (chép công cụ từ `.draft-C1.9/tools/`), hình ở `img/C1.10/` (tìm hình có sẵn trước).
-2. Sau đó lần lượt C1.11 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C1.11** (đọc mã lớn) theo cùng khung với C1.1–C1.10. Người đọc chưa biết lập trình; nháp ở `.draft-C1.11/` (chép công cụ từ `.draft-C1.10/tools/`), hình ở `img/C1.11/` (tìm hình có sẵn trước).
+2. Sau đó lần lượt C1.12 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.10 (phiên 29): XONG
+
+- 131 KB, 11 chương (0–10) + Phụ lục A–D, 10 hình có sẵn (8 hình của sách Pro Git CC BY-NC-SA 3.0, GitHub Docs CC BY 4.0, git-flow của Driessen CC BY-SA 4.0), không hình nào tự vẽ. 6 bài tập có lời giải. check.py 0 lỗi, 16 file dựng lại giống hệt, 28 khối "Lệnh dựng kho thử" chép từ bài chạy được hết. Giữ số mục cũ; mục mới: 0.5–0.7, 1.8 (`mini_git.py`, tạo commit cùng mã với git thật), 1.9, 2.6, 2.7, 3.4, 8.5, 9.6 (kho cho vi điều khiển).
+- Checkpoint A: 621 commit, 11 lần thử, có `skip` thật ở commit 310; không có mã 125 thì kết tội nhầm commit 155. Checkpoint B: 10 thành 3 commit, mã tree trước và sau giống nhau.
+- Bộ chạy `tools/lenh.sh` dùng HOME riêng, ngày giờ cố định nên mã commit lặp lại được; chỉ thị `{{chuanbi:TÊN}}` in phần dựng kho từ file `.lenh`.
+- Chưa kiểm: file CI trên GitHub, Git LFS, gitleaks, STM32CubeMX, ESP-IDF (dựa vào tài liệu của hãng).
 
 ## Tiến độ C1.9 (phiên 29): XONG
 
