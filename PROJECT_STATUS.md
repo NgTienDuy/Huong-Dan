@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.4** (đống và hàng đợi ưu tiên): đọc kỹ bản cũ, lập nháp `.draft-C2.4/` theo khuôn của `.draft-C2.3/`. Giữ số mục mà bài khác trích (C2.12 trích §5.3, §6.4).
-2. Sau đó lần lượt C2.5 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.5** (đồ thị và duyệt đồ thị): đọc kỹ bản cũ, lập nháp `.draft-C2.5/` theo khuôn của `.draft-C2.4/`. Giữ số mục mà bài khác trích.
+2. Sau đó lần lượt C2.6 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.4 (phiên 29): XONG
+
+- 93 KB, 9 chương (0–8) + Phụ lục A–D, 6 hình có sẵn (8 file, Commons), không hình tự vẽ. check.py 0 lỗi, file dựng lại giống hệt. Số mục cũ mà bài khác trích (§1, 1.4, 3.2, 5.3, 6, 6.2, 6.4) giữ nguyên nghĩa.
+- Đo lại: đống ghép cặp chậm gấp 1,6–2,6 lần đống trong mảng; 4 con + giảm khóa nhanh hơn xóa lười 11–28 % (đã sửa câu trích trong C2.6); bánh xe hẹn giờ 24 ns so với đống 133 ns ở một triệu hẹn.
+- Bộ lập lịch đồ chơi: ba bộ việc mới (tải 0,7162 / 0,9734 / 1,0288), ba phép kiểm đều qua, ASan + UBSan sạch.
+- Mới: hẹn giờ trên Uno chạy đúng khi `millis()` quay vòng, ví dụ RM/EDF ba việc làm tay, đảo ưu tiên trên Mars Pathfinder, bảng bánh xe nhiều tầng của Linux 6.12, bài tập có lời giải.
+- Chưa kiểm: board thật.
 
 ## Tiến độ C2.3 (phiên 29): XONG
 
