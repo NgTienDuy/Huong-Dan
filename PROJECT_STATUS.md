@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C3.3** (đường dữ liệu, tự dựng CPU): nháp `.draft-C3.3/` theo khung của C3.2, dùng lại `gates.py`, `chips.py`, `seq.py`, `nho.py`, `runtst3.py` (lõi C cho mạch lớn nằm sẵn trong `seq.py`).
-2. Sau đó lần lượt C3.4 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.4** (tập lệnh và hợp ngữ thật: ARM, RISC-V, x86, AVR): nháp `.draft-C3.4/` theo khung của C3.3. Bài cũ dài nhất cụm; đọc theo từng khúc và giữ số mục được bài khác nhắc tới (§1.7, §3, §4.2–§4.5).
+2. Sau đó lần lượt C3.5 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.3 (phiên 29): XONG
+
+- 149 KB, 10 chương (0–9) + Phụ lục A–D, 8 hình có sẵn trên Commons. check.py 0 lỗi, 37 file dựng lại giống hệt. Số mục cũ giữ nguyên (§1–§8.8).
+- CPU gọn hơn bản cũ (1 177 NAND thay vì 1 270, bỏ bộ chọn `inc` luôn bằng 1); đường dài nhất vẫn 72 / 102 / 111 tầng. 6/6 bảng thử chính thức của bài 5, chạy bằng trình thông dịch `.tst` tự viết.
+- Bộ dịch trùng bản chính thức (7/7), CRC-16 = 0x31C3 trên máy cổng NAND. Chứng minh bằng SAT; 3 CPU hỏng lọt cả bốn bảng chính thức (như bản cũ); 2 446 lỗi kẹt, bảng chính thức bắt 88,7 %.
+- Mới: thêm lệnh dịch phải của riêng mình (§7.5), ghi thẳng PORTB/PINB trên Uno, bảng địa chỉ Uno/STM32F4/ESP32.
+- Chưa kiểm: board thật; bộ công cụ Java (máy này không có Java) chỉ nhắc lại kết quả của bản trước.
 
 ## Tiến độ C3.2 (phiên 29): XONG
 
