@@ -6,9 +6,16 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.10** (cấu trúc xác suất): đọc kỹ bản cũ, lập nháp `.draft-C2.10/` theo khuôn của `.draft-C2.9/`. Giữ số mục mà bài khác trích (C2.12 trích §6.1, §6.4).
-2. Sau đó lần lượt C2.11 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.11** (thuật toán để ý cache): đọc kỹ bản cũ, lập nháp `.draft-C2.11/` theo khuôn của `.draft-C2.10/`. Dữ liệu `USA-road-d.E` của DIMACS không còn tải được: đổi dữ liệu.
+2. Sau đó lần lượt C2.12 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.10 (phiên 29): XONG
+
+- 141 KB, 11 chương (0–10) + Phụ lục A–D, 5 hình có sẵn trên Commons. check.py 0 lỗi, 25 file dựng lại giống hệt, link ngoài sống, ASan + UBSan sạch cho 12 chương trình C. Số mục bài khác trích (§1.6, 3.2, 3.6, 4, 4.3, 5, 5.4, 6.1–6.4) giữ nguyên nghĩa; C2.12 đã sửa hai con số trích (701 MiB; sai số đuôi của t-digest).
+- Dữ liệu tải lại 23/12/2026: pageviews và Tranco như cũ, StevenBlack/hosts bản 18/12/2026 (91 974 tên). Checkpoint cũ thành chương 8 "chặn tên miền xấu".
+- Mới so với bản cũ: Bloom 32 ô và HyperLogLog 16 ô in ra để nhìn, đếm theo ngăn dạy trước t-digest, chương 9 cho Uno (thẻ bị khóa, đếm thẻ, p99 của `loop()`), bài tập có lời giải.
+- Chưa kiểm: board thật, đầu đọc thẻ thật; bảng STM32F4/ESP32 đọc từ tài liệu và mã nguồn.
 
 ## Tiến độ C2.9 (phiên 29): XONG
 
