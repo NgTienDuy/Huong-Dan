@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.3** (cây và cây cân bằng): đọc kỹ bản cũ, lập nháp `.draft-C2.3/` theo khuôn của `.draft-C2.2/` (`doc/`, `vidu/`, `sau/*.lenh`, `viec.txt`, `hinh/chep.py`, `tools/`). Giữ số mục mà bài khác trích.
-2. Sau đó lần lượt C2.3 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.4** (đống và hàng đợi ưu tiên): đọc kỹ bản cũ, lập nháp `.draft-C2.4/` theo khuôn của `.draft-C2.3/`. Giữ số mục mà bài khác trích (C2.12 trích §5.3, §6.4).
+2. Sau đó lần lượt C2.5 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.3 (phiên 29): XONG
+
+- 106 KB, 10 chương (0–9) + Phụ lục A–D, 12 hình có sẵn (Commons), không hình tự vẽ. check.py 0 lỗi, 21 file dựng lại giống hệt, link ngoài trả 200. Số chương giữ như bản cũ (§3.4, 3.5, 5, 6, 6.2 bài khác trích vẫn đúng); chương 9 mới là bài tập.
+- Đo lại: SQLite 100 triệu dòng 4 mức, 957 trang trong; trang đọc mỗi câu hỏi bằng đúng số mức; cây B trong RAM 76 ns so với `std::set` 1500 ns ở 10 triệu khóa; AVL đặt trên đĩa đọc gấp 4,6–8,3 lần cây B, gói theo cây con thì phình 39 lần.
+- Mới so với bản cũ: thêm/xóa/xoay/tách nút làm tay, cây thực đơn trong flash của Uno (154 byte, trạng thái 1 byte), JSON lồng 100 000 mức, bài tập có lời giải.
+- Cơ sở dữ liệu thử (1,8 GB) nằm ở scratchpad `db23/`, tạo lại bằng `vidu/tao_db.py`.
+- Chưa kiểm: board thật; đĩa quay (10 ms chỉ là cỡ chung).
 
 ## Tiến độ C2.2 (phiên 29): XONG
 
