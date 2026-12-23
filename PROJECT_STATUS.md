@@ -6,9 +6,16 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.13** (cấu trúc dữ liệu dùng chung giữa nhiều luồng): nháp `.draft-C2.13/` đang làm. Giữ số mục §0.4, 1.2, 2, 3, 4, 5, 5.3, 6.1–6.4, 7, 8.1–8.5, 8.8 vì C3.4, C3.6, C3.7, C4.6 trích.
-2. Sau đó lần lượt C3.1 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.1**: C1 và C2 đã viết lại xong hết. Tạo nháp `.draft-C3.1/` theo khung của C2.13; đọc bài cũ và các mục bài khác trích trước khi viết.
+2. Sau đó lần lượt C3.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.13 (phiên 29): XONG
+
+- 96 KB, 11 chương (0–10) + Phụ lục A–D, 4 hình có sẵn trên Commons. check.py 0 lỗi, mọi file dựng lại giống hệt, link ngoài sống. Số mục cũ giữ nguyên tới §8.5; "chạy trên ARM" nay là §8.6 (C3.7 đã sửa theo).
+- Mới: năm từ C11 kể bằng "đèn báo hộp có hàng", ABA dựng tay, chồng có `free` theo hai quy ước, RCU thiếu hàng rào, năm bản cố tình sai có bảng "phép kiểm nào thấy", chương 9 (Uno đọc rách 16 bit và vòng đệm hàm ngắt; STM32F4; ESP32 hai lõi).
+- C3.4 cập nhật số trích (3,85 / 0,23 ns); C4.8 trích nhầm C2.13 cho "đồ thị, tìm chu trình", sửa thành C2.5.
+- Chưa kiểm: board thật; STM32/ESP32 đọc từ tài liệu; số trên ARM lấy từ C3.7.
 
 ## Tiến độ C2.12 (phiên 29): XONG
 
