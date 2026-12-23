@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C2.1, C4.6, C6.2. Tiếp theo: C1.9. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
-**Updated:** 2026-12-23 (phiên 28)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C2.1, C4.6, C6.2. Tiếp theo: C1.10. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**Updated:** 2026-12-23 (phiên 29)
+**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8 và C1.9. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C1.9** (Debug & Tracing) theo cùng khung với C1.1–C1.8. Người đọc chưa biết lập trình; nháp ở `.draft-C1.9/` (chép công cụ từ `.draft-C1.8/tools/`), hình ở `img/C1.9/` (tìm hình có sẵn trước).
-2. Sau đó lần lượt C1.10 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C1.10** (Git) theo cùng khung với C1.1–C1.9. Người đọc chưa biết lập trình; nháp ở `.draft-C1.10/` (chép công cụ từ `.draft-C1.9/tools/`), hình ở `img/C1.10/` (tìm hình có sẵn trước).
+2. Sau đó lần lượt C1.11 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C1.9 (phiên 29): XONG
+
+- 178 KB, 13 chương (0–12) + Phụ lục A–D, 8 hình (7 hình có sẵn: Hải quân Hoa Kỳ, ebpf.io và OpenTelemetry CC BY 4.0, bcc và ESP-IDF Apache 2.0; 1 flame graph tự đo). 6 bài tập có lời giải, Checkpoint `kho.c` (bán quá số hàng, năm cách sửa). check.py 0 lỗi, 45 file dựng lại từ chữ giống hệt `vidu/`. Giữ số mục cũ; chỉ một câu trích số ở C1.13 đổi.
+- Số chính: thu nhỏ đầu vào 2000 dòng còn 2 dòng sau 31 lần chạy; `strace -c` chậm 47 lần, bpftrace dưới 2 lần; kho: một luồng 0/30, tám luồng 30/30, một lõi 7/200; `usleep` còn 2/30; nguyên tử từng phép thì TSan 0 cảnh báo mà hỏng 30/30; khóa và CAS 0/300.
+- eBPF và bộ đếm phần cứng chạy trên máy ảo GitHub Actions; STM32F405 là QEMU, ATmega328P là simavr.
+- Chưa kiểm: OpenOCD, SWD, JTAG, SWO, RTT, ESP32 trên mạch thật; `rr` (máy ảo không có bộ đếm), py-spy, delve, async-profiler chỉ mô tả; `runqlat`, `tcpconnect`, `execsnoop` chỉ nhắc tên.
+- Bài học: thu nhỏ đầu vào mà chỉ so loại lỗi thì trượt sang lỗi khác; bisect không có mã thoát 125 kết tội commit đang làm dở; số ghi trong chú thích hình phải đọc lại từ hình (đã viết nhầm 60 triệu thay vì 44 triệu).
 
 ## Tiến độ C1.8 (phiên 29): XONG
 
