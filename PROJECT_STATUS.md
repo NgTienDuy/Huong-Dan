@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C3.2** (mạch tuần tự, máy trạng thái): nháp `.draft-C3.2/` theo khung của C3.1, dùng lại `gates.py`, `chips.py`, `runtst.py` của C3.1; iverilog và yosys đã có trong scratchpad (`c31root`).
-2. Sau đó lần lượt C3.3 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.3** (đường dữ liệu, tự dựng CPU): nháp `.draft-C3.3/` theo khung của C3.2, dùng lại `gates.py`, `chips.py`, `seq.py`, `nho.py`, `runtst3.py` (lõi C cho mạch lớn nằm sẵn trong `seq.py`).
+2. Sau đó lần lượt C3.4 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.2 (phiên 29): XONG
+
+- 137 KB, 11 chương (0–10) + Phụ lục A–D, 14 hình có sẵn trên Commons. check.py 0 lỗi, 23 file dựng lại giống hệt. Số mục cũ giữ nguyên (§1–§8).
+- Công cụ viết lại từ đầu, khớp số cũ: bài 3 của nand2tetris 8/8 (RAM16K 2 179 003 NAND), bảng lệch nhịp, khoảng cấm, 1/256 lọt CRC. Bộ đọc khung: 200 000 khung, 0 lệch với đặc tả, sáu đột biến; chạy trên Cortex-M3 (QEMU) kể cả lỗi xóa cờ sau khi đọc.
+- Số mới thay số cũ: lật bit trạng thái một-nóng do công cụ đổi chết hẳn 160/1 920 (đúng các lần bit nóng bị lật), bản cũ ghi 97 % với một mạch UART khác.
+- Mới: nút nhấn chống rung trên Uno, Timer1, bảng so sánh Uno/STM32F4/ESP32.
+- Chưa kiểm: board thật; STM32/ESP32 đọc từ tài liệu.
 
 ## Tiến độ C3.1 (phiên 29): XONG
 
