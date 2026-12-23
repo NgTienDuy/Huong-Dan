@@ -6,9 +6,16 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.7** (sắp xếp và chọn): đọc kỹ bản cũ, lập nháp `.draft-C2.7/` theo khuôn của `.draft-C2.6/`. Giữ số mục mà bài khác trích.
-2. Sau đó lần lượt C2.8 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.8** (quy hoạch động): đọc kỹ bản cũ, lập nháp `.draft-C2.8/` theo khuôn của `.draft-C2.7/`. Giữ số mục mà bài khác trích.
+2. Sau đó lần lượt C2.9 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.7 (phiên 29): XONG
+
+- 10 chương (0–9) + Phụ lục A–D, 9 hình, tất cả có sẵn trên Commons. check.py 0 lỗi, 17 file dựng lại giống hệt. Số mục bài khác trích (§5.2, §6, §6.3, §6.4, §7) giữ nguyên nghĩa; "C2.7 §9.5" trong C2.8 đã đổi thành §7.4.
+- Bài đo 10 GB cũ thay bằng 4 GB với 256 MB bộ nhớ (cùng công thức, chạy trong 20 giây). Tính trước 16 GB qua đĩa, đo 8,00 + 8,00 GB; trộn 4 đường: 24 GB, đo đúng. Lệnh `sort` ghi 12 GB vì đoạn chỉ bằng 1/3 bộ nhớ và mặc định trộn 16 file.
+- Lỗi đã bắt được khi thử ca biên: `xep_ngoai.cpp` không ghi file kết quả khi dữ liệu gọn trong một đoạn. Đã sửa, so với lệnh `sort` ở 36 tổ hợp cỡ file và tham số.
+- Phần mới: lọc nhiễu cảm biến bằng số đứng giữa và năm cách xếp trên Uno (mô phỏng). Chưa kiểm: board thật.
 
 ## Tiến độ C2.6 (phiên 29): XONG
 
