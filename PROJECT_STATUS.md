@@ -6,9 +6,16 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.12** (thuật toán trực tuyến và dòng dữ liệu): đọc kỹ bản cũ, lập nháp `.draft-C2.12/` theo khuôn của `.draft-C2.11/`. Các mục C2.10 mà bài này trích (§0.1, 3.2, 3.6, 4.3, 5.4, 6.1–6.4) còn nguyên nghĩa.
-2. Sau đó lần lượt C2.13 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.13** (cấu trúc dữ liệu dùng chung giữa nhiều luồng): nháp `.draft-C2.13/` đang làm. Giữ số mục §0.4, 1.2, 2, 3, 4, 5, 5.3, 6.1–6.4, 7, 8.1–8.5, 8.8 vì C3.4, C3.6, C3.7, C4.6 trích.
+2. Sau đó lần lượt C3.1 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.12 (phiên 29): XONG
+
+- 133 KB, 10 chương (0–9) + Phụ lục A–D, 6 hình có sẵn trên Commons. check.py 0 lỗi, 24 file dựng lại giống hệt, link ngoài sống, ASan + UBSan sạch cho các chương trình C. Số mục bài khác trích (§3.1, 3.2, 3.3, 5.2) giữ nguyên.
+- Mới: mô tả "mẩu giấy", hàng đợi giảm dần từng bước, chương 8 (Uno: số giữa của 5 mẫu, trung bình mềm số nguyên, Welford, CUSUM có đếm nhịp; chó canh ADC của STM32F4; ESP32), bài tập có lời giải.
+- Bộ lọc trung vị 5 mẫu làm các mẫu giống nhau (φ = 0,70), nên CUSUM ngưỡng 5 báo nhầm trung bình sau 68 mẫu thay vì hơn 1 000.
+- Chưa kiểm: board thật; STM32/ESP32 đọc từ CMSIS và tài liệu ESP-IDF v5.3.
 
 ## Tiến độ C2.11 (phiên 29): XONG
 
