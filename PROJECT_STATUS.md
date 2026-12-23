@@ -6,9 +6,17 @@
 
 ## NEXT ACTION
 
-1. **Viết lại C2.11** (thuật toán để ý cache): đọc kỹ bản cũ, lập nháp `.draft-C2.11/` theo khuôn của `.draft-C2.10/`. Dữ liệu `USA-road-d.E` của DIMACS không còn tải được: đổi dữ liệu.
-2. Sau đó lần lượt C2.12 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C2.12** (thuật toán trực tuyến và dòng dữ liệu): đọc kỹ bản cũ, lập nháp `.draft-C2.12/` theo khuôn của `.draft-C2.11/`. Các mục C2.10 mà bài này trích (§0.1, 3.2, 3.6, 4.3, 5.4, 6.1–6.4) còn nguyên nghĩa.
+2. Sau đó lần lượt C2.13 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C2.11 (phiên 29): XONG
+
+- 117 KB, 11 chương (0–10) + Phụ lục A–D, 8 hình có sẵn trên Commons. check.py 0 lỗi, 19 file dựng lại giống hệt, link ngoài sống, ASan + UBSan sạch cho 13 chương trình C. Số mục bài khác trích (§1–§1.4, 3.2, 4.2, 6.1–6.3, 7–7.3, 8, 8.4) giữ nguyên nghĩa.
+- Đổi dữ liệu: DIMACS `USA-road-d` không còn tải được, thay bằng `netherlands_osm` và `luxembourg_osm` ở sparse.tamu.edu (bộ DIMACS10). Kết quả: BFS ×2,9, Hilbert ×2,7.
+- Đo lại hôm nay: L3 dùng được khoảng 8 MiB (hôm khác 5 MiB), RAM đọc tuần tự 18 GB/s. Đã sửa số trích ở C3.6 (§ mở đầu, 2.2, 2.5, 5.3, 7) và C2.12 §1.
+- Mới: kho tí hon mô phỏng bằng Python, tính tay ngăn của địa chỉ và mô phỏng dồn ngăn, chương 9 (Uno không có kho, tự làm bộ nhớ đệm một khu cho thẻ SD, `FLASH->ACR` của STM32F4, PSRAM của ESP32), bài tập có lời giải.
+- Chưa kiểm: board thật, thẻ SD thật; STM32/ESP32 đọc từ tài liệu và header.
 
 ## Tiến độ C2.10 (phiên 29): XONG
 
