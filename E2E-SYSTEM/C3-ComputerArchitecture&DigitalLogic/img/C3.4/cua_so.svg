@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 242" width="600" height="484" font-family="DejaVu Sans, Verdana, sans-serif">
+  <rect x="0" y="0" width="300" height="242" rx="3" fill="#ffffff"/>
+  <text x="12" y="13" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">Các cửa sổ</text>
+  <text x="56.2" y="33" font-size="8" fill="#0f172a" text-anchor="start" font-weight="bold">hàm A</text>
+  <rect x="12.0" y="37" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="31.6" y="48" font-size="7.5" fill="#0f172a" text-anchor="middle">vào</text>
+  <text x="31.6" y="57" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="51.2" y="37" width="39.2" height="24" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+  <text x="70.80000000000001" y="48" font-size="7.5" fill="#0f172a" text-anchor="middle">riêng</text>
+  <text x="70.80000000000001" y="57" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="90.4" y="37" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="110.0" y="48" font-size="7.5" fill="#0f172a" text-anchor="middle">ra</text>
+  <text x="110.0" y="57" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <polyline points="90.4,61 90.4,89" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <polyline points="129.60000000000002,61 129.60000000000002,89" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="84.4" y="79" font-size="7" fill="#b45309" text-anchor="end" font-style="italic">cùng thanh ghi</text>
+  <text x="134.60000000000002" y="85" font-size="8" fill="#0f172a" text-anchor="start" font-weight="bold">hàm B</text>
+  <rect x="90.4" y="89" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="110.0" y="100" font-size="7.5" fill="#0f172a" text-anchor="middle">vào</text>
+  <text x="110.0" y="109" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="129.60000000000002" y="89" width="39.2" height="24" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+  <text x="149.20000000000002" y="100" font-size="7.5" fill="#0f172a" text-anchor="middle">riêng</text>
+  <text x="149.20000000000002" y="109" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="168.8" y="89" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="188.4" y="100" font-size="7.5" fill="#0f172a" text-anchor="middle">ra</text>
+  <text x="188.4" y="109" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <polyline points="168.8,113 168.8,141" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <polyline points="208.0,113 208.0,141" fill="none" stroke="#b45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="162.8" y="131" font-size="7" fill="#b45309" text-anchor="end" font-style="italic">cùng thanh ghi</text>
+  <text x="213.0" y="137" font-size="8" fill="#0f172a" text-anchor="start" font-weight="bold">hàm C</text>
+  <rect x="168.8" y="141" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="188.4" y="152" font-size="7.5" fill="#0f172a" text-anchor="middle">vào</text>
+  <text x="188.4" y="161" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="208.0" y="141" width="39.2" height="24" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+  <text x="227.6" y="152" font-size="7.5" fill="#0f172a" text-anchor="middle">riêng</text>
+  <text x="227.6" y="161" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <rect x="247.20000000000002" y="141" width="39.2" height="24" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="266.8" y="152" font-size="7.5" fill="#0f172a" text-anchor="middle">ra</text>
+  <text x="266.8" y="161" font-size="7" fill="#64748b" text-anchor="middle">8</text>
+  <text x="12" y="184" font-size="8" fill="#0f172a" text-anchor="start" font-weight="bold">Dùng chung cho mọi cửa sổ</text>
+  <rect x="12" y="189" width="276" height="18" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="150.0" y="201" font-size="7.5" fill="#0f172a" text-anchor="middle">8 thanh ghi chung</text>
+  <text x="150.0" y="222.0" font-size="7.5" fill="#64748b" text-anchor="middle">Thanh ghi "ra" của hàm gọi chính là thanh ghi "vào" của hàm được gọi.</text>
+  <text x="150.0" y="232.5" font-size="7.5" fill="#64748b" text-anchor="middle">Tham số được chuyển đi mà không phải qua bộ nhớ.</text>
+</svg>

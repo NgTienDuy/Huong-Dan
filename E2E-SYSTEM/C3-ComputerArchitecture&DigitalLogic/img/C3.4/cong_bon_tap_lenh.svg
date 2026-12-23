@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 527" width="900" height="527" font-family="DejaVu Sans, Verdana, sans-serif">
+  <rect x="0" y="0" width="900" height="527" rx="3" fill="#ffffff"/>
+  <text x="24" y="28" font-size="14" fill="#64748b" font-weight="bold">CÙNG MỘT VIỆC, BỐN TẬP LỆNH</text>
+  <text x="24" y="50" font-size="11.5" fill="#64748b" font-style="italic">Lệnh cộng hai thanh ghi. Việc phải làm giống nhau, cách viết thành bit thì mỗi CPU một khác.</text>
+  <text x="24" y="131" font-size="11.5" fill="#0f172a" font-weight="bold">RISC-V (RV32I)</text>
+  <text x="24" y="147" font-size="10" fill="#64748b" font-style="italic">add x5, x6, x7</text>
+  <text x="24" y="167" font-size="10" fill="#64748b">0x007302b3</text>
+  <rect x="150" y="118" width="158.8125" height="34" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.3"/>
+  <text x="229.40625" y="139.0" font-size="9.5" fill="#64748b" text-anchor="middle">funct7</text>
+  <rect x="308.8125" y="118" width="113.4375" height="34" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="365.53125" y="139.0" font-size="9.5" fill="#6d28d9" text-anchor="middle">rs2 = x7</text>
+  <rect x="422.25" y="118" width="113.4375" height="34" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="478.96875" y="139.0" font-size="9.5" fill="#1d4ed8" text-anchor="middle">rs1 = x6</text>
+  <rect x="535.6875" y="118" width="68.0625" height="34" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.3"/>
+  <text x="569.71875" y="139.0" font-size="9.5" fill="#64748b" text-anchor="middle">funct3</text>
+  <rect x="603.75" y="118" width="113.4375" height="34" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.3"/>
+  <text x="660.46875" y="139.0" font-size="9.5" fill="#047857" text-anchor="middle">rd = x5</text>
+  <rect x="717.1875" y="118" width="158.8125" height="34" rx="2" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="796.59375" y="139.0" font-size="9.5" fill="#b91c1c" text-anchor="middle">mã lệnh</text>
+  <text x="161.34375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="184.03125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="206.71875" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="229.40625" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="252.09375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="274.78125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="297.46875" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="320.15625" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="342.84375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="365.53125" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="388.21875" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="410.90625" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="433.59375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="456.28125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="478.96875" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="501.65625" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="524.34375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="547.03125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="569.71875" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="592.40625" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="615.09375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="637.78125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="660.46875" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="683.15625" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="705.84375" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="728.53125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="751.21875" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="773.90625" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="796.59375" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="819.28125" y="167" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="841.96875" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="864.65625" y="167" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="24" y="227" font-size="11.5" fill="#0f172a" font-weight="bold">ARM (A64)</text>
+  <text x="24" y="243" font-size="10" fill="#64748b" font-style="italic">add x5, x6, x7</text>
+  <text x="24" y="263" font-size="10" fill="#64748b">0x8b0700c5</text>
+  <rect x="150" y="214" width="181.5" height="34" rx="2" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="240.75" y="235.0" font-size="9.5" fill="#b91c1c" text-anchor="middle">mã lệnh</text>
+  <rect x="331.5" y="214" width="45.375" height="34" rx="2" fill="#cffafe" stroke="#0e7490" stroke-width="1.3"/>
+  <text x="354.1875" y="235.0" font-size="8.0" fill="#0e7490" text-anchor="middle">kiểu dịch</text>
+  <rect x="376.875" y="214" width="22.6875" height="34" rx="2" fill="#cffafe" stroke="#0e7490" stroke-width="1.3"/>
+  <text x="388.21875" y="235.0" font-size="9.5" fill="#0e7490" text-anchor="middle">N</text>
+  <rect x="399.5625" y="214" width="113.4375" height="34" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="456.28125" y="235.0" font-size="9.5" fill="#6d28d9" text-anchor="middle">Rm = x7</text>
+  <rect x="513.0" y="214" width="136.125" height="34" rx="2" fill="#cffafe" stroke="#0e7490" stroke-width="1.3"/>
+  <text x="581.0625" y="235.0" font-size="9.5" fill="#0e7490" text-anchor="middle">số bit dịch</text>
+  <rect x="649.125" y="214" width="113.4375" height="34" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="705.84375" y="235.0" font-size="9.5" fill="#1d4ed8" text-anchor="middle">Rn = x6</text>
+  <rect x="762.5625" y="214" width="113.4375" height="34" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.3"/>
+  <text x="819.28125" y="235.0" font-size="9.5" fill="#047857" text-anchor="middle">Rd = x5</text>
+  <text x="161.34375" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="184.03125" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="206.71875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="229.40625" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="252.09375" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="274.78125" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="297.46875" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="320.15625" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="342.84375" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="365.53125" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="388.21875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="410.90625" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="433.59375" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="456.28125" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="478.96875" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="501.65625" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="524.34375" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="547.03125" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="569.71875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="592.40625" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="615.09375" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="637.78125" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="660.46875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="683.15625" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="705.84375" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="728.53125" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="751.21875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="773.90625" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="796.59375" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="819.28125" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="841.96875" y="263" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="864.65625" y="263" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="24" y="323" font-size="11.5" fill="#0f172a" font-weight="bold">MIPS32</text>
+  <text x="24" y="339" font-size="10" fill="#64748b" font-style="italic">add $t0, $t1, $t2</text>
+  <text x="24" y="359" font-size="10" fill="#64748b">0x012a4020</text>
+  <rect x="150" y="310" width="136.125" height="34" rx="2" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="218.0625" y="331.0" font-size="9.5" fill="#b91c1c" text-anchor="middle">mã lệnh</text>
+  <rect x="286.125" y="310" width="113.4375" height="34" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="342.84375" y="331.0" font-size="9.5" fill="#1d4ed8" text-anchor="middle">rs = $t1</text>
+  <rect x="399.5625" y="310" width="113.4375" height="34" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="456.28125" y="331.0" font-size="9.5" fill="#6d28d9" text-anchor="middle">rt = $t2</text>
+  <rect x="513.0" y="310" width="113.4375" height="34" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.3"/>
+  <text x="569.71875" y="331.0" font-size="9.5" fill="#047857" text-anchor="middle">rd = $t0</text>
+  <rect x="626.4375" y="310" width="113.4375" height="34" rx="2" fill="#cffafe" stroke="#0e7490" stroke-width="1.3"/>
+  <text x="683.15625" y="331.0" font-size="9.5" fill="#0e7490" text-anchor="middle">kiểu dịch</text>
+  <rect x="739.875" y="310" width="136.125" height="34" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.3"/>
+  <text x="807.9375" y="331.0" font-size="9.5" fill="#64748b" text-anchor="middle">funct</text>
+  <text x="161.34375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="184.03125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="206.71875" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="229.40625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="252.09375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="274.78125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="297.46875" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="320.15625" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="342.84375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="365.53125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="388.21875" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="410.90625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="433.59375" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="456.28125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="478.96875" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="501.65625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="524.34375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="547.03125" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="569.71875" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="592.40625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="615.09375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="637.78125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="660.46875" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="683.15625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="705.84375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="728.53125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="751.21875" y="359" font-size="9" fill="#64748b" text-anchor="middle">1</text>
+  <text x="773.90625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="796.59375" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="819.28125" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="841.96875" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="864.65625" y="359" font-size="9" fill="#64748b" text-anchor="middle">0</text>
+  <text x="24" y="419" font-size="11.5" fill="#0f172a" font-weight="bold">x86-64</text>
+  <text x="24" y="435" font-size="10" fill="#64748b" font-style="italic">add rax, rbx</text>
+  <rect x="150.0" y="406" width="181.5" height="34" rx="2" fill="#cffafe" stroke="#0e7490" stroke-width="1.3"/>
+  <text x="240.75" y="427.0" font-size="9.5" fill="#0e7490" text-anchor="middle">REX.W</text>
+  <text x="240.75" y="455" font-size="9.5" fill="#64748b" text-anchor="middle">0x48</text>
+  <rect x="331.5" y="406" width="181.5" height="34" rx="2" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.3"/>
+  <text x="422.25" y="427.0" font-size="9.5" fill="#b91c1c" text-anchor="middle">mã lệnh</text>
+  <text x="422.25" y="455" font-size="9.5" fill="#64748b" text-anchor="middle">0x01</text>
+  <rect x="513.0" y="406" width="181.5" height="34" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="603.75" y="427.0" font-size="9.5" fill="#1d4ed8" text-anchor="middle">ModRM</text>
+  <text x="603.75" y="455" font-size="9.5" fill="#64748b" text-anchor="middle">0xD8</text>
+  <text x="704.5" y="428.0" font-size="10" fill="#b91c1c" font-style="italic">ba byte, 24 bit</text>
+  <text x="24" y="492" font-size="12" fill="#64748b">Ba lệnh đầu đều dài đúng 32 bit, nhưng đặt các trường ở chỗ khác nhau. x86-64 có độ dài thay đổi:</text>
+  <text x="24" y="510" font-size="12" fill="#64748b">lệnh này dài ba byte, và một byte ModRM chỉ ra cả hai toán hạng.</text>
+</svg>
