@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.11, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.12, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-24 (phiên 30)
-**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C3.12** (biểu diễn số): nháp `.draft-C3.12/` theo khung của C3.11 (chép `tools/` sang). Bài cũ C3.12–C3.14 còn nhắc `hostload.sh` của C3.7 (script này không còn trong bài mới): bỏ khi viết lại. Sau khi khởi động lại máy, thư mục tạm bị xóa: dựng lại công cụ bằng `E2E-SYSTEM/.draft-tools/dung_moi.sh`. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
-2. Sau đó lần lượt C3.13 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.13** (năng lượng và nhiệt): nháp `.draft-C3.13/` đã có chương trình đo mới (`vidu/tai.c` + `ddien.h`: tải CPU và đọc đồng hồ điện của chip trong cùng một tiến trình Windows; `gpu_dien.cu`; `thuc_day.c`; `gop_trang.c`; `dong_ho_wsl.c`; `du_toan.py`), `doc/05.md` và mục 7.4 nháp. Mẻ đo: `$SCR/me1.sh`, `me2.sh` → `$SCR/kq13/`; còn phải đo 30 phút CPU, 30 phút GPU, 14 so với 20 luồng, QoS. Bài cũ lưu ở `$SCR/old313.md`. Giữ số mục bài khác nhắc: §0.1, §1.1–§1.3, §2.3, §3, §6, §7.6, §8.6. Uno chạy mạng CWRU tốn 26 nhịp mỗi phép (C3.10 §8.4), không phải 70,6. Bỏ `hostload.sh` (không còn). Sau khi khởi động lại máy, thư mục tạm bị xóa: dựng lại công cụ bằng `E2E-SYSTEM/.draft-tools/dung_moi.sh`. Đọc bài cũ theo từng khúc.
+2. Sau đó lần lượt C3.14 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.12 (phiên 30): XONG
+
+- 235 KB, 14 chương (0–13) + Phụ lục A–D + Tổng kết, 9 hình (8 hình có sẵn trên Commons, 1 hình tự vẽ từ số đo). 59 file dựng lại giống hệt từ chữ. Một dòng "LỖI tham chiếu mục 10.7" của check.py là mục của C3.11, đã kiểm là có. Giữ §1–§12.
+- Mã cũ không còn: viết lại hết. Chương 6, 11, 12 chấm trên ImageNetV2 (chừng một tiếng máy).
+- MobileNetV3-Large int8: 62,3 → 23,6 %. Thủ phạm là tấm số ra của tích chập đầu (một thang 8 bit chung cho 16 kênh chênh nhau 240 lần): riêng nó làm còn 38,7 %, mỗi kênh một thang thì khỏi. Giữ ba nút đầu ở float32: 54,4 % với 3,3 % số phép tính.
+- Mới: Uno đếm từng nhịp, Cortex-M trong QEMU, ESP32 dịch và đọc mã máy; AMD EPYC và ARM Neoverse N2 đo trên GitHub Actions; ảnh tối và mờ sương làm int8 kém thêm gấp năm.
+- Bẫy gặp: `Pool` treo mãi khi bộ khởi tạo hỏng (XNNPACK từ chối file); quên trừ mốc khi đọc số int8; gcc xóa vòng đọc bộ nhớ khi `__asm__` thiếu `volatile`; lõi P gộp chuỗi `add $1`.
+- Chưa kiểm: bo thật.
 
 ## Tiến độ C3.11 (phiên 30): XONG
 
