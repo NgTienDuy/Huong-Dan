@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="547" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 328" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="328" fill="#ffffff" stroke="none"/>
+  <defs><marker id="ok_mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker><marker id="okb_mavi" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#1d4ed8"/></marker><marker id="ok_koyu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker><marker id="okb_koyu" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#334155"/></marker><marker id="ok_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker><marker id="okb_amber" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b45309"/></marker><marker id="ok_yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker><marker id="okb_yesil" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#15803d"/></marker><marker id="ok_kirmizi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker><marker id="okb_kirmizi" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b91c1c"/></marker><marker id="ok_mor" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6d28d9"/></marker><marker id="okb_mor" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#6d28d9"/></marker><marker id="ok_gri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker><marker id="okb_gri" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#64748b"/></marker></defs>
+  <rect x="0" y="0" width="300" height="328" rx="3" fill="#ffffff"/>
+  <text x="150.0" y="15" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">L3 chung, chia thành nhiều lát</text>
+  <text x="150.0" y="27" font-size="7.5" fill="#64748b" text-anchor="middle">bốn lõi, bốn lát, nối bằng một vòng</text>
+  <rect x="22" y="156" width="256" height="50" rx="14" fill="none" stroke="#cbd5e1" stroke-width="6"/>
+  <text x="150" y="197" font-size="7" fill="#64748b" text-anchor="middle" font-weight="bold">vòng nối</text>
+  <rect x="18" y="40" width="60" height="18" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="48.0" y="51.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">lõi 0</text>
+  <rect x="34" y="92" width="42" height="28" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="55.0" y="108.52" font-size="7" fill="#b45309" text-anchor="middle" font-weight="bold">lát 0</text>
+  <line x1="55.0" y1="58.0" x2="55.0" y2="92.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <line x1="68.0" y1="120.0" x2="68.0" y2="153.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <circle cx="68" cy="156" r="3.5" fill="#334155"/>
+  <rect x="86" y="40" width="60" height="18" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="116.0" y="51.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">lõi 1</text>
+  <rect x="102" y="92" width="42" height="28" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="123.0" y="108.52" font-size="7" fill="#b45309" text-anchor="middle" font-weight="bold">lát 1</text>
+  <line x1="123.0" y1="58.0" x2="123.0" y2="92.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <line x1="136.0" y1="120.0" x2="136.0" y2="153.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <circle cx="136" cy="156" r="3.5" fill="#334155"/>
+  <rect x="154" y="40" width="60" height="18" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="184.0" y="51.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">lõi 2</text>
+  <rect x="170" y="92" width="42" height="28" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+  <text x="191.0" y="108.52" font-size="7" fill="#b45309" text-anchor="middle" font-weight="bold">lát 2</text>
+  <line x1="191.0" y1="58.0" x2="191.0" y2="92.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <line x1="204.0" y1="120.0" x2="204.0" y2="153.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <circle cx="204" cy="156" r="3.5" fill="#334155"/>
+  <rect x="222" y="40" width="60" height="18" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+  <text x="252.0" y="51.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">lõi 3</text>
+  <rect x="238" y="92" width="42" height="28" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="259.0" y="108.52" font-size="7" fill="#b45309" text-anchor="middle" font-weight="bold">lát 3</text>
+  <line x1="259.0" y1="58.0" x2="259.0" y2="92.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <line x1="272.0" y1="120.0" x2="272.0" y2="153.0" stroke="#334155" stroke-width="1.0" marker-start="url(#okb_koyu)" marker-end="url(#ok_koyu)"/>
+  <circle cx="272" cy="156" r="3.5" fill="#334155"/>
+  <path d="M 26.0 58.0 L 26.0 168.0 L 248.0 168.0 L 248.0 120.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ok_kirmizi)"/>
+  <text x="150" y="179" font-size="6.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">lát ở xa: đi trên vòng lâu hơn</text>
+  <rect x="12" y="224" width="276" height="30" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="150.0" y="237.27" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">phép băm: địa chỉ → lát nào</text>
+  <text x="150.0" y="245.77" font-size="6.5" fill="#0f172a" text-anchor="middle">ở đây dòng lõi 0 cần nằm ở lát 3</text>
+  <text x="150.0" y="274.0" font-size="7.5" fill="#64748b" text-anchor="middle">Sandy Bridge: L3 chia thành số lát bằng số lõi, các lát nối</text>
+  <text x="150.0" y="284.5" font-size="7.5" fill="#64748b" text-anchor="middle">bằng một vòng. Dòng nào nằm ở lát nào do một phép băm</text>
+  <text x="150.0" y="295.0" font-size="7.5" fill="#64748b" text-anchor="middle">tính từ địa chỉ quyết định. Lát ở xa thì phải đi</text>
+  <text x="150.0" y="305.5" font-size="7.5" fill="#64748b" text-anchor="middle">trên vòng lâu hơn; một lần trúng L3 mất từ 26 tới 31 nhịp</text>
+  <text x="150.0" y="316.0" font-size="7.5" fill="#64748b" text-anchor="middle">tùy lát gần hay xa.</text>
+</svg>
