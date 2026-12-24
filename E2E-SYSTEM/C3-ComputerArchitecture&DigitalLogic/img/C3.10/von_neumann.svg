@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="420"
+   height="400"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   sodipodi:docname="Von_Neumann_architecture_vi.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape" viewBox="0 0 420 400"><rect width="420" height="400" fill="#fff"/>
+  <metadata
+     id="metadata35">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:window-height="712"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     inkscape:zoom="1.155"
+     inkscape:cx="210"
+     inkscape:cy="476.90885"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs5">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 200 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="420 : 200 : 1"
+       inkscape:persp3d-origin="210 : 133.33333 : 1"
+       id="perspective37" />
+  </defs>
+  <g
+     transform="translate(59.31252,59.43743)"
+     id="g1898">
+    <rect
+       width="348.75012"
+       height="58.750015"
+       x="-49.000015"
+       y="-47.750011"
+       style="opacity:1;fill:silver;fill-opacity:1;stroke:black;stroke-width:1.25000036;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1873" />
+    <rect
+       width="158.75005"
+       height="158.75006"
+       x="-49.000004"
+       y="66.437469"
+       style="opacity:1;fill:silver;fill-opacity:1;stroke:black;stroke-width:1.25000012;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2760" />
+    <rect
+       width="158.75005"
+       height="158.75006"
+       x="142.62497"
+       y="66.437469"
+       style="opacity:1;fill:silver;fill-opacity:1;stroke:black;stroke-width:1.25000012;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2762" />
+    <rect
+       width="118.74995"
+       height="38.750008"
+       x="93.624977"
+       y="290.12515"
+       style="opacity:1;fill:silver;fill-opacity:1;stroke:black;stroke-width:1.25000095;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2764" />
+    <rect
+       width="118.74995"
+       height="38.750008"
+       x="231.62503"
+       y="290.12515"
+       style="opacity:1;fill:silver;fill-opacity:1;stroke:black;stroke-width:1.25000095;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2768" />
+    <rect
+       width="118.74995"
+       height="38.750008"
+       x="162.62502"
+       y="176.4375"
+       style="opacity:1;fill:white;fill-opacity:0.77777782;stroke:black;stroke-width:1.25000095;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2788" />
+    <text
+       x="30.668964"
+       y="141.83398"
+       style="font-size:12px;font-style:normal;font-weight:normal;text-align:start;line-height:100%;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial"
+       xml:space="preserve"
+       sodipodi:linespacing="100%"
+       id="text2436"><tspan
+         x="30.668964"
+         y="141.83398"
+         style="font-size:28px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:100%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="tspan2438" /></text>
+    <text
+       x="124.45903"
+       y="-11.299809"
+       style="font-size:12px;font-style:normal;font-weight:normal;text-align:start;line-height:100%;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial"
+       id="text2817"
+       xml:space="preserve"
+       sodipodi:linespacing="100%"><tspan
+         x="124.45903"
+         y="-11.299809"
+         style="font-size:28px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:100%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="tspan2823">Bộ nhớ</tspan></text>
+    <text
+       x="153.73566"
+       y="315.27808"
+       style="font-size:10.80326653px;font-style:normal;font-weight:normal;text-align:start;line-height:100%;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial"
+       id="text2830"
+       xml:space="preserve"
+       sodipodi:linespacing="100%"><tspan
+         x="153.73566"
+         y="315.27808"
+         style="font-size:25.20762253px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:100%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="tspan2836">Ngõ nhập</tspan></text>
+    <text
+       x="288.05237"
+       y="316.56027"
+       style="font-size:10.31725883px;font-style:normal;font-weight:normal;text-align:start;line-height:100%;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial"
+       id="text2843"
+       xml:space="preserve"
+       sodipodi:linespacing="100%"><tspan
+         x="288.05237"
+         y="316.56027"
+         style="font-size:24.07360458px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:100%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="tspan2845">Ngõ xuất</tspan></text>
+    <text
+       x="221.89893"
+       y="202.14941"
+       style="font-size:12px;font-style:normal;font-weight:normal;text-align:start;line-height:100%;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial"
+       id="text2847"
+       xml:space="preserve"
+       sodipodi:linespacing="100%"><tspan
+         x="221.89893"
+         y="202.14941"
+         style="font-size:18px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;line-height:100%;writing-mode:lr-tb;text-anchor:middle;font-family:Arial"
+         id="tspan2849">Thanh chứa</tspan></text>
+    <g
+       id="g2855">
+      <path
+         d="M -17.854446,64.802101 L -17.854446,13.53686 L -21.482164,19.820251 L -14.318912,19.820251 L -17.67767,13.360083"
+         style="fill:black;fill-opacity:1;fill-rule:evenodd;stroke:black;stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+         id="path2851" />
+      <use
+         transform="matrix(1,0,0,-1,89.19243,78.16218)"
+         id="use2853"
+         x="0"
+         y="0"
+         width="300"
+         height="281"
+         xlink:href="#path2851" />
+    </g>
+    <use
+       transform="translate(189.8994,0)"
+       id="use2859"
+       x="0"
+       y="0"
+       width="300"
+       height="281"
+       xlink:href="#g2855" />
+    <path
+       d="M 140.97097,167.54605 L 111.70573,167.54605 L 117.98912,163.91834 L 117.98912,171.08159 L 111.52895,167.72283"
+       style="fill:black;fill-opacity:1;fill-rule:evenodd;stroke:black;stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       id="use2861" />
+    <use
+       transform="matrix(-1,0,0,1,252.4999,-43)"
+       id="use2865"
+       x="0"
+       y="0"
+       width="300"
+       height="281"
+       xlink:href="#use2861" />
+    <path
+       d="M 144.09738,287.78166 L 214.79103,217.08799 L 212.91317,224.09621 L 207.848,219.03102 L 214.79102,216.83799"
+       style="fill:black;fill-opacity:1;fill-rule:evenodd;stroke:black;stroke-width:1.00000036px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       id="path2867" />
+    <use
+       transform="matrix(0,1,-1,0,511.754,72.86562)"
+       id="use2871"
+       x="0"
+       y="0"
+       width="300"
+       height="281"
+       xlink:href="#path2867" />
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:28px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial;-inkscape-font-specification:Arial"
+     x="92.640694"
+     y="176.62337"
+     id="text2444"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan2446"
+       x="92.640694"
+       y="176.62337"
+       style="text-align:center;text-anchor:middle">Đơn vị</tspan><tspan
+       sodipodi:role="line"
+       x="92.640694"
+       y="211.62337"
+       id="tspan2448"
+       style="text-align:center;text-anchor:middle">Điều khiển</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:28px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Arial;-inkscape-font-specification:Arial"
+     x="238.96103"
+     y="152.38097"
+     id="text2452"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan2454"
+       x="238.96103"
+       y="152.38097">Đơn vị</tspan><tspan
+       sodipodi:role="line"
+       x="238.96103"
+       y="187.38097"
+       id="tspan2456">Luận lý</tspan><tspan
+       sodipodi:role="line"
+       x="238.96103"
+       y="222.38097"
+       id="tspan2458">Số học</tspan></text>
+</svg>
