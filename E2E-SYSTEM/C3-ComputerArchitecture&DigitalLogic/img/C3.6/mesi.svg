@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 148" width="300" height="148" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="148" fill="#ffffff" stroke="none"/>
+  <rect x="0" y="0" width="300" height="148" rx="3" fill="#ffffff"/>
+  <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker><marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker></defs>
+  <text x="150.0" y="12" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Một dòng đi qua các trạng thái</text>
+  <text x="60.0" y="22" font-size="6.0" fill="#64748b" text-anchor="middle" font-weight="bold">chuyện xảy ra</text>
+  <text x="139.0" y="22" font-size="6.0" fill="#64748b" text-anchor="middle" font-weight="bold">Lõi 0</text>
+  <text x="201.0" y="22" font-size="6.0" fill="#64748b" text-anchor="middle" font-weight="bold">Lõi 1</text>
+  <text x="16" y="38" font-size="6.0" fill="#0f172a">lõi 0 đọc</text>
+  <rect x="114" y="28" width="50" height="14" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="139.0" y="38" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">E</text>
+  <rect x="176" y="28" width="50" height="14" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="201.0" y="38" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">-</text>
+  <text x="16" y="56" font-size="6.0" fill="#0f172a">lõi 1 đọc</text>
+  <rect x="114" y="46" width="50" height="14" rx="2" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="139.0" y="56" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">S</text>
+  <rect x="176" y="46" width="50" height="14" rx="2" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="201.0" y="56" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">S</text>
+  <text x="16" y="74" font-size="6.0" fill="#0f172a">lõi 0 ghi</text>
+  <rect x="114" y="64" width="50" height="14" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="139.0" y="74" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">M</text>
+  <rect x="176" y="64" width="50" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1"/>
+  <text x="201.0" y="74" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">I</text>
+  <text x="16" y="92" font-size="6.0" fill="#0f172a">lõi 1 đọc</text>
+  <rect x="114" y="82" width="50" height="14" rx="2" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="139.0" y="92" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">S</text>
+  <rect x="176" y="82" width="50" height="14" rx="2" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.1"/>
+  <text x="201.0" y="92" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">S</text>
+  <text x="16" y="110" font-size="6.0" fill="#0f172a">lõi 1 ghi</text>
+  <rect x="114" y="100" width="50" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1"/>
+  <text x="139.0" y="110" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">I</text>
+  <rect x="176" y="100" width="50" height="14" rx="2" fill="#fef3c7" stroke="#b45309" stroke-width="1.1"/>
+  <text x="201.0" y="110" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans Mono, Consolas, monospace">M</text>
+  <line x1="12" y1="25" x2="232" y2="25" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="150.0" y="130" font-size="6.0" fill="#64748b" text-anchor="middle" font-style="italic">M: đã sửa · E: chỉ mình kho này có</text>
+  <text x="150.0" y="139" font-size="6.0" fill="#64748b" text-anchor="middle" font-style="italic">S: nhiều kho cùng có · I: không dùng được</text>
+</svg>

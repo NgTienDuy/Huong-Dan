@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 223" width="300" height="223" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="223" fill="#ffffff" stroke="none"/>
+  <rect x="0" y="0" width="300" height="223" rx="3" fill="#ffffff"/>
+  <text x="150.0" y="14" font-size="9.5" fill="#0f172a" text-anchor="middle" font-weight="bold">Vì sao định luật Little đúng</text>
+  <text x="150.0" y="25" font-size="6.6" fill="#64748b" text-anchor="middle">tổng số việc đã vào và đã ra</text>
+  <text x="150.0" y="35" font-size="6" fill="#64748b" text-anchor="middle">phần diện tích giữa hai đường là tổng thời gian mọi việc nằm trong hệ</text>
+  <line x1="26.0" y1="150.0" x2="290.0" y2="150.0" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="23" y="152.0" font-size="5.4" fill="#64748b" text-anchor="end">0</text>
+  <line x1="26.0" y1="114.7" x2="290.0" y2="114.7" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="23" y="116.7" font-size="5.4" fill="#64748b" text-anchor="end">2</text>
+  <line x1="26.0" y1="79.3" x2="290.0" y2="79.3" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="23" y="81.3" font-size="5.4" fill="#64748b" text-anchor="end">4</text>
+  <line x1="26.0" y1="44.0" x2="290.0" y2="44.0" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="23" y="46.0" font-size="5.4" fill="#64748b" text-anchor="end">6</text>
+  <path d="M26.0,150.0 L39.2,150.0 L39.2,132.3 L65.6,132.3 L65.6,114.7 L92.0,114.7 L92.0,97.0 L131.6,97.0 L131.6,79.3 L171.2,79.3 L171.2,61.7 L210.8,61.7 L210.8,44.0 L290.0,44.0 L290.0,44.0 L263.6,44.0 L263.6,61.7 L237.2,61.7 L237.2,79.3 L184.4,79.3 L184.4,97.0 L144.8,97.0 L144.8,114.7 L118.4,114.7 L118.4,132.3 L78.8,132.3 L78.8,150.0 L26.0,150.0 Z" fill="#dcfce7" opacity="0.8"/>
+  <path d="M26.0,150.0 L39.2,150.0 L39.2,132.3 L65.6,132.3 L65.6,114.7 L92.0,114.7 L92.0,97.0 L131.6,97.0 L131.6,79.3 L171.2,79.3 L171.2,61.7 L210.8,61.7 L210.8,44.0 L290.0,44.0" fill="none" stroke="#047857" stroke-width="1.6"/>
+  <path d="M26.0,150.0 L78.8,150.0 L78.8,132.3 L118.4,132.3 L118.4,114.7 L144.8,114.7 L144.8,97.0 L184.4,97.0 L184.4,79.3 L237.2,79.3 L237.2,61.7 L263.6,61.7 L263.6,44.0 L290.0,44.0" fill="none" stroke="#b4232a" stroke-width="1.6"/>
+  <line x1="26.0" y1="150.0" x2="290.0" y2="150.0" stroke="#334155" stroke-width="1.0"/>
+  <line x1="26.0" y1="38.0" x2="26.0" y2="150.0" stroke="#334155" stroke-width="1.0"/>
+  <text x="290" y="160" font-size="6" fill="#64748b" text-anchor="end">thời gian</text>
+  <text x="23" y="36" font-size="6" fill="#64748b" text-anchor="end">việc</text>
+  <text x="189.7" y="54.6" font-size="6" fill="#047857" text-anchor="start" font-weight="bold">đã vào</text>
+  <text x="253.0" y="89.9" font-size="6" fill="#b4232a" text-anchor="end" font-weight="bold">đã ra</text>
+  <text x="102.6" y="121.7" font-size="6" fill="#15803d" text-anchor="middle" font-weight="bold">diện tích</text>
+  <rect x="8" y="170" width="284" height="46" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.0"/>
+  <text x="15" y="183" font-size="6.2" fill="#0f172a" xml:space="preserve">diện tích = 12  ·  thời gian xem T = 10  ·  số việc N = 6</text>
+  <text x="15" y="194" font-size="6.2" fill="#0f172a" xml:space="preserve">λ = N / T = 0,6     L = diện tích / T = 1,2     W = diện tích / N = 2</text>
+  <text x="15" y="207" font-size="6.6" fill="#b4232a" font-weight="bold" xml:space="preserve">L = λW  →  1,2 = 0,6 × 2</text>
+</svg>

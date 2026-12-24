@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 288" width="300" height="288" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="288" fill="#ffffff" stroke="none"/>
+  <defs><marker id="ok_mavi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker><marker id="okb_mavi" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#1d4ed8"/></marker><marker id="ok_koyu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker><marker id="okb_koyu" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#334155"/></marker><marker id="ok_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker><marker id="okb_amber" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b45309"/></marker><marker id="ok_yesil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#15803d"/></marker><marker id="okb_yesil" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#15803d"/></marker><marker id="ok_kirmizi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker><marker id="okb_kirmizi" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b91c1c"/></marker><marker id="ok_mor" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6d28d9"/></marker><marker id="okb_mor" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#6d28d9"/></marker></defs>
+  <rect x="0" y="0" width="300" height="288" rx="3" fill="#ffffff"/>
+  <text x="150.0" y="15" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">Địa chỉ được chia thế nào khi vào DRAM</text>
+  <text x="150.0" y="27" font-size="7.5" fill="#64748b" text-anchor="middle">bit cao nhất ở bên trái</text>
+  <text x="8" y="42" font-size="7.5" fill="#0f172a" font-weight="bold">Cách chia để hay gặp hàng đang mở</text>
+  <rect x="8.0" y="48" width="74" height="22" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/>
+  <text x="45.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle">hàng</text>
+  <rect x="82.0" y="48" width="38" height="22" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.9"/>
+  <text x="101.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle">hạng</text>
+  <rect x="120.0" y="48" width="40" height="22" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="0.9"/>
+  <text x="140.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle">băng</text>
+  <rect x="160.0" y="48" width="40" height="22" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="0.9"/>
+  <text x="180.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle">kênh</text>
+  <rect x="200.0" y="48" width="52" height="22" rx="0" fill="#cffafe" stroke="#0e7490" stroke-width="2.0"/>
+  <text x="226.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">cột</text>
+  <rect x="252.0" y="48" width="40" height="22" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="0.9"/>
+  <text x="272.0" y="62.5" font-size="7" fill="#0f172a" text-anchor="middle">byte</text>
+  <line x1="226.0" y1="84.0" x2="226.0" y2="72.0" stroke="#334155" stroke-width="1.0" marker-end="url(#ok_koyu)"/>
+  <text x="226.0" y="93" font-size="6.5" fill="#64748b" text-anchor="middle">các dòng liên tiếp chỉ khác nhau ở đây</text>
+  <text x="8" y="112" font-size="6.5" fill="#0f172a">chung một hàng</text>
+  <rect x="70" y="102" width="16" height="14" rx="1.5" fill="#cffafe" stroke="#0e7490" stroke-width="0.9"/>
+  <text x="78" y="112" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="88" y="102" width="16" height="14" rx="1.5" fill="#cffafe" stroke="#0e7490" stroke-width="0.9"/>
+  <text x="96" y="112" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="106" y="102" width="16" height="14" rx="1.5" fill="#cffafe" stroke="#0e7490" stroke-width="0.9"/>
+  <text x="114" y="112" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="124" y="102" width="16" height="14" rx="1.5" fill="#cffafe" stroke="#0e7490" stroke-width="0.9"/>
+  <text x="132" y="112" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+  <text x="148" y="112" font-size="6.5" fill="#64748b">→ các cột kề nhau trong một băng</text>
+  <text x="8" y="140" font-size="7.5" fill="#0f172a" font-weight="bold">Cách chia để nhiều nơi cùng làm</text>
+  <rect x="8.0" y="146" width="74" height="22" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0.9"/>
+  <text x="45.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle">hàng</text>
+  <rect x="82.0" y="146" width="52" height="22" rx="0" fill="#cffafe" stroke="#0e7490" stroke-width="0.9"/>
+  <text x="108.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle">cột</text>
+  <rect x="134.0" y="146" width="38" height="22" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.9"/>
+  <text x="153.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle">hạng</text>
+  <rect x="172.0" y="146" width="40" height="22" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="0.9"/>
+  <text x="192.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle">băng</text>
+  <rect x="212.0" y="146" width="40" height="22" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2.0"/>
+  <text x="232.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">kênh</text>
+  <rect x="252.0" y="146" width="40" height="22" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="0.9"/>
+  <text x="272.0" y="160.5" font-size="7" fill="#0f172a" text-anchor="middle">byte</text>
+  <line x1="232.0" y1="182.0" x2="232.0" y2="170.0" stroke="#334155" stroke-width="1.0" marker-end="url(#ok_koyu)"/>
+  <text x="232.0" y="191" font-size="6.5" fill="#64748b" text-anchor="middle">các dòng liên tiếp chỉ khác nhau ở đây</text>
+  <text x="40" y="206" font-size="6.5" fill="#64748b" text-anchor="middle">kênh 0</text>
+  <rect x="32" y="210" width="16" height="14" rx="1.5" fill="#fef3c7" stroke="#b45309" stroke-width="0.9"/>
+  <text x="40" y="220" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">0</text>
+  <text x="112" y="206" font-size="6.5" fill="#64748b" text-anchor="middle">kênh 1</text>
+  <rect x="104" y="210" width="16" height="14" rx="1.5" fill="#fef3c7" stroke="#b45309" stroke-width="0.9"/>
+  <text x="112" y="220" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">1</text>
+  <text x="184" y="206" font-size="6.5" fill="#64748b" text-anchor="middle">kênh 2</text>
+  <rect x="176" y="210" width="16" height="14" rx="1.5" fill="#fef3c7" stroke="#b45309" stroke-width="0.9"/>
+  <text x="184" y="220" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">2</text>
+  <text x="256" y="206" font-size="6.5" fill="#64748b" text-anchor="middle">kênh 3</text>
+  <rect x="248" y="210" width="16" height="14" rx="1.5" fill="#fef3c7" stroke="#b45309" stroke-width="0.9"/>
+  <text x="256" y="220" font-size="6.5" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+  <text x="150.0" y="244.0" font-size="7.5" fill="#64748b" text-anchor="middle">Hai cách chia trong bộ mô phỏng USIMM (Đại học Utah). Ở trên, các dòng</text>
+  <text x="150.0" y="254.5" font-size="7.5" fill="#64748b" text-anchor="middle">liên tiếp rơi vào các cột kề nhau của một hàng, nên hay gặp hàng đang mở.</text>
+  <text x="150.0" y="265.0" font-size="7.5" fill="#64748b" text-anchor="middle">Ở dưới, các dòng liên tiếp rải ra các kênh, rồi các băng và các hạng,</text>
+  <text x="150.0" y="275.5" font-size="7.5" fill="#64748b" text-anchor="middle">nên nhiều nơi cùng làm. "byte" là vị trí trong dòng.</text>
+</svg>

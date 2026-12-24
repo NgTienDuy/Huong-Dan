@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.4, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
-**Updated:** 2026-12-23 (phiên 29)
-**Last session:** claude-code (Opus 5.6), 2026-12-23 (phiên 29): viết lại C1.8–C1.13, C2.2–C2.13, C3.1–C3.4. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.6, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**Updated:** 2026-12-24 (phiên 30)
+**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C3.6** (phân cấp bộ nhớ, cache): nháp `.draft-C3.6/` theo khung của C3.5. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
-2. Sau đó lần lượt C3.7 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.7** (nhất quán bộ nhớ, MESI): nháp `.draft-C3.7/` theo khung của C3.6. Sau khi khởi động lại máy, thư mục tạm bị xóa: dựng lại công cụ bằng `E2E-SYSTEM/.draft-tools/dung_moi.sh`. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
+2. Sau đó lần lượt C3.8 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.6 (phiên 30): XONG
+
+- 180 KB, 15 chương (0–14) + Phụ lục A–D, 17 hình có sẵn trên Commons (9 SVG đã dịch nhãn). check.py 0 lỗi, 34 file dựng lại giống hệt, các chương trình C và ba bản Windows dịch được từ mã trong bài. Chương 0–12 giữ số mục cũ, trừ §9.4 (một người ghi, nhiều người đọc) nay là §9.3 và nhận xét về xung nhịp của §9.3 nay ở §10.4.
+- Mọi phép đo làm lại trên i7 (WSL và Windows). Bộ lọc FIR: 840 → 88 ms (9,5 lần), 70 % trần; số trượt cachegrind khớp phép tính tay.
+- Mới: chương 13 vi điều khiển (Uno đo bằng simavr; CCM của STM32F4; kho, MPU, `RASR` từng bit của Cortex-M7, so với macro CMSIS; kho flash của ESP32).
+- Đã sửa số trích ở C3.7, C3.8, C3.9, C3.13, C3.14, C4.3, C4.7, C4.9.
+- Chưa kiểm: board thật; bộ đếm phần cứng (WSL không có PMU).
 
 ## Tiến độ C3.5 (phiên 29): XONG
 

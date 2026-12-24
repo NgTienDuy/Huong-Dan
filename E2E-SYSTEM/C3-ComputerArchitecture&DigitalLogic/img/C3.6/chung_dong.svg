@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 108" width="300" height="108" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="108" fill="#ffffff" stroke="none"/>
+  <rect x="0" y="0" width="300" height="108" rx="3" fill="#ffffff"/>
+  <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker><marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/></marker></defs>
+  <text x="150.0" y="12" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Một dòng 64 byte</text>
+  <g>
+    <rect x="12" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="29" y="46" width="17" height="17" fill="#fef3c7"/>
+    <rect x="46" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="63" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="80" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="97" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="114" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="131" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="148" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="165" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="182" y="46" width="17" height="17" fill="#dbeafe"/>
+    <rect x="199" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="216" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="233" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="250" y="46" width="17" height="17" fill="#ffffff"/>
+    <rect x="267" y="46" width="17" height="17" fill="#ffffff"/>
+  </g>
+  <g stroke="#64748b" stroke-width="0.8" fill="none">
+    <line x1="12" y1="46" x2="12" y2="63"/>
+    <line x1="29" y1="46" x2="29" y2="63"/>
+    <line x1="46" y1="46" x2="46" y2="63"/>
+    <line x1="63" y1="46" x2="63" y2="63"/>
+    <line x1="80" y1="46" x2="80" y2="63"/>
+    <line x1="97" y1="46" x2="97" y2="63"/>
+    <line x1="114" y1="46" x2="114" y2="63"/>
+    <line x1="131" y1="46" x2="131" y2="63"/>
+    <line x1="148" y1="46" x2="148" y2="63"/>
+    <line x1="165" y1="46" x2="165" y2="63"/>
+    <line x1="182" y1="46" x2="182" y2="63"/>
+    <line x1="199" y1="46" x2="199" y2="63"/>
+    <line x1="216" y1="46" x2="216" y2="63"/>
+    <line x1="233" y1="46" x2="233" y2="63"/>
+    <line x1="250" y1="46" x2="250" y2="63"/>
+    <line x1="267" y1="46" x2="267" y2="63"/>
+    <line x1="284" y1="46" x2="284" y2="63"/>
+    <line x1="12" y1="46" x2="284" y2="46"/>
+    <line x1="12" y1="63" x2="284" y2="63"/>
+  </g>
+  <text x="12" y="73" font-size="6.0" fill="#64748b" font-family="DejaVu Sans Mono, Consolas, monospace">0</text>
+  <text x="284" y="73" font-size="6.0" fill="#64748b" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">63</text>
+  <line x1="37.5" y1="26" x2="37.5" y2="43" stroke="#b45309" stroke-width="1.2" marker-end="url(#mt)"/>
+  <line x1="190.5" y1="26" x2="190.5" y2="43" stroke="#1d4ed8" stroke-width="1.2" marker-end="url(#mk)"/>
+  <text x="33.5" y="23" font-size="6.0" fill="#b45309" text-anchor="middle" font-weight="bold">lõi 0</text>
+  <text x="194.5" y="23" font-size="6.0" fill="#1d4ed8" text-anchor="middle" font-weight="bold">lõi 1</text>
+  <text x="150.0" y="89" font-size="6.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Hai biến khác nhau, nhưng chung một dòng:</text>
+  <text x="150.0" y="99" font-size="6.0" fill="#64748b" text-anchor="middle" font-style="italic">mỗi lần ghi phải kéo cả dòng về từ kho của lõi kia</text>
+</svg>

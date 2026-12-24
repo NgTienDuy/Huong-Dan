@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 224" width="300" height="224" font-family="DejaVu Sans, Verdana, sans-serif"><rect x="0" y="0" width="300" height="224" fill="#ffffff" stroke="none"/>
+  <rect x="0" y="0" width="300" height="224" rx="3" fill="#ffffff"/>
+  <defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d4ed8"/></marker><marker id="mt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b45309"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker></defs>
+  <rect x="84.0" y="12" width="132" height="24" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="150.0" y="23" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Thanh ghi</text>
+  <text x="150.0" y="32" font-size="6.0" fill="#64748b" text-anchor="middle">~1 KB · dưới 1 nhịp</text>
+  <rect x="73.0" y="38" width="154" height="24" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="150.0" y="49" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">bộ nhớ đệm L1</text>
+  <text x="150.0" y="58" font-size="6.0" fill="#64748b" text-anchor="middle">64 KB · 1-2 ns</text>
+  <rect x="62.0" y="64" width="176" height="24" rx="2" fill="#e0ecfe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="150.0" y="75" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">bộ nhớ đệm L2</text>
+  <text x="150.0" y="84" font-size="6.0" fill="#64748b" text-anchor="middle">1 MB · 3-10 ns</text>
+  <rect x="51.0" y="90" width="198" height="24" rx="2" fill="#e0ecfe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="150.0" y="101" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">bộ nhớ đệm L3</text>
+  <text x="150.0" y="110" font-size="6.0" fill="#64748b" text-anchor="middle">32 MB · 10-30 ns</text>
+  <rect x="40.0" y="116" width="220" height="24" rx="2" fill="#eef2f7" stroke="#475569" stroke-width="1.2"/>
+  <text x="150.0" y="127" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Bộ nhớ chính (DRAM)</text>
+  <text x="150.0" y="136" font-size="6.0" fill="#64748b" text-anchor="middle">32 GB · 50-100 ns</text>
+  <rect x="29.0" y="142" width="242" height="24" rx="2" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+  <text x="150.0" y="153" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">SSD / đĩa cứng</text>
+  <text x="150.0" y="162" font-size="6.0" fill="#64748b" text-anchor="middle">2 TB · 20 µs - 10 ms</text>
+  <rect x="18.0" y="168" width="264" height="24" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <text x="150.0" y="179" font-size="7.0" fill="#0f172a" text-anchor="middle" font-weight="bold">Kho ở xa</text>
+  <text x="150.0" y="188" font-size="6.0" fill="#64748b" text-anchor="middle">petabyte · hàng giây</text>
+  <line x1="6" y1="190" x2="6" y2="14" stroke="#1d4ed8" stroke-width="1.2" marker-end="url(#mk)"/>
+  <line x1="294" y1="14" x2="294" y2="190" stroke="#64748b" stroke-width="1.2" marker-end="url(#mg)"/>
+  <text x="15" y="103.0" font-size="6.0" fill="#1d4ed8" text-anchor="middle" transform="rotate(-90 15 103.0)">nhanh hơn</text>
+  <text x="285" y="103.0" font-size="6.0" fill="#64748b" text-anchor="middle" transform="rotate(-90 285 103.0)">rộng hơn</text>
+  <text x="150.0" y="206" font-size="6.0" fill="#64748b" text-anchor="middle" font-style="italic">Từ tầng trên cùng tới tầng dưới cùng,</text>
+  <text x="150.0" y="215" font-size="6.0" fill="#64748b" text-anchor="middle" font-style="italic">thời gian chờ chênh hơn mười triệu lần</text>
+</svg>
