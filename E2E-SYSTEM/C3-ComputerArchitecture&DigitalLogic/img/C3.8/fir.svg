@@ -1,0 +1,9 @@
+<svg width="660" height="250" version="1.1" viewBox="-2 -2 266 103" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <rect x="-2" y="-2" width="266" height="103" fill="#fff"/>
+ <g font-family="Times" font-size="14px" font-style="italic">
+ <g id="c"><text x="55" y="18">z<tspan dy="-5" font-size="8px" font-style="normal">–1</tspan></text><rect x="50" y="2" width="22" height="22" fill="none" stroke="#000"/><path d="m72 13h11v19" fill="none" stroke="#000"/><path d="m50 13-6-3 2 3-2 3"/></g>
+ <use transform="translate(45)" xlink:href="#c"/><use transform="translate(113)" xlink:href="#c"/>
+ <g id="a"><path d="m83 35 3-6-3 2-3-2"/><path d="m72 35 11 23 11-23z" fill="#fff" stroke="#000"/></g>
+ <use transform="translate(-44)" xlink:href="#a"/><use transform="translate(45)" xlink:href="#a"/><use transform="translate(113)" xlink:href="#a"/>
+ <g id="b"><circle cx="83" cy="85" r="12" fill="none" stroke="#000"/><text x="79" y="89" font-style="normal">Σ</text><path d="m83 58v11" stroke="#000"/><path d="m71 85-6-3 2 3-2 3m18-15 3-6-3 2-3-2"/></g>
+ <use transform="translate(45)" xlink:href="#b"/><use transform="translate(113)" xlink:href="#b"/><path d="m227 85-6-3 2 3-2 3"/><path d="m208 85h15m-83 0h12m-57 0h17m-29-72h8m-52 45v27h28m-28-54v-18h-15m15 0h7" fill="none" stroke="#000"/><path d="m152 85h28m-52-72h33" stroke="#000" stroke-dasharray="2"/><text x="2" y="16">x<tspan font-style="normal">[</tspan>n<tspan font-style="normal">]</tspan></text><text x="227" y="87">y<tspan font-style="normal">[</tspan>n<tspan font-style="normal">]</tspan></text><text x="41" y="63">b<tspan dy="3" font-size="8px" font-style="normal">0</tspan></text><text x="85" y="63">b<tspan dy="3" font-size="8px" font-style="normal">1</tspan></text><text x="131" y="63">b<tspan dy="3" font-size="8px" font-style="normal">2</tspan></text><text x="198" y="63">b<tspan dy="3" font-size="8px">N</tspan></text></g></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 214" font-family="DejaVu Sans, Verdana, sans-serif" width="540" height="385"><rect x="0.0" y="0.0" width="300.0" height="214.0" fill="#ffffff"/>
+  
+  
+  <rect x="0" y="0" width="300" height="214" rx="3" fill="#ffffff"/>
+  <text x="150.0" y="14" font-size="9.5" fill="#0f172a" text-anchor="middle" font-weight="bold">Tắt một làn bằng mặt nạ</text>
+  <text x="150.0" y="25" font-size="7" fill="#64748b" text-anchor="middle">Không phải làn nào cũng thỏa điều kiện</text>
+  <text x="54" y="50.6" font-size="7.5" fill="#0f172a" text-anchor="end" font-weight="bold">đầu vào</text>
+  <rect x="62" y="36" width="50" height="24" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="87.0" y="51.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="117" y="36" width="50" height="24" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="142.0" y="51.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="172" y="36" width="50" height="24" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="197.0" y="51.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">7</text>
+  <rect x="227" y="36" width="50" height="24" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="252.0" y="51.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">4</text>
+  <text x="54" y="86.6" font-size="7.5" fill="#0f172a" text-anchor="end" font-weight="bold">a &gt; 3 ?</text>
+  <rect x="62" y="72" width="50" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="87.0" y="86.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">có</text>
+  <rect x="117" y="72" width="50" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="142.0" y="86.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">không</text>
+  <rect x="172" y="72" width="50" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="197.0" y="86.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">có</text>
+  <rect x="227" y="72" width="50" height="24" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="252.0" y="86.52" font-size="7" fill="#0f172a" text-anchor="middle" font-weight="bold">có</text>
+  <text x="54" y="122.6" font-size="7.5" fill="#0f172a" text-anchor="end" font-weight="bold">mặt nạ</text>
+  <rect x="62" y="108" width="50" height="24" rx="3" fill="#fde68a" stroke="#a16207" stroke-width="1.2"/>
+  <text x="87.0" y="123.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="117" y="108" width="50" height="24" rx="3" fill="#fde68a" stroke="#a16207" stroke-width="1.2"/>
+  <text x="142.0" y="123.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="172" y="108" width="50" height="24" rx="3" fill="#fde68a" stroke="#a16207" stroke-width="1.2"/>
+  <text x="197.0" y="123.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="227" y="108" width="50" height="24" rx="3" fill="#fde68a" stroke="#a16207" stroke-width="1.2"/>
+  <text x="252.0" y="123.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">1</text>
+  <text x="54" y="158.6" font-size="7.5" fill="#0f172a" text-anchor="end" font-weight="bold">a + 10</text>
+  <rect x="62" y="144" width="50" height="24" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="87.0" y="159.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">15</text>
+  <rect x="117" y="144" width="50" height="24" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="142.0" y="159.06" font-size="8.5" fill="#64748b" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="172" y="144" width="50" height="24" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="197.0" y="159.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">17</text>
+  <rect x="227" y="144" width="50" height="24" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="252.0" y="159.06" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="bold">14</text>
+  <text x="150.0" y="190" font-size="6.8" fill="#64748b" text-anchor="middle">Làn có mặt nạ 0 không được ghi kết quả;</text>
+  <text x="150.0" y="200" font-size="6.8" fill="#64748b" text-anchor="middle">giá trị cũ giữ nguyên.</text>
+</svg>

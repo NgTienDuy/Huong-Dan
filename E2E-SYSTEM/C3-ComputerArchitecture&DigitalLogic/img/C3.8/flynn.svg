@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 272" font-family="DejaVu Sans, Verdana, sans-serif" width="540" height="490"><rect x="0.0" y="0.0" width="300.0" height="272.0" fill="#ffffff"/>
+  <rect x="0" y="0" width="300" height="272" rx="3" fill="#ffffff"/>
+  <text x="8" y="13" font-size="9" fill="#64748b" font-weight="bold">BỐN LOẠI MÁY THEO FLYNN</text>
+  <text x="8" y="25" font-size="8" fill="#64748b" font-style="italic">mấy dòng lệnh × mấy dòng số liệu</text>
+  <text x="8.0" y="46" font-size="11" fill="#1d4ed8" font-weight="bold">SISD</text>
+  <text x="8.0" y="57" font-size="7.5" fill="#64748b">một lệnh, một số liệu</text>
+  <rect x="8.0" y="63" width="137.0" height="18" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.0"/>
+  <text x="76.5" y="75.5" font-size="8" fill="#1d4ed8" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="8.0" y="85" width="137.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="76.5" y="97.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="8.0" y="107" width="137.0" height="18" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.0"/>
+  <text x="76.5" y="119.5" font-size="8" fill="#1d4ed8" text-anchor="middle" font-weight="bold">S</text>
+  <text x="155.0" y="46" font-size="11" fill="#047857" font-weight="bold">SIMD</text>
+  <text x="155.0" y="57" font-size="7.5" fill="#64748b">một lệnh, nhiều số liệu</text>
+  <rect x="155.0" y="63" width="137.0" height="18" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.0"/>
+  <text x="223.5" y="75.5" font-size="8" fill="#047857" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="155.0" y="85" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="176.5" y="97.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="202.0" y="85" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="223.5" y="97.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="249.0" y="85" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="270.5" y="97.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="155.0" y="107" width="43.0" height="18" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.0"/>
+  <text x="176.5" y="119.5" font-size="8" fill="#047857" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="202.0" y="107" width="43.0" height="18" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.0"/>
+  <text x="223.5" y="119.5" font-size="8" fill="#047857" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="249.0" y="107" width="43.0" height="18" rx="2" fill="#d1fae5" stroke="#047857" stroke-width="1.0"/>
+  <text x="270.5" y="119.5" font-size="8" fill="#047857" text-anchor="middle" font-weight="bold">S</text>
+  <text x="8.0" y="145" font-size="11" fill="#a16207" font-weight="bold">MISD</text>
+  <text x="8.0" y="156" font-size="7.5" fill="#64748b">nhiều lệnh, một số liệu</text>
+  <rect x="8.0" y="162" width="43.0" height="18" rx="2" fill="#fef3c7" stroke="#a16207" stroke-width="1.0"/>
+  <text x="29.5" y="174.5" font-size="8" fill="#a16207" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="55.0" y="162" width="43.0" height="18" rx="2" fill="#fef3c7" stroke="#a16207" stroke-width="1.0"/>
+  <text x="76.5" y="174.5" font-size="8" fill="#a16207" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="102.0" y="162" width="43.0" height="18" rx="2" fill="#fef3c7" stroke="#a16207" stroke-width="1.0"/>
+  <text x="123.5" y="174.5" font-size="8" fill="#a16207" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="8.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="29.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="55.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="76.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="102.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="123.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="8.0" y="206" width="137.0" height="18" rx="2" fill="#fef3c7" stroke="#a16207" stroke-width="1.0"/>
+  <text x="76.5" y="218.5" font-size="8" fill="#a16207" text-anchor="middle" font-weight="bold">S</text>
+  <text x="155.0" y="145" font-size="11" fill="#6d28d9" font-weight="bold">MIMD</text>
+  <text x="155.0" y="156" font-size="7.5" fill="#64748b">nhiều lệnh, nhiều số liệu</text>
+  <rect x="155.0" y="162" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="176.5" y="174.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="202.0" y="162" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="223.5" y="174.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="249.0" y="162" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="270.5" y="174.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">L</text>
+  <rect x="155.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="176.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="202.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="223.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="249.0" y="184" width="43.0" height="18" rx="2" fill="#ffffff" stroke="#334155" stroke-width="1.0"/>
+  <text x="270.5" y="196.5" font-size="8" fill="#334155" text-anchor="middle" font-weight="bold">BT</text>
+  <rect x="155.0" y="206" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="176.5" y="218.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="202.0" y="206" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="223.5" y="218.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="249.0" y="206" width="43.0" height="18" rx="2" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.0"/>
+  <text x="270.5" y="218.5" font-size="8" fill="#6d28d9" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="8" y="236" width="284" height="30" rx="3" fill="#cbd5e1"/>
+  <text x="15" y="249" font-size="7.5" fill="#0f172a">Hàng trên (L): dòng lệnh. Hàng giữa (BT): bộ tính.</text>
+  <text x="15" y="260" font-size="7.5" fill="#0f172a">Hàng dưới (S): dòng số liệu.</text>
+</svg>

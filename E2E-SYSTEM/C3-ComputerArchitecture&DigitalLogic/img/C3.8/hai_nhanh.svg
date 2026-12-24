@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 392" font-family="DejaVu Sans, Verdana, sans-serif" width="540" height="706"><rect x="0.0" y="0.0" width="300.0" height="392.0" fill="#ffffff"/>
+  <rect x="0" y="0" width="300" height="392" rx="3" fill="#ffffff"/>
+  <text x="8" y="12" font-size="9" fill="#64748b" font-weight="bold">CÙNG MỘT VIỆC, HAI KIỂU MÁY</text>
+  <text x="8" y="24" font-size="7.5" fill="#64748b" font-style="italic">8 làn: 5 làn rẽ một đường, 3 làn rẽ đường kia</text>
+  <text x="8" y="44" font-size="10" fill="#047857" font-weight="bold">SIMD</text>
+  <text x="42" y="44" font-size="7" fill="#64748b">hai đường phải chạy lần lượt</text>
+  <text x="58.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">1</text>
+  <text x="88.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">2</text>
+  <text x="118.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">3</text>
+  <text x="148.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">4</text>
+  <text x="178.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">5</text>
+  <text x="208.0" y="57" font-size="6.5" fill="#64748b" text-anchor="middle">6</text>
+  <rect x="44.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="74.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="104.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="134.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="164.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="194.0" y="62.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="44.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="74.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="104.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="134.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="164.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="194.0" y="76.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="44.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="74.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="104.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="134.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="164.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="194.0" y="90.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="44.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="74.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="104.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="134.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="164.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="194.0" y="104.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="44.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="74.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="104.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="134.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="164.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="194.0" y="118.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="44.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="74.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="104.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="134.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="164.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="194.0" y="132.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="44.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="74.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="104.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="134.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="164.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="194.0" y="146.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="44.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="74.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="104.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="134.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="164.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <rect x="194.0" y="160.0" width="28.0" height="12.0" rx="1.5" fill="#d1fae5" stroke="#047857" stroke-width="0.8"/>
+  <text x="8" y="118" font-size="6.5" fill="#64748b">làn</text>
+  <text x="8" y="184.0" font-size="7.5" fill="#0f172a">6 nhịp, một nửa số ô làm việc thừa</text>
+  <text x="8" y="200.0" font-size="10" fill="#6d28d9" font-weight="bold">MIMD</text>
+  <text x="44" y="200.0" font-size="7" fill="#64748b">mỗi bộ xử lý đi đường của mình</text>
+  <text x="58.0" y="213.0" font-size="6.5" fill="#64748b" text-anchor="middle">1</text>
+  <text x="88.0" y="213.0" font-size="6.5" fill="#64748b" text-anchor="middle">2</text>
+  <text x="118.0" y="213.0" font-size="6.5" fill="#64748b" text-anchor="middle">3</text>
+  <rect x="44.0" y="218.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="218.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="218.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="232.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="232.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="232.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="246.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="246.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="246.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="260.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="260.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="260.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="274.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="274.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="274.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="288.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="288.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="288.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="302.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="302.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="302.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="44.0" y="316.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="74.0" y="316.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <rect x="104.0" y="316.0" width="28.0" height="12.0" rx="1.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="0.8"/>
+  <text x="8" y="282.0" font-size="6.5" fill="#64748b">bộ xử lý</text>
+  <text x="8" y="340.0" font-size="7.5" fill="#0f172a">3 nhịp, không ô nào thừa</text>
+  <rect x="8" y="356.0" width="284" height="30" rx="3" fill="#cbd5e1"/>
+  <text x="15" y="369.0" font-size="7.5" fill="#0f172a">Cả hai làm 24 ô việc có ích; SIMD tốn</text>
+  <text x="15" y="380.0" font-size="7.5" fill="#0f172a">48 ô, MIMD tốn 24 ô.</text>
+</svg>

@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.7, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.8, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-24 (phiên 30)
-**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C3.8** (SIMD): nháp `.draft-C3.8/` theo khung của C3.7. Bài cũ C3.8–C3.14 còn nhắc `hostload.sh` của C3.7 (script này không còn trong bài mới): bỏ khi viết lại. Sau khi khởi động lại máy, thư mục tạm bị xóa: dựng lại công cụ bằng `E2E-SYSTEM/.draft-tools/dung_moi.sh`. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
-2. Sau đó lần lượt C3.9 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C3.9** (GPU): nháp `.draft-C3.9/` theo khung của C3.8. Bài cũ C3.9–C3.14 còn nhắc `hostload.sh` của C3.7 (script này không còn trong bài mới): bỏ khi viết lại. Sau khi khởi động lại máy, thư mục tạm bị xóa: dựng lại công cụ bằng `E2E-SYSTEM/.draft-tools/dung_moi.sh`. Đọc bài cũ theo từng khúc, giữ số mục được bài khác nhắc tới.
+2. Sau đó lần lượt C3.10 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.8 (phiên 30): XONG
+
+- 155 KB, 11 chương (0–10) + Phụ lục A–D, 11 hình (8 hình có sẵn trên Commons, 3 hình tự vẽ). 22 file dựng lại giống hệt từ chữ. Ba dòng "LỖI tham chiếu" của check.py là mục của C3.6 (§11.2, §12.2, §12), đã kiểm là có.
+- Số mục cũ giữ nguyên ở các chỗ bài khác nhắc tới (§1.4, §3.1–§3.6, §4.2, §5.3, §6.1–§6.4, §7.2, §8); §6.5 cũ gộp vào §6.1, danh sách kiểm C.1 cũ nay ở cuối Phụ lục C.
+- Đo lại trên i7, Neoverse N2, EPYC 7763 (run55 của kho riêng c3-arm-lab). Bộ lọc 128 hệ số: 196 → 12,2 nhịp mỗi đầu ra (16 lần, 65 % trần), nghẽn ở việc nạp số.
+- Mới: hằng số vòng lặp làm gcc vectơ hóa vòng ngoài (7,3 lần, không đổi thứ tự cộng); chương 9 vi điều khiển (SWAR, Uno, `smlad` của Cortex-M4 trả lời C3.6 §12.9, Helium, ESP32 và S3).
+- Đã sửa số trích ở C3.14 (§5.3) và dẫn chiếu sai ở C6.8 (TLB là C3.6).
+- Chưa kiểm: board thật (Cortex-M4 tính theo bảng của Arm, ESP32 theo số Espressif công bố); AVX-512 (không máy nào có).
 
 ## Tiến độ C3.7 (phiên 30): XONG
 
