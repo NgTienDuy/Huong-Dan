@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.13, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-24 (phiên 30)
-**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
 
 ## NEXT ACTION
 
-1. **Viết lại C3.14** (bộ đếm hiệu năng): nháp `.draft-C3.14/` có đủ chương trình; kết quả đo trên GitHub Actions ở `$SCR/kq14/r1`, `r2`. Rồi xóa nháp C1–C3 (người dùng yêu cầu 2026-12-24) và dừng; C4 trở đi để chat sau.
-2. Sau đó lần lượt C3.14 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C4.1** (tiến trình và luồng), ở một phiên chat mới (người dùng yêu cầu 2026-12-24: xong C3 thì dừng). Bắt đầu bằng cách đọc `E2E-SYSTEM/.draft-tools/README.md` (công cụ lắp bài, kiểm bài, chuỗi môi trường), bản cũ của C4.1 và một bài đã viết lại làm mẫu (C3.14 hoặc C3.13).
+2. Sau đó lần lượt C4.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C3.14 (phiên 30): XONG
+
+- 10 chương (0–9) + Phụ lục A–D + Tổng kết, 2 hình có sẵn (bảng đồng hồ ô tô; sơ đồ nguồn sự kiện của Brendan Gregg). 20 file dựng lại giống hệt từ chữ. Ba dòng "LỖI tham chiếu" của check.py (8.8, 9.7, 7.6) là mục của C3.5, C3.4, C3.13, đã kiểm là có. Giữ §0.3, §1, §3.5, §7.1, A.4.
+- Đo lại hết trên GitHub Actions (kho riêng `c3-arm-lab`, ba lượt): Neoverse-N2, nay runner chỉ còn 2 vCPU, Linux 7.0.
+- Mới: Timer1 của Uno; trả lời câu treo của C3.5 §8.5 (trên N2: số lần sai bằng nhau, khác đường đi); chia lượt bộ đếm sai tới +98 % khi nhịp trùng nhịp việc (bản cũ nói "≤ 4 %"); cùng một vòng lặp đặt ở chỗ khác thì đoán sai gấp 3–9 lần (6/6 lượt, hai thứ tự, chưa biết cơ chế).
+- `getppid` nay 690 nhịp (Linux 7.0); A.4 giữ cả số 596 của lần đo cũ vì C4.1 trích. Xem lại khi viết C4.1.
+- Vụ hai cụm thời gian của C3.4 §9.7 và số "ghi vắt dòng" giữ từ lần đo 9/10/2026, có ghi ngày.
+- Chưa kiểm: STM32F4, ESP32, Raspberry Pi, top-down của Intel.
 
 ## Tiến độ C3.13 (phiên 30): XONG
 
