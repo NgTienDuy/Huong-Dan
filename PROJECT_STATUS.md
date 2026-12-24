@@ -2,13 +2,20 @@
 
 **State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-24 (phiên 30)
-**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. Nháp chưa commit: các thư mục `.draft-*` và `E2E-SYSTEM/.draft-tools/`.
+**Last session:** claude-code (Opus 5.6), 2026-12-24 (phiên 30): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
 
 ## NEXT ACTION
 
 1. **Viết lại C4.1** (tiến trình và luồng), ở một phiên chat mới (người dùng yêu cầu 2026-12-24: xong C3 thì dừng). Bắt đầu bằng cách đọc `E2E-SYSTEM/.draft-tools/README.md` (công cụ lắp bài, kiểm bài, chuỗi môi trường), bản cũ của C4.1 và một bài đã viết lại làm mẫu (C3.14 hoặc C3.13).
 2. Sau đó lần lượt C4.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Rà lại C1–C3 (phiên 30)
+
+- Cả 41 bài: rào code, mục lục, liên kết tệp, mọi hình có trong git; 286 dẫn chiếu mục giữa các bài đều có đích; quét chỗ markdown vỡ.
+- Đã sửa: bảng tài nguyên bị dồn một dòng và hai liên kết hỏng ở chân ba tệp `C1.0`, `C2.0`, `C3.0-INDEX.md`; một chỗ in đậm vỡ ở C2.1. **Các `INDEX.md` của nhánh khác còn cùng lỗi** (`../README.md`, `../00-META/…`, bảng dồn dòng).
+- Chưa làm: đọc lại từng câu của mọi bài; chạy lại mọi chương trình (mỗi bài đã dựng lại từ chữ lúc viết xong).
+- Các mục "Tiến độ" bên dưới có nhắc đường dẫn trong `.draft-C1.*` … `.draft-C3.*`: những đường dẫn ấy không còn.
 
 ## Tiến độ C3.14 (phiên 30): XONG
 
