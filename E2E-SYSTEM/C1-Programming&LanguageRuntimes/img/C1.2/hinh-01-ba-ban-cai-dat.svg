@@ -34,5 +34,5 @@
 <text x="662" y="333" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" dominant-baseline="middle" fill="#6b7280">ESP32, RP2040, STM32: bytecode chạy từ RAM hoặc flash</text>
 <line x1="425" y1="185" x2="498" y2="312" stroke="#111827" stroke-width="1.8"/>
 <polygon points="498,312 497.4,300.8 488.7,305.8" fill="#111827"/>
-<text x="880" y="312" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">24,4 ns</text>
+<text x="880" y="312" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#15803d" font-weight="bold">24,9 ns</text>
 <text x="20" y="384" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" dominant-baseline="middle" fill="#6b7280">Python là một ngôn ngữ; mỗi bản cài đặt là một chương trình chạy được ngôn ngữ đó. Bytecode trong hình là của CPython 3.12, mỗi bản có bytecode riêng.</text></svg>
