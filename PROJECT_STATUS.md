@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
-**Updated:** 2026-12-28 (phiên 31)
-**Last session:** claude-code (Opus 5.6), 2026-12-28 (phiên 31): rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.1, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**Updated:** 2026-12-31 (phiên 33)
+**Last session:** claude-code (Opus 5.6), 2026-12-31 (phiên 33): viết lại C4.1 (mục ngay dưới NEXT ACTION), tiếp từ nháp của phiên 32 (đứt vì mất kết nối). Phiên 31: rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
 
 ## NEXT ACTION
 
-1. **Viết lại C4.1** (tiến trình và luồng), ở một phiên chat mới (người dùng yêu cầu 2026-12-28: rà soát xong C1–C3 thì bắt đầu C4 ở lời nhắn sau). Bắt đầu bằng cách đọc `E2E-SYSTEM/.draft-tools/README.md` (công cụ lắp bài, kiểm bài, chuỗi môi trường), bản cũ của C4.1 và một bài đã viết lại làm mẫu (C3.14 hoặc C3.13).
-2. Sau đó lần lượt C4.2 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C4.2** (lập lịch). Đọc `E2E-SYSTEM/.draft-tools/README.md`, bản cũ của C4.2 và C4.1 mới làm mẫu. C4.2 còn trích số của C4.1 cũ ở §2.5, §2.6, §2.9, §3 (43 % không tự nguyện, 3,9 ms, 6,6 µs): các số ấy vẫn có trong C4.1 mới. Dùng lại `chuyen.c`, `tranh_cpu.py` và cách dựng Uno, Cortex-M4, ESP32 trong `.draft-C4.1/`.
+2. Sau đó lần lượt C4.3 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C4.1 (phiên 32–33): XONG
+
+- 207 KB, 11 chương (0–10) + Phụ lục A–D + Tổng kết, 6 hình có sẵn trên Commons (một hình dịch nhãn). 45 file dựng lại giống hệt từ chữ. check.py 0 lỗi, mọi liên kết trong và ngoài đều mở được.
+- Số mục của chương 1–8 giữ nguyên vì nhiều bài khác nhắc tới. Quy tắc đo chuyển từ §0.1 sang **§10.2**; đã sửa dẫn chiếu ở C4.2, C4.3, C4.4. Sửa thêm câu trích ở C4.7, C4.9, C4.11, C5.13.
+- Mới: chương 9 (Windows chạy thật; Uno tự đổi ngăn xếp, đếm đúng 181 nhịp bằng simavr; Cortex-M4 PendSV trong QEMU; ESP32 dịch bằng PlatformIO và đọc mã máy); mã thật của nhân Linux và FreeRTOS đặt cạnh mã của bài; 12 bài tập có lời giải. Lời giải bài 8 có khe hở thật, bài 9 tìm và chữa nó (đã thử bằng cách chèn trễ nửa giây).
+- Đo lại trên laptop ngày 30–31/12/2026. Số của N2 và EPYC, phép đo AVX và phép đo TLB giữ từ 12/10/2026, có ghi ngày.
+- Chưa kiểm: bo STM32 và ESP32 thật, Linux trên máy không ảo hóa. Thời gian đo trên Windows chỉ là cỡ.
+- Nháp còn ở `.draft-C4.1/` (không commit); `tools/ghi7.sh` ghi được phiên gõ `^C`, `^Z`, `fg`, đóng cửa sổ.
 
 ## Rà soát C1–C3 (phiên 31): XONG
 
