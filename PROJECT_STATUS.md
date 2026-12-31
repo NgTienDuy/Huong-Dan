@@ -1,14 +1,22 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.1, C4.2, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.1, C4.2, C4.3, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
 **Updated:** 2026-12-31 (phiên 33)
-**Last session:** claude-code (Opus 5.6), 2026-12-31 (phiên 33): viết lại C4.1 (tiếp từ nháp của phiên 32, đứt vì mất kết nối) và C4.2 (hai mục ngay dưới NEXT ACTION). Phiên 31: rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
+**Last session:** claude-code (Opus 5.6), 2026-12-31 (phiên 33): viết lại C4.1 (tiếp từ nháp của phiên 32, đứt vì mất kết nối), C4.2 và C4.3 (ba mục ngay dưới NEXT ACTION). Phiên 31: rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
 
 ## NEXT ACTION
 
-1. **Viết lại C4.3** (bộ nhớ ảo và phân trang). Đọc `E2E-SYSTEM/.draft-tools/README.md`, bản cũ của C4.3, lấy C4.2 và C4.1 mới làm mẫu. C4.3 cũ dùng nhiều dự đoán P… và Phụ lục B.3: bỏ khi viết lại. Trước khi đổi số mục, tìm các bài trích C4.3 (nhất là §6, §8, §11).
-2. Sau đó lần lượt C4.4 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C4.4** (hệ thống file và lưu trữ). Đọc `E2E-SYSTEM/.draft-tools/README.md`, bản cũ của C4.4, lấy C4.3 và C4.2 mới làm mẫu. Checkpoint: chứng minh mất dữ liệu khi thiếu `fsync` (dm-log-writes trong QEMU). Trước khi đổi số mục, tìm các bài trích C4.4 (nhất là §1, §5, §6, §8.2).
+2. Sau đó lần lượt C4.5 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C4.3 (phiên 33): XONG
+
+- 187 KB, 14 chương (0–13) + Phụ lục A–D + Tổng kết, 5 hình có sẵn trên Commons (dịch nhãn). 25 file dựng lại giống hệt từ chữ và dịch được. Mọi liên kết ngoài trả 200. check.py báo 2 "lỗi tham chiếu mục 2.6": đó là mục của C4.1, không phải lỗi.
+- Số mục 1–11 giữ nguyên. Quy tắc đo chuyển từ §0.1 sang **§0.3**; checkpoint sang **§13**; §12 là Windows, Uno, STM32 (MPU, tự làm một lỗi trang), ESP32 (bảng trang 64 KiB cho flash). Đã sửa câu trích ở C4.4, C4.7, C4.11.
+- Khác bản cũ, đã nói rõ trong bài: bị giết ở đúng trần và hàng xóm ồn ào là **cuộc đua**, kết cục đổi theo bộ thu hồi, đời CPU và lần chạy; `swappiness` không có tác dụng khi còn nhiều file sạch; trang to không xin được khi RAM vụn; số lỗi trang của file đổi theo phiên bản nhân.
+- Chưa kiểm: ESP32 chỉ dịch, chưa chạy; STM32 và Uno là mô phỏng; không có máy Linux không ảo hóa. Còn mở: laptop đang ở `overcommit_memory` = 1 mà không rõ ai đặt.
+- Nháp ở `.draft-C4.3/` (không commit); kết quả máy chủ ở kho riêng `c3-arm-lab`, thư mục `c43b/`.
 
 ## Tiến độ C4.2 (phiên 33): XONG
 
