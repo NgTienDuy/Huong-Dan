@@ -1,14 +1,23 @@
 # Project Status — Huong-Dan / E2E-SYSTEM
 
-**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.1, C4.2, C4.3, C4.4, C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
-**Updated:** 2026-12-31 (phiên 33)
-**Last session:** claude-code (Opus 5.6), 2026-12-31 (phiên 33): viết lại C4.1 (tiếp từ nháp của phiên 32, đứt vì mất kết nối), C4.2, C4.3 và C4.4 (bốn mục ngay dưới NEXT ACTION). Phiên 31: rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
+**State:** Đang viết lại C1–C6 cho người chưa biết lập trình, có cái chung và cái riêng, có hình SVG (yêu cầu 2026-12-09, 12-15, 12-17). Xong: C1.1, C1.2, C1.3-Go, C1.3-Rust, C1.4, C1.5, C1.6, C1.7, C1.8, C1.9, C1.10, C1.11, C1.12, C1.13 (hết C1), C2.1–C2.13 (hết C2), C3.1–C3.14 (hết C3), C4.1–C4.6, C6.2. Tiếp theo: xem NEXT ACTION. Yêu cầu 2026-12-22: sau mỗi leaf commit và **push** luôn; hình ưu tiên lấy hình có sẵn trên mạng (giấy phép cho dùng lại, ghi nguồn), không có mới tự vẽ.
+**Updated:** 2027-01-01 (phiên 34)
+**Last session:** claude-code (Opus 5.6), 2027-01-01 (phiên 34): soát và hoàn tất C4.5 mà phiên 33 để dở chưa commit (mục ngay dưới NEXT ACTION). Phiên 33 (2026-12-31): viết lại C4.1 (tiếp từ nháp của phiên 32, đứt vì mất kết nối), C4.2, C4.3 và C4.4 (bốn mục ngay dưới NEXT ACTION). Phiên 31: rà soát toàn bộ C1–C3 (mục ngay dưới NEXT ACTION), không đụng C4. Phiên 30 (2026-12-24): viết lại C3.6, C3.7, C3.8, C3.9, C3.10, C3.11, C3.12, C3.13, C3.14. Phiên 29 (2026-12-23): C1.8–C1.13, C2.2–C2.13, C3.1–C3.5. Người dùng yêu cầu làm liên tục từ C1.8 tới C6.15. **Nháp của C1–C3 đã xóa ngày 2026-12-24 theo yêu cầu của người dùng**; chỉ còn `.draft-C4.6`, `.draft-C6.2` và bộ công cụ `E2E-SYSTEM/.draft-tools/` (đều không commit; cách dùng ở `README.md` trong đó).
 
 ## NEXT ACTION
 
-1. **Viết lại C4.5** (mô hình I/O: chặn, không chặn, epoll, io_uring). Đọc `E2E-SYSTEM/.draft-tools/README.md`, bản cũ của C4.5, lấy C4.4 và C4.3 mới làm mẫu. Trước khi đổi số mục, tìm các bài trích C4.5. C4.5 đang dùng file 1 GiB và phép đo độ sâu hàng đợi của C4.4 §8.2: số mới là 8415 / 98 354 / 186 296 lệnh mỗi giây ở độ sâu 1 / 16 / 64.
-2. Sau đó lần lượt C4.7 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
+1. **Viết lại C4.7** (mẫu thiết kế đồng thời: pipeline, hàng đợi có đáy, áp lực ngược, pool luồng). Đọc `E2E-SYSTEM/.draft-tools/README.md`, bản cũ của C4.7, lấy C4.5 và C4.4 mới làm mẫu. Trước khi đổi số mục, tìm các bài trích C4.7. Mục 10 của bản cũ trích số của C4.5: đã sửa theo C4.5 mới (38,9 và 381,5 MiB; 12,5 và 22,9 µs; 90 ms; 0,3 ms).
+2. Sau đó lần lượt C4.8 … C6.15, rồi C6.16 (trừ C2.1, C4.6, C6.2 đã xong). Mỗi leaf một commit rồi **push**. Số mục đổi thì sửa dẫn chiếu ở các leaf khác bằng `python3 .draft-tools/doi_muc.py C1.x "cũ=mới …" --ghi` (chạy ở E2E-SYSTEM/) và đọc lại từng câu có trích số liệu.
 3. Bài học C4.6: mã C cũ chưa từng được commit (phải viết lại thí nghiệm); gcc xóa mảng static không ghi và lệnh ghi vào biến static không đọc (kiểm bằng `nm`/`objdump`); TSan tùy thứ tự xen kẽ (quét 20 lần, có luồng đến muộn); tránh trùng tên file out/; gcc 13 dịch rào seq_cst thành `lock orq`, không phải `mfence`. C4.6: thí nghiệm strace không khôi phục được vì không có strace/gdb.
+
+## Tiến độ C4.5 (phiên 33–34): XONG
+
+- 197 KB, 12 chương (0–11) + Phụ lục A–D + Tổng kết, 4 hình có sẵn (Commons, tài liệu libuv). 33 file dựng lại giống hệt từ chữ. check.py 0 lỗi, mọi liên kết trong và ngoài đều mở được.
+- Số mục 1–9 giữ nguyên chủ đề; §10 nay là Windows, Uno, STM32, ESP32; checkpoint sang **§11** (bộ nhớ mỗi kết nối ở §11.4, so với mỗi khách một luồng ở §11.7). Đã sửa câu trích ở C4.7, C4.9, C4.10, C4.11, C4.13, C5.1, C5.15.
+- Phiên 34 chạy lại chương trình dựng từ chữ trên laptop (kể cả tải 10 000 và 50 000 kết nối, bị giết ở nửa giới hạn) và lời giải bài 1–3: khớp bài. Đã sửa: "gần gấp đôi CPU" của mỗi khách một luồng chỉ đúng trên laptop (máy chủ thuê 1,2–1,3 lần); ở *N* = 64, 64 luồng đọc đĩa thắng một vòng `io_uring`; độ nới 1 ms là mức được phép, không phải mức ít nhất. Thêm `EINTR`, `epoll_pwait2`, `read_ahead_kb`, `mremap`, danh sách kiểm A.5.
+- Uno (simavr), STM32F405 (QEMU) và Windows: output ghi ngày 31/12/2026 từ đúng các file trong bài. Dịch lại ESP32 và chạy lại Uno, STM32 ở phiên 34: đang làm.
+- Còn mở: hai mức tốc độ của một vòng `io_uring` ở *N* = 64 (ổ đĩa nằm bên Windows, không nhìn vào được).
+- Nháp ở `.draft-C4.5/` (không commit); kết quả máy chủ ở kho riêng `c3-arm-lab`, thư mục `c45/`, hai lượt chạy ngày 31/12/2026.
 
 ## Tiến độ C4.4 (phiên 33): XONG
 
