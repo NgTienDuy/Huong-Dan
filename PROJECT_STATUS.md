@@ -15,7 +15,7 @@
 - 197 KB, 12 chương (0–11) + Phụ lục A–D + Tổng kết, 4 hình có sẵn (Commons, tài liệu libuv). 33 file dựng lại giống hệt từ chữ. check.py 0 lỗi, mọi liên kết trong và ngoài đều mở được.
 - Số mục 1–9 giữ nguyên chủ đề; §10 nay là Windows, Uno, STM32, ESP32; checkpoint sang **§11** (bộ nhớ mỗi kết nối ở §11.4, so với mỗi khách một luồng ở §11.7). Đã sửa câu trích ở C4.7, C4.9, C4.10, C4.11, C4.13, C5.1, C5.15.
 - Phiên 34 chạy lại chương trình dựng từ chữ trên laptop (kể cả tải 10 000 và 50 000 kết nối, bị giết ở nửa giới hạn) và lời giải bài 1–3: khớp bài. Đã sửa: "gần gấp đôi CPU" của mỗi khách một luồng chỉ đúng trên laptop (máy chủ thuê 1,2–1,3 lần); ở *N* = 64, 64 luồng đọc đĩa thắng một vòng `io_uring`; độ nới 1 ms là mức được phép, không phải mức ít nhất. Thêm `EINTR`, `epoll_pwait2`, `read_ahead_kb`, `mremap`, danh sách kiểm A.5.
-- Uno (simavr), STM32F405 (QEMU) và Windows: output ghi ngày 31/12/2026 từ đúng các file trong bài. Dịch lại ESP32 và chạy lại Uno, STM32 ở phiên 34: đang làm.
+- Uno (simavr), STM32F405 (QEMU) và Windows: output ghi ngày 31/12/2026 từ đúng các file trong bài. Phiên 34 (2027-01-01): chạy lại Uno và STM32, output giống hệt bản ghi; dịch lại ESP32 bằng PlatformIO (`espressif32`, Arduino) thành công, `CONFIG_LWIP_MAX_SOCKETS` = 16 và `CONFIG_LWIP_TCP_WND_DEFAULT` = 5760 đúng như trong bài. Windows không chạy lại ở phiên 34.
 - Còn mở: hai mức tốc độ của một vòng `io_uring` ở *N* = 64 (ổ đĩa nằm bên Windows, không nhìn vào được).
 - Nháp ở `.draft-C4.5/` (không commit); kết quả máy chủ ở kho riêng `c3-arm-lab`, thư mục `c45/`, hai lượt chạy ngày 31/12/2026.
 
